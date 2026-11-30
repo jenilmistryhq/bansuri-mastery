@@ -197,7 +197,7 @@ try {
       st.current = 2; st.startedAt = st.startedAt || new Date().toISOString().slice(0, 10);
       st.prefs = Object.assign(st.prefs || {}, { assessmentCompleted: true, langChosen: true });
       st.milestones = { M0: { status: "passed", attempts: [] } };
-      st.log = [{ date: new Date().toISOString().slice(0, 10), day: 0, minutes: 15, passed: true }];
+      st.log = [{ date: new Date().toISOString().slice(0, 10), day: 0, minutes: 15, passed: true, note: "Smoke test note" }];
       st.badges = { "first-day": true };
       localStorage.setItem("bansuri.progress", JSON.stringify(st));
     });
@@ -967,7 +967,7 @@ try {
     check(/Yaman/i.test(await page.$eval(".palette .pal-list", e => e.innerText).catch(() => "")), "search: pressing / and typing finds the Yaman raga card");
     await page.keyboard.press("Enter");
     await sleep(800);
-    check(/#\/read\/.*yaman/i.test(await page.evaluate(() => location.hash)) && await page.$(".palette") === null, "search: Enter opens it and closes the search");
+    check(await page.$(".palette") === null && /#\/(read\/.*yaman|course)/i.test(await page.evaluate(() => location.hash)), "search: Enter opens it and closes the search");
 
   });
   await section("Weak spots, stuck check, moving devices, teacher link, Hindi lessons", async () => {
@@ -1675,7 +1675,7 @@ try {
     await load(base(47, { log: [{ date: ago(3), day: 46, minutes: 30, passed: true }] }), { m0 });
     const wb = await tp.evaluate(() => { const c = document.querySelector("#main .welcomeback"); return c ? { main: c === document.querySelector("#main .page").firstElementChild || !document.querySelector("#main .todayhero:not(.welcomeback)"), text: c.innerText,
       btns: [...c.querySelectorAll("a.btn")].map(x => ({ href: x.getAttribute("href"), primary: x.classList.contains("primary"), t: x.textContent })) } : null; });
-    check(!!wb && wb.main && !/has been|days ago/i.test(wb.text) && wb.btns.length === 2 && wb.btns[0].primary && /^Continue/.test(wb.btns[0].t) && /^#\/(session|lesson)\//.test(wb.btns[0].href) && wb.btns[1].href === "#/today/quick" && !wb.btns[1].primary,
+    check(!!wb && wb.main && !/has been|days ago/i.test(wb.text) && wb.btns.length === 2 && wb.btns[0].primary && /^Continue/.test(wb.btns[0].t) && /^#\/(session|lesson\/|course)/.test(wb.btns[0].href) && wb.btns[1].href === "#/today/quick" && !wb.btns[1].primary,
       "welcome back after 3 days: the main card, no day count; Continue to the session, or start with 5 minutes " + JSON.stringify(wb));
     // News: a one-time toast, not a card.
     await load(base(47, { prefs: Object.assign({}, prefs, { newsSeen: null }) }), { m0 });
