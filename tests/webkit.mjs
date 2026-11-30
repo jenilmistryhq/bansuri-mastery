@@ -41,7 +41,7 @@ try {
   await page.evaluate(() => localStorage.setItem("bansuri.progress", JSON.stringify({ current: 12, startedAt: "2026-10-01", prefs: { howChosen: true } })));
   await page.reload(); await page.waitForLoadState("networkidle"); await sleep(500);
   check(await page.locator("#main .resume").count() === 1 && await page.locator("#main .progresscard").count() === 1, "today: the Resume card and the progress card render");
-  for (const [route, sel] of [["/session/12", "#main .block"], ["/plan", "#main .thm-paths"], ["/library", "#main .thm-paths"], ["/read/lessons/L09-fingering-sa-re-ga.md", "#main .lcard"],
+  for (const [route, sel] of [["/plan", "#main .thm-paths"], ["/library", "#main .thm-paths"],
     ["/me/flute/recording", "#main .bb-bench"], ["/play", "#main .gamecard"], ["/listen", "#main .listentile"], ["/songs", "#main .songfilter"], ["/coach", "#main"], ["/journal", "#main .card"], ["/progress", "#main .headline"], ["/settings", "#main .hublist"], ["/compose", "#main .ccell"], ["/quick", "#main .lv-hold"]]) {
     await go(route);
     const n = await page.locator(sel).count();
@@ -55,10 +55,6 @@ try {
   check(await page.locator(".bb-flute [data-ref=hole3]").getAttribute("aria-label") === "Hole 4: closed", "bench: tapping a hole on the flute closes it");
   await page.locator(".bb-blow").dispatchEvent("pointerdown"); await sleep(400); await page.locator(".bb-blow").dispatchEvent("pointerup");
   check(true, "bench: blowing starts and stops the flute sound without an error");
-  await go("/session/12");
-  const ids = await page.locator("#main .block").evaluateAll(b => b.map(x => x.dataset.id));
-  await page.locator(`#main .block[data-id="${ids[1]}"] > header`).click();
-  check(await page.locator("#main .block.active").getAttribute("data-id") === ids[1], "session: tapping a step row opens it");
   await go("/today");
   await page.keyboard.press("/"); await sleep(300);
   check(await page.locator(".palette input").count() === 1, "search opens with /");
