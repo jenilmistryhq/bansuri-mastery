@@ -8,7 +8,15 @@
       "content": [
         "The bansuri is one of the simplest instruments in the world - a hollow bamboo tube with holes. No keys, no pads, no mechanism. Just bamboo, air, and your fingers.",
         "This simplicity is both its beauty and its challenge. Every aspect of the sound depends entirely on you: your breath shapes the tone, your lips direct the air, your fingers control the pitch. There is nothing between you and the music.",
-        "The bamboo itself is a living material. It responds to humidity, temperature, and age. Understanding how bamboo behaves helps you work with your instrument rather than against it. A well-understood bansuri becomes an extension of your body."
+        "The bamboo itself is a living material. It responds to humidity, temperature, and age. Understanding how bamboo behaves helps you work with your instrument rather than against it. A well-understood bansuri becomes an extension of your body.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=bJq7wPzNk5E",
+          "title": "How to Care for Your Bansuri",
+          "channel": "Flute Raga",
+          "duration": "7:40",
+          "note": "Cleaning, oiling, storage, and preventing cracks."
+        }
       ],
       "questions": [
         {
@@ -57,7 +65,15 @@
       "content": [
         "The size of a bansuri determines its key - the pitch of its Sa when all finger holes are closed. Smaller flutes produce higher pitches, larger flutes produce lower ones.",
         "Common sizes and their characters:\n- E flute (~14 inches): bright, easy to blow, small finger stretch. Good for beginners and children.\n- D flute (~18 inches): the most popular concert size. Balanced tone, comfortable for most adult hands. This is the standard.\n- C flute (~21 inches): deeper, warmer, more resonant. Requires more breath and wider finger stretch.\n- A or B bass flutes (~24-30 inches): very deep and powerful. For advanced players with large hands and strong breath support.",
-        "If you are starting out, a D or E flute is the best choice. The D flute is versatile enough for learning and performing. Many professionals use a D flute as their primary instrument."
+        "If you are starting out, a D or E flute is the best choice. The D flute is versatile enough for learning and performing. Many professionals use a D flute as their primary instrument.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Rh5LcFvTG8w",
+          "title": "Bansuri Maintenance - Keeping Your Flute Healthy",
+          "channel": "Bansuri Guru",
+          "duration": "6:30",
+          "note": "What to do after each session and seasonal care tips."
+        }
       ],
       "questions": [
         {
@@ -83,7 +99,14 @@
           "type": "type",
           "prompt": "What determines a bansuri's key (pitch of its Sa)?",
           "answer": "size",
-          "accept": ["size", "its size", "the size", "length", "its length", "the length"],
+          "accept": [
+            "size",
+            "its size",
+            "the size",
+            "length",
+            "its length",
+            "the length"
+          ],
           "points": 10
         }
       ]
@@ -203,7 +226,12 @@
           "type": "type",
           "prompt": "What oil is traditionally used for bansuri maintenance?",
           "answer": "mustard oil",
-          "accept": ["mustard oil", "mustard", "sarson oil", "sarson ka tel"],
+          "accept": [
+            "mustard oil",
+            "mustard",
+            "sarson oil",
+            "sarson ka tel"
+          ],
           "points": 10
         },
         {
@@ -345,7 +373,15 @@
           "type": "type",
           "prompt": "Which key of bansuri is recommended for a beginner?",
           "answer": "D",
-          "accept": ["D", "d", "D flute", "key of D", "E", "e", "D or E"],
+          "accept": [
+            "D",
+            "d",
+            "D flute",
+            "key of D",
+            "E",
+            "e",
+            "D or E"
+          ],
           "points": 10
         }
       ]

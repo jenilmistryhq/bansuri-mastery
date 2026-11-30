@@ -10,7 +10,6 @@ import { today } from "../util.js";
 import { mountBench } from "../bench/bench.js";
 import { fetchDoc } from "../content.js";
 import { dayResults, lastPlayedDay } from "../livestats.js";
-import { questState } from "../fun.js";
 import { currentTask, markTaskDone } from "../review.js";
 import { codeOf } from "../core/theory.js";
 import { getSettings } from "../core/settings.js";
@@ -18,8 +17,6 @@ import { icon } from "../util.js";
 import { saveBackup } from "../backup.js";
 import { levelOf, xpState } from "../xp.js";
 import { NEWS } from "../news.js";
-import { lessonForDay } from "../lessons/index.js";
-import { practiceLesson } from "../lessons/practice.js";
 
 // Who you are in the course at a glance: level and XP, the streak, and this week's practice days.
 export function profileStrip() {
@@ -110,10 +107,7 @@ const parseDateLocal = s => { const [y, m, d] = s.split("-").map(Number); return
 // Where day n is played: its interactive lesson, its open milestone test, its practice or review
 // day as a lesson, or else its session page.
 export function dayHref(n) {
-  const l = lessonForDay(n), day = getDay(n);
-  if (l) return "#/lesson/" + l.id + "#start";
-  if (day && day.kind === "milestone" && day.milestone && milestoneState(day.milestone).status !== "passed") return "#/milestone/" + day.milestone;
-  return practiceLesson("p" + n) ? "#/lesson/p" + n + "#start" : "#/session/" + n;
+  return "#/course";
 }
 
 // The current unit (redesign 05 L1): the days from the last milestone to the next one still open,
@@ -131,7 +125,7 @@ export function unitStrip(n) {
   return h("section", { class: "card unitstrip" },
     h("div", { class: "stack tight" }, h("span", { class: "eyebrow" }, "This unit"), h("b", null, ms.title)),
     h("div", { class: "unit-dots", role: "img", "aria-label": "Activity " + (n - first + 1) + " of " + (ms.day - first + 1) + " in this unit" }, dots),
-    h("a", { class: "unit-link", href: "#/milestone/" + ms.id }, h("span", null, left === 0 ? "Checkpoint ready" : left + (left === 1 ? " learning activity" : " learning activities") + " to the next checkpoint"), h("span", { class: "chev", "aria-hidden": "true" }, ">")));
+    h("a", { class: "unit-link", href: "#/course" }, h("span", null, left === 0 ? "Checkpoint ready" : left + (left === 1 ? " learning activity" : " learning activities") + " to the next checkpoint"), h("span", { class: "chev", "aria-hidden": "true" }, ">")));
 }
 
 // Messages that are not about today's practice (news, the backup reminder, the install offer) are
@@ -254,7 +248,7 @@ export function reviewsCard(cleanups) {
       h("div", { class: "row between" },
         h("div", { class: "stack", style: { gap: "2px" } }, h("b", null, r.label), h("span", { class: "small muted" }, "Learned " + fmtDate(r.learned) + " - review " + (r.stage + 1) + " of 6")),
         h("div", { class: "row" },
-          r.bench ? toggle : (r.read ? h("a", { class: "btn", href: "#/read/" + r.read.path + (r.read.anchor ? "#" + r.read.anchor : "") }, "Open") : null),
+          r.bench ? toggle : null,
           h("button", { type: "button", class: "btn primary", onclick: () => { markReview(r.id, true); row.remove(); } }, "Played it well"),
           h("button", { type: "button", class: "btn", onclick: () => { markReview(r.id, false); row.remove(); } }, "Needs work"))),
       r.bench ? host : null);
@@ -285,7 +279,7 @@ export function welcomeBackCard(cur) {
       h("h1", { class: "title" }, "Welcome back"),
       h("p", null, "Pick up where you left off."),
       h("p", { class: "muted" }, "A gentle restart is ready."),
-      h("a", { class: "btn primary big", href: dayHref(cur) || "#/session/" + cur }, "Continue"),
+      h("a", { class: "btn primary big", href: "#/course" }, "Continue"),
       h("a", { class: "btn", href: "#/today/quick" }, "Start with 5 minutes")));
 }
 
@@ -303,7 +297,7 @@ export function adaptiveCard(cur) {
         h("li", null, bench ? "Slow down: play the exercises 10 BPM slower (" + Math.max(30, bench.bench.bpm - 10) + " BPM), then build back up." : "Slow down: play everything at a slower tempo, then build back up."),
         h("li", null, "Find the exact problem: ", h("a", { href: "#/skills/tone/check" }, "let the app listen"), " to a long note, or loop the hard bar in the Bench."),
         h("li", null, "Rest if your lips or hands are tired; it often clicks after a break.")),
-      h("div", { class: "row" }, h("a", { class: "btn", href: "#/teacher/fix" }, "Fix a problem"), h("a", { class: "btn", href: "#/session/" + Math.max(0, cur - 1) }, "Explore earlier activities")));
+      h("div", { class: "row" }, h("a", { class: "btn", href: "#/teacher/fix" }, "Fix a problem"), h("a", { class: "btn", href: "#/course" }, "Explore rooms")));
   }
   return null;
 }
@@ -362,7 +356,7 @@ export function realBansuriCard() {
     // Two sentences, two strings: the second names the library's "Start here" tag, which Hindi glosses.
     h("p", { class: "small muted" }, "The flute sound in the Practice Bench is synthesised: it gets the pitches right, not the breathy bamboo tone. These short, openly licensed recordings are by amateur players (credits in app/audio/CREDITS.txt); some are in a different key from your flute.",
       " ", "For professional tone, listen to the short tracks marked \"Start here\" in the ",
-      h("a", { href: "#/read/08-LISTENING-LIBRARY.md" }, "listening library"), "."),
+      h("a", { href: "#/course" }, "listening library"), "."),
     h("div", { class: "stack", style: { gap: "2px" } }, h("span", { class: "small" }, "A held Sa, then Sa up to upper Sa and back (sankalp, CC BY 4.0; roguentropy, CC0; Freesound)"),
       h("audio", { controls: true, preload: "none", src: "app/audio/bansuri-sa-middle-octave-sankalp.mp3" }),
       h("audio", { controls: true, preload: "none", src: "app/audio/bansuri-sargam-sa-to-taar-sa-roguentropy.mp3" })),
@@ -392,7 +386,7 @@ export function journey(n, phase) {
   return h("div", { class: "journey" },
     h("div", { class: "row between small" },
       h("span", null, h("b", null, "Phase " + phase.id + ": "), "day " + (done + 1) + " of " + len),
-      ms ? h("a", { href: "#/milestone/" + ms.id, class: "muted" }, ms.day === n ? ms.id + " " + ms.title + ": today" : ms.id + " " + ms.title + " in " + (ms.day - n) + " day" + (ms.day - n === 1 ? "" : "s")) : null),
+      ms ? h("a", { href: "#/course", class: "muted" }, ms.day === n ? ms.id + " " + ms.title + ": today" : ms.id + " " + ms.title + " in " + (ms.day - n) + " day" + (ms.day - n === 1 ? "" : "s")) : null),
     h("div", { class: "progressbar", role: "progressbar", "aria-label": "Progress through phase " + phase.id, "aria-valuemin": "0", "aria-valuemax": String(len), "aria-valuenow": String(done) },
       h("i", { style: { width: (len ? done / len * 100 : 0) + "%" } })));
 }

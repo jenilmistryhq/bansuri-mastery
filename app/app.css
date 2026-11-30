@@ -2242,7 +2242,33 @@ button.backlink { background: none; border: 0; padding: 0; font: inherit; font-w
 .room-task-content { margin-bottom: var(--s3); line-height: 1.65; }
 .room-task-content p { margin: 0 0 10px; }
 .room-note { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 10px 14px; border-radius: 0 var(--radius) var(--radius) 0; margin: 10px 0; font-size: 0.95rem; }
-.room-img { border-radius: var(--radius); margin: 10px 0; }
+.room-img { border-radius: var(--radius); margin: 10px 0; max-width: 100%; height: auto; }
+/* Media cards (video, image with fallback, diagram) */
+.room-media { margin: 12px 0; border-radius: var(--radius); overflow: hidden; }
+.room-media-video { background: var(--surface); border: 1px solid var(--line); display: grid; gap: 0; }
+.room-media-header { display: flex; align-items: center; gap: 6px; padding: 10px 14px 0; }
+.room-media-header svg { width: 16px; height: 16px; }
+.room-media-type { color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.room-media-body { padding: 4px 14px 10px; display: grid; gap: 4px; }
+.room-media-title { font-size: 0.95rem; }
+.room-media-meta { display: flex; gap: 4px; flex-wrap: wrap; }
+.room-media-note { margin: 2px 0 0; color: var(--ink); line-height: 1.5; }
+.room-media-ts { font-style: italic; }
+.room-media-actions { padding: 0 14px 10px; display: flex; gap: 8px; }
+.room-media-actions .btn { display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; }
+.room-media-actions .btn svg { width: 14px; height: 14px; }
+.room-media-fallback { padding: 0 14px 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.room-media-fallback-label { color: var(--muted); }
+.room-media-search { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); text-decoration: none; }
+.room-media-search:hover { text-decoration: underline; }
+.room-media-search svg { width: 13px; height: 13px; }
+.room-media-image { margin: 12px 0; }
+.room-media-image .room-img { margin: 0; display: block; }
+.room-media-alt { display: flex; align-items: center; gap: 8px; padding: 16px; background: var(--sunken); border-radius: var(--radius); color: var(--muted); flex-wrap: wrap; }
+.room-media-alt svg { width: 20px; height: 20px; flex: none; }
+.room-media-caption { margin: 6px 0 0; padding: 0 2px; }
+.room-media-diagram { margin: 12px 0; }
+.room-media-diagram svg { max-width: 100%; }
 /* Questions */
 .room-questions { display: grid; gap: var(--s3); margin-bottom: var(--s3); }
 .room-q-wrap { position: relative; }

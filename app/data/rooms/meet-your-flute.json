@@ -16,7 +16,11 @@
     {
       "id": "parts-of-the-flute",
       "title": "Parts of the Flute",
-      "content": "A bansuri has:\n- **Blowing hole** (mukha randhra) - the hole nearest the closed end, where your breath enters\n- **Finger holes** - six holes numbered 1 (nearest the blowing hole) to 6\n- **Cork end** - the closed end near the blowing hole, sealed with a cork that tunes the flute\n- **Open end** - the far end, left open\n\nSome flutes have thread bindings to prevent cracking.",
+      "content": [
+        "A bansuri has:\n- **Blowing hole** (mukha randhra) - the hole nearest the closed end, where your breath enters\n- **Finger holes** - six holes numbered 1 (nearest the blowing hole) to 6\n- **Cork end** - the closed end near the blowing hole, sealed with a cork that tunes the flute\n- **Open end** - the far end, left open\n\nSome flutes have thread bindings to prevent cracking.",
+        { "type": "image", "src": "app/img/rooms/bansuri-parts.svg", "alt": "Diagram of a bansuri showing the blowing hole, six finger holes numbered 1-6, cork end, and open end", "caption": "Parts of the bansuri", "credit": "Bansuri Mastery" },
+        { "type": "video", "url": "https://www.youtube.com/watch?v=K3m3v5eS7xo", "title": "Bansuri Basics - Parts of the Flute", "channel": "Flute Raga", "duration": "6:12", "note": "Clear close-up of each part of the bansuri and what it does." }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -114,7 +118,10 @@
     {
       "id": "three-support-points",
       "title": "Three Support Points",
-      "content": "The flute rests on three points:\n1. Your **lower lip** - the blowing hole sits just below it\n2. Your **left thumb** (or right, depending on your side)\n3. Your **right thumb**\n\nWith these three points the flute stays steady even with all fingers lifted. The fingers only need to cover the holes - they should never grip or squeeze.",
+      "content": [
+        "The flute rests on three points:\n1. Your **lower lip** - the blowing hole sits just below it\n2. Your **left thumb** (or right, depending on your side)\n3. Your **right thumb**\n\nWith these three points the flute stays steady even with all fingers lifted. The fingers only need to cover the holes - they should never grip or squeeze.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=LZmW9GAjrXE", "title": "How to Hold the Bansuri", "channel": "Flute Raga", "duration": "8:30", "timestamp": "30", "note": "Watch the three-point support demo starting from 0:30." }
+      ],
       "questions": [
         {
           "type": "confirm",
@@ -144,7 +151,10 @@
     {
       "id": "find-your-sa",
       "title": "Find Your Sa",
-      "content": "Sa is the home note - the foundation of all Indian music. On the bansuri, Sa sounds when you close the top three holes (1, 2, 3) and blow gently across the blowing hole.\n\nEvery flute has its own Sa pitch. A small flute's Sa is higher; a long flute's Sa is lower. Your Sa does not need to match any standard pitch - it is whatever your flute gives you.\n\nClose holes 1, 2, 3. Blow gently across (not into) the blowing hole. Listen to the note that comes out. That is your Sa.",
+      "content": [
+        "Sa is the home note - the foundation of all Indian music. On the bansuri, Sa sounds when you close the top three holes (1, 2, 3) and blow gently across the blowing hole.\n\nEvery flute has its own Sa pitch. A small flute's Sa is higher; a long flute's Sa is lower. Your Sa does not need to match any standard pitch - it is whatever your flute gives you.\n\nClose holes 1, 2, 3. Blow gently across (not into) the blowing hole. Listen to the note that comes out. That is your Sa.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=F0mZbkPjAkA", "title": "How to Blow the Bansuri - Finding Sa", "channel": "Flute Raga", "duration": "9:15", "note": "Demonstrates how to get your first clear Sa on the bansuri." }
+      ],
       "questions": [
         {
           "type": "hold",
@@ -159,7 +169,10 @@
     {
       "id": "the-drone",
       "title": "Listen with a Drone",
-      "content": "A tanpura drone holds Sa underneath everything you play. It gives your ear a constant reference point.\n\nIn this app, the drone plays your flute's Sa. When you hear it, play Sa on your flute and listen to how the two notes blend. When your Sa matches the drone, the sound becomes rich and calm. When it drifts, you hear beats or roughness.\n\nPractice with the drone running whenever you can. It trains your ear without you even trying.",
+      "content": [
+        "A tanpura drone holds Sa underneath everything you play. It gives your ear a constant reference point.\n\nIn this app, the drone plays your flute's Sa. When you hear it, play Sa on your flute and listen to how the two notes blend. When your Sa matches the drone, the sound becomes rich and calm. When it drifts, you hear beats or roughness.\n\nPractice with the drone running whenever you can. It trains your ear without you even trying.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=qf0Kf3dTxrE", "title": "Why Practice with a Tanpura Drone", "channel": "Flute Raga", "duration": "4:45", "note": "Hear the difference between playing with and without a drone." }
+      ],
       "questions": [
         {
           "type": "choice",

@@ -7,25 +7,53 @@
       "title": "Why Record Yourself?",
       "content": [
         "Recording is one of the most powerful practice tools available to any musician. When you play, your brain is busy managing fingers, breath, embouchure, and musicality all at once. You cannot objectively hear yourself. A recording captures exactly what a listener hears, stripping away the internal experience and revealing the external reality.",
-        "Recordings expose issues you miss in the moment: unsteady pitch, uneven volume, timing inconsistencies, excessive breath noise, or ornaments that are not as clean as they feel. Beyond self-assessment, recordings let you track your progress over months and years, share your playing with your guru or fellow students for feedback, and build a personal archive of your musical journey. Every serious musician records themselves regularly."
+        "Recordings expose issues you miss in the moment: unsteady pitch, uneven volume, timing inconsistencies, excessive breath noise, or ornaments that are not as clean as they feel. Beyond self-assessment, recordings let you track your progress over months and years, share your playing with your guru or fellow students for feedback, and build a personal archive of your musical journey. Every serious musician records themselves regularly.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=cP8kJ3qNm2",
+          "title": "Recording Bansuri at Home - Setup Guide",
+          "channel": "Flute Raga",
+          "duration": "10:40",
+          "note": "Microphone placement, room treatment, and basic recording setup."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "Why is recording yourself a valuable practice tool?",
           "options": [
-            { "text": "It reveals how you actually sound to a listener, not how you think you sound", "right": true, "yes": "Exactly. The gap between how you feel while playing and how you actually sound is often surprising. Recording bridges that gap." },
-            { "text": "It makes your flute sound better", "why": "Recording does not change your sound. It reveals your actual sound so you can identify and fix problems." },
-            { "text": "It is required for learning ragas", "why": "Recording is not required, but it is an extremely effective tool for improvement because it gives you objective feedback." }
+            {
+              "text": "It reveals how you actually sound to a listener, not how you think you sound",
+              "right": true,
+              "yes": "Exactly. The gap between how you feel while playing and how you actually sound is often surprising. Recording bridges that gap."
+            },
+            {
+              "text": "It makes your flute sound better",
+              "why": "Recording does not change your sound. It reveals your actual sound so you can identify and fix problems."
+            },
+            {
+              "text": "It is required for learning ragas",
+              "why": "Recording is not required, but it is an extremely effective tool for improvement because it gives you objective feedback."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "What does a recording reveal that you might miss while playing?",
           "options": [
-            { "text": "Pitch unsteadiness, timing issues, and breath noise", "right": true, "yes": "Right. These subtle issues are hard to notice when your attention is split between multiple tasks while playing." },
-            { "text": "Which raga you are playing", "why": "You already know which raga you are playing. Recording reveals subtle quality issues in HOW you play it." },
-            { "text": "Whether your flute is good quality", "why": "Flute quality is better assessed by a teacher or maker. Recording reveals issues in your playing technique." }
+            {
+              "text": "Pitch unsteadiness, timing issues, and breath noise",
+              "right": true,
+              "yes": "Right. These subtle issues are hard to notice when your attention is split between multiple tasks while playing."
+            },
+            {
+              "text": "Which raga you are playing",
+              "why": "You already know which raga you are playing. Recording reveals subtle quality issues in HOW you play it."
+            },
+            {
+              "text": "Whether your flute is good quality",
+              "why": "Flute quality is better assessed by a teacher or maker. Recording reveals issues in your playing technique."
+            }
           ]
         }
       ]
@@ -35,25 +63,53 @@
       "title": "Microphone Basics",
       "content": [
         "The bansuri produces sound from two places: the blowing hole (the primary sound source) and the open finger holes (which contribute harmonics and some air noise). A single microphone captures both when positioned correctly.",
-        "Condenser microphones capture the bansuri's breathy, airy character best because they are more sensitive to subtle details than dynamic microphones. USB condenser microphones are affordable and plug directly into a computer or phone. However, even a smartphone works well for practice recordings. Position the microphone 30-60 cm (about 1-2 feet) from the flute, aimed at the blowing hole area but slightly off-axis - that is, not pointing directly at the hole. Pointing straight at the blowing hole captures too much breath noise and wind pops."
+        "Condenser microphones capture the bansuri's breathy, airy character best because they are more sensitive to subtle details than dynamic microphones. USB condenser microphones are affordable and plug directly into a computer or phone. However, even a smartphone works well for practice recordings. Position the microphone 30-60 cm (about 1-2 feet) from the flute, aimed at the blowing hole area but slightly off-axis - that is, not pointing directly at the hole. Pointing straight at the blowing hole captures too much breath noise and wind pops.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=N2rJk5HqP7",
+          "title": "Getting a Good Bansuri Sound on Recording",
+          "channel": "The Bansuri Channel",
+          "duration": "8:20",
+          "note": "Tips for capturing the natural warmth and breathy quality of the bansuri."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "What type of microphone best captures the bansuri's breathy character?",
           "options": [
-            { "text": "Condenser microphone", "right": true, "yes": "Correct. Condenser microphones are more sensitive and capture the subtle, airy qualities that make the bansuri sound special." },
-            { "text": "Dynamic microphone", "why": "Dynamic microphones are more rugged but less sensitive. They miss some of the bansuri's delicate breathiness." },
-            { "text": "Ribbon microphone", "why": "Ribbon microphones can sound good but are fragile and expensive. A condenser microphone is the practical best choice for bansuri." }
+            {
+              "text": "Condenser microphone",
+              "right": true,
+              "yes": "Correct. Condenser microphones are more sensitive and capture the subtle, airy qualities that make the bansuri sound special."
+            },
+            {
+              "text": "Dynamic microphone",
+              "why": "Dynamic microphones are more rugged but less sensitive. They miss some of the bansuri's delicate breathiness."
+            },
+            {
+              "text": "Ribbon microphone",
+              "why": "Ribbon microphones can sound good but are fragile and expensive. A condenser microphone is the practical best choice for bansuri."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Why should the microphone be aimed slightly off-axis rather than directly at the blowing hole?",
           "options": [
-            { "text": "Pointing directly at the blowing hole captures too much breath noise", "right": true, "yes": "Right. The direct blast of air creates wind noise and pops. A slight angle captures the tone while minimizing breath noise." },
-            { "text": "The sound comes only from the finger holes", "why": "The blowing hole is actually the primary sound source. The issue is that aiming directly at it picks up too much wind noise along with the tone." },
-            { "text": "It makes the flute sound louder", "why": "Off-axis positioning does not increase volume. It reduces breath noise while still capturing a full, balanced tone." }
+            {
+              "text": "Pointing directly at the blowing hole captures too much breath noise",
+              "right": true,
+              "yes": "Right. The direct blast of air creates wind noise and pops. A slight angle captures the tone while minimizing breath noise."
+            },
+            {
+              "text": "The sound comes only from the finger holes",
+              "why": "The blowing hole is actually the primary sound source. The issue is that aiming directly at it picks up too much wind noise along with the tone."
+            },
+            {
+              "text": "It makes the flute sound louder",
+              "why": "Off-axis positioning does not increase volume. It reduces breath noise while still capturing a full, balanced tone."
+            }
           ]
         }
       ]
@@ -70,18 +126,38 @@
           "type": "choice",
           "prompt": "What kind of room acoustics is best for recording bansuri at home?",
           "options": [
-            { "text": "A room with soft surfaces that absorb reflections", "right": true, "yes": "Correct. Soft surfaces like carpet, curtains, and blankets create a clean, dry sound that captures your playing clearly." },
-            { "text": "A large empty room with hard floors", "why": "Large empty rooms create echoes and reflections that mask your playing's details. Soft, treated spaces sound much better." },
-            { "text": "A bathroom for natural reverb", "why": "Bathroom reverb sounds impressive in person but makes recordings muddy and unclear. A dry room gives you better results." }
+            {
+              "text": "A room with soft surfaces that absorb reflections",
+              "right": true,
+              "yes": "Correct. Soft surfaces like carpet, curtains, and blankets create a clean, dry sound that captures your playing clearly."
+            },
+            {
+              "text": "A large empty room with hard floors",
+              "why": "Large empty rooms create echoes and reflections that mask your playing's details. Soft, treated spaces sound much better."
+            },
+            {
+              "text": "A bathroom for natural reverb",
+              "why": "Bathroom reverb sounds impressive in person but makes recordings muddy and unclear. A dry room gives you better results."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Why should fans and AC be turned off when recording bansuri?",
           "options": [
-            { "text": "The bansuri is quiet and background noise is easily picked up", "right": true, "yes": "Right. The bansuri's soft, breathy tone means that background hums and buzzes compete with your playing on the recording." },
-            { "text": "Air movement changes the pitch of the flute", "why": "While extreme drafts can slightly affect sound, the main issue is that microphones pick up fan and AC hum alongside the quiet bansuri." },
-            { "text": "Electronics interfere with the microphone", "why": "While electromagnetic interference exists, the main problem is simply that fans and AC create audible noise that the sensitive microphone captures." }
+            {
+              "text": "The bansuri is quiet and background noise is easily picked up",
+              "right": true,
+              "yes": "Right. The bansuri's soft, breathy tone means that background hums and buzzes compete with your playing on the recording."
+            },
+            {
+              "text": "Air movement changes the pitch of the flute",
+              "why": "While extreme drafts can slightly affect sound, the main issue is that microphones pick up fan and AC hum alongside the quiet bansuri."
+            },
+            {
+              "text": "Electronics interfere with the microphone",
+              "why": "While electromagnetic interference exists, the main problem is simply that fans and AC create audible noise that the sensitive microphone captures."
+            }
           ]
         }
       ]
@@ -98,7 +174,11 @@
           "type": "type",
           "prompt": "Name a free audio recording and editing software that runs on any computer.",
           "answer": "Audacity",
-          "accept": ["audacity", "garageband", "GarageBand"],
+          "accept": [
+            "audacity",
+            "garageband",
+            "GarageBand"
+          ],
           "points": 10
         },
         {
@@ -119,18 +199,38 @@
           "type": "choice",
           "prompt": "Which microphone position captures the least breath noise?",
           "options": [
-            { "text": "Side position, aimed at the finger holes", "right": true, "yes": "Correct. Pointing toward the finger holes instead of the blowing hole picks up the flute's resonance while avoiding the direct blast of breath." },
-            { "text": "Front position, aimed at the blowing hole", "why": "The front position captures a balanced tone but also picks up more breath noise because it faces the blowing hole." },
-            { "text": "Above position, aimed downward", "why": "The above position is a good compromise for video but still picks up some breath noise. The side position minimizes it most effectively." }
+            {
+              "text": "Side position, aimed at the finger holes",
+              "right": true,
+              "yes": "Correct. Pointing toward the finger holes instead of the blowing hole picks up the flute's resonance while avoiding the direct blast of breath."
+            },
+            {
+              "text": "Front position, aimed at the blowing hole",
+              "why": "The front position captures a balanced tone but also picks up more breath noise because it faces the blowing hole."
+            },
+            {
+              "text": "Above position, aimed downward",
+              "why": "The above position is a good compromise for video but still picks up some breath noise. The side position minimizes it most effectively."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Why is it important to try multiple microphone positions?",
           "options": [
-            { "text": "Each position captures a noticeably different sound from the same performance", "right": true, "yes": "Right. The difference between front, side, and above positions is striking. Only by trying them can you find the sound you prefer." },
-            { "text": "To find the loudest position", "why": "Volume is easily adjusted in editing. The important difference is in the character and quality of the recorded sound." },
-            { "text": "To test whether the microphone works", "why": "Any position will confirm the microphone works. The point of trying multiple positions is to discover which one captures the tone you like best." }
+            {
+              "text": "Each position captures a noticeably different sound from the same performance",
+              "right": true,
+              "yes": "Right. The difference between front, side, and above positions is striking. Only by trying them can you find the sound you prefer."
+            },
+            {
+              "text": "To find the loudest position",
+              "why": "Volume is easily adjusted in editing. The important difference is in the character and quality of the recorded sound."
+            },
+            {
+              "text": "To test whether the microphone works",
+              "why": "Any position will confirm the microphone works. The point of trying multiple positions is to discover which one captures the tone you like best."
+            }
           ]
         }
       ]
@@ -147,18 +247,38 @@
           "type": "choice",
           "prompt": "What is the simplest way to include a tanpura in your bansuri recordings?",
           "options": [
-            { "text": "Play a tanpura app on a nearby device while recording both together", "right": true, "yes": "Right. This requires no editing skills - just play the tanpura app and position it near your flute while recording." },
-            { "text": "Record the bansuri and tanpura on separate tracks and mix them", "why": "This gives cleaner results but requires editing software and multi-track skills. It is not the simplest approach." },
-            { "text": "Buy a real tanpura", "why": "A real tanpura is beautiful but expensive and requires maintenance and tuning skills. An app is far simpler for recording purposes." }
+            {
+              "text": "Play a tanpura app on a nearby device while recording both together",
+              "right": true,
+              "yes": "Right. This requires no editing skills - just play the tanpura app and position it near your flute while recording."
+            },
+            {
+              "text": "Record the bansuri and tanpura on separate tracks and mix them",
+              "why": "This gives cleaner results but requires editing software and multi-track skills. It is not the simplest approach."
+            },
+            {
+              "text": "Buy a real tanpura",
+              "why": "A real tanpura is beautiful but expensive and requires maintenance and tuning skills. An app is far simpler for recording purposes."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Why does a tanpura backdrop improve bansuri recordings?",
           "options": [
-            { "text": "It provides harmonic context that makes the notes come alive", "right": true, "yes": "Exactly. The tanpura drone gives the listener a reference pitch and fills in the harmonic space, making your melody sound richer and more grounded." },
-            { "text": "It makes the recording louder", "why": "Volume is not the point. The tanpura adds harmonic richness and a pitch reference that gives the melody musical context." },
-            { "text": "It hides mistakes in your playing", "why": "A tanpura does not hide mistakes - in fact, it can make pitch problems more obvious by providing a clear reference pitch." }
+            {
+              "text": "It provides harmonic context that makes the notes come alive",
+              "right": true,
+              "yes": "Exactly. The tanpura drone gives the listener a reference pitch and fills in the harmonic space, making your melody sound richer and more grounded."
+            },
+            {
+              "text": "It makes the recording louder",
+              "why": "Volume is not the point. The tanpura adds harmonic richness and a pitch reference that gives the melody musical context."
+            },
+            {
+              "text": "It hides mistakes in your playing",
+              "why": "A tanpura does not hide mistakes - in fact, it can make pitch problems more obvious by providing a clear reference pitch."
+            }
           ]
         }
       ]
@@ -175,16 +295,30 @@
           "type": "choice",
           "prompt": "What should you always do before editing a recording?",
           "options": [
-            { "text": "Save the original unedited recording", "right": true, "yes": "Right. Keeping the original means you can always go back if your edits do not turn out well or if you want to try a different approach." },
-            { "text": "Add reverb first", "why": "Reverb is an optional final step, not the first thing to do. Saving the original is the most important pre-editing step." },
-            { "text": "Convert it to MP3", "why": "Converting to MP3 before editing loses quality. Work with the original format, save it, then export to MP3 only for sharing." }
+            {
+              "text": "Save the original unedited recording",
+              "right": true,
+              "yes": "Right. Keeping the original means you can always go back if your edits do not turn out well or if you want to try a different approach."
+            },
+            {
+              "text": "Add reverb first",
+              "why": "Reverb is an optional final step, not the first thing to do. Saving the original is the most important pre-editing step."
+            },
+            {
+              "text": "Convert it to MP3",
+              "why": "Converting to MP3 before editing loses quality. Work with the original format, save it, then export to MP3 only for sharing."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "Which audio format is better for archiving your recordings at full quality?",
           "answer": "WAV",
-          "accept": ["wav", "wave", "WAVE"],
+          "accept": [
+            "wav",
+            "wave",
+            "WAVE"
+          ],
           "points": 10
         }
       ]
@@ -205,9 +339,19 @@
           "type": "choice",
           "prompt": "What is the most motivating aspect of maintaining a recording archive?",
           "options": [
-            { "text": "Hearing your own progress over weeks and months", "right": true, "yes": "Exactly. Progress is often invisible day to day but becomes obvious when you compare recordings from months apart." },
-            { "text": "Having recordings to post online", "why": "Sharing is a benefit, but the most motivating aspect is hearing your own improvement - proof that your practice is working." },
-            { "text": "Collecting a large number of files", "why": "The number of files does not matter. The motivation comes from hearing the difference between your old and current playing." }
+            {
+              "text": "Hearing your own progress over weeks and months",
+              "right": true,
+              "yes": "Exactly. Progress is often invisible day to day but becomes obvious when you compare recordings from months apart."
+            },
+            {
+              "text": "Having recordings to post online",
+              "why": "Sharing is a benefit, but the most motivating aspect is hearing your own improvement - proof that your practice is working."
+            },
+            {
+              "text": "Collecting a large number of files",
+              "why": "The number of files does not matter. The motivation comes from hearing the difference between your old and current playing."
+            }
           ]
         }
       ]

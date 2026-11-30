@@ -58,7 +58,8 @@
       "content": [
         "At exactly 6 semitones, tivra Ma divides the octave perfectly in half. In Western music theory, this interval is called the tritone (three whole tones). It is one of the most distinctive intervals in all of music.",
         "The tritone has a fascinating history. Medieval European musicians called it 'diabolus in musica' (the devil in music) because of its dissonant, unstable sound. But in Indian classical music, tivra Ma is not feared - it is celebrated. It is the defining note of some of the most beautiful and serene ragas.",
-        "The tritone's instability is what makes it so expressive. It creates a sense of yearning - a pull toward resolution. In Yaman, tivra Ma resolves beautifully upward to Pa. In Marwa, it creates an almost otherworldly tension by being paired with komal Re. Same note, completely different emotional effects depending on context."
+        "The tritone's instability is what makes it so expressive. It creates a sense of yearning - a pull toward resolution. In Yaman, tivra Ma resolves beautifully upward to Pa. In Marwa, it creates an almost otherworldly tension by being paired with komal Re. Same note, completely different emotional effects depending on context.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=Qw7cJmR9eYk", "title": "The Tritone in Indian Music - Tivra Ma Explained", "channel": "Indian Flute Lessons", "duration": "8:05", "note": "Hear how the tritone interval creates tension and beauty in ragas like Yaman and Marwa." }
       ],
       "questions": [
         {
@@ -89,7 +90,8 @@
       "content": [
         "Since tivra Ma is the all-open fingering, it is very easy to produce a clear tone. The challenge is not in playing it, but in hearing it correctly and tuning it precisely.",
         "When you play tivra Ma, listen to its relationship with the Sa drone. You should hear a bright tension - not dissonant exactly, but restless. It does not feel resolved the way Pa does. This restlessness is what gives Kalyan-thaat ragas their characteristic uplift.",
-        "Hold tivra Ma steady. Because all holes are open, breath control is your only variable. Focus on a pure, centered tone."
+        "Hold tivra Ma steady. Because all holes are open, breath control is your only variable. Focus on a pure, centered tone.",
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "HOO OOO" }, "caption": "Tivra Ma fingering - all holes open (the easiest note to produce)" }
       ],
       "questions": [
         {
@@ -108,7 +110,8 @@
       "content": [
         "The difference between shuddha Ma (m at 5 semitones) and tivra Ma (M at 6 semitones) is just one semitone, but it changes the entire character of a melody. Shuddha Ma sounds settled, like coming home. Tivra Ma sounds bright and aspirational, like looking upward.",
         "Try playing them back to back: Sa - Re - Ga - shuddha Ma - Pa. That is Bilawal, the natural scale. Now play Sa - Re - Ga - tivra Ma - Pa. That is Kalyan, and you can immediately hear how the mood shifts from simple to luminous.",
-        "On the bansuri, the fingering transition between the two is dramatic: shuddha Ma uses a half-hole on the top finger, while tivra Ma lifts all fingers entirely. Practice switching between them cleanly."
+        "On the bansuri, the fingering transition between the two is dramatic: shuddha Ma uses a half-hole on the top finger, while tivra Ma lifts all fingers entirely. Practice switching between them cleanly.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=5kVnT_qR8jA", "title": "Shuddha Ma vs Tivra Ma - Hear and Play the Difference", "channel": "Flute Raga", "duration": "7:15", "note": "Listen to the mood shift between Bilawal and Kalyan scales." }
       ],
       "questions": [
         {
@@ -190,7 +193,8 @@
         "Yaman is the most important Kalyan-thaat raga, and tivra Ma is its signature note. Yaman's characteristic phrases almost always feature tivra Ma prominently.",
         "The classic Yaman phrase is .N R G M D N S' (ascending from lower Ni through the scale to upper Sa). Notice how tivra Ma at the center of this phrase gives it lift - the melody seems to soar upward from G to M to D.",
         "Another important phrase is M D N S' (tivra Ma directly to Dha to Ni to upper Sa). This ascending run is one of the most recognizable sounds in Hindustani music.",
-        "In Yaman's descent, tivra Ma appears in phrases like S' N D M G R S. The M-G movement (6 to 4, two semitones) is smooth and bright."
+        "In Yaman's descent, tivra Ma appears in phrases like S' N D M G R S. The M-G movement (6 to 4, two semitones) is smooth and bright.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=X9bTnR2vwKA", "title": "Raga Yaman Phrases on Bansuri", "channel": "Indian Flute Lessons", "duration": "14:30", "note": "Hear how tivra Ma lifts the melody in classic Yaman phrases." }
       ],
       "questions": [
         {

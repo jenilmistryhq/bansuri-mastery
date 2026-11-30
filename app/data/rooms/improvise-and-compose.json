@@ -5,7 +5,17 @@
     {
       "id": "improvisation-in-raga",
       "title": "Improvisation in a Raga",
-      "content": "Indian classical music is fundamentally improvisational. A performer does not play a fixed piece - they explore a raga in real time, creating phrases within its rules.\n\nImprovisation is not random. It follows a framework:\n- Use only the raga's allowed notes\n- Follow the aaroh (ascending) and avroh (descending) patterns\n- Emphasise the vadi (most important note) and samvadi (second most important)\n- Use the raga's characteristic phrases (pakad)\n- Match the raga's mood and time of day\n\nThis framework gives you freedom within structure - like a poet working within a verse form.",
+      "content": [
+        "Indian classical music is fundamentally improvisational. A performer does not play a fixed piece - they explore a raga in real time, creating phrases within its rules.\n\nImprovisation is not random. It follows a framework:\n- Use only the raga's allowed notes\n- Follow the aaroh (ascending) and avroh (descending) patterns\n- Emphasise the vadi (most important note) and samvadi (second most important)\n- Use the raga's characteristic phrases (pakad)\n- Match the raga's mood and time of day\n\nThis framework gives you freedom within structure - like a poet working within a verse form.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=LRw2Q8Fnb4E",
+          "title": "Improvisation in Indian Classical Music",
+          "channel": "Indian Classical Explained",
+          "duration": "10:50",
+          "note": "How improvisation works within the rules of a raga."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,7 +41,20 @@
     {
       "id": "ragas-grammar",
       "title": "The Raga's Grammar",
-      "content": ["Every raga has a grammar that guides your improvisation:", "**Vadi** - the king note, the most important swara. It appears often and gets emphasis. **Samvadi** - the queen note, the second most important. Usually a fourth or fifth from the vadi. **Pakad** - the catch phrase, a short signature melody that identifies the raga instantly. **Chalan** - the overall movement pattern, how phrases typically flow.", "For example, in Raga Yaman: the vadi is Ga, the samvadi is Ni, and a typical pakad is Ni Re Ga Re Sa. If you play these elements, the listener hears Yaman immediately.", "Beyond these basics, every raga has note combinations with natural affinity - called anyonya. In Yaman, the combination Ni-Re-Ga is a strong, characteristic grouping. In Bhupali, Ga-Pa-Dha flows naturally. Learning these affinities is what separates authentic improvisation from random note selection. You absorb them by listening to masters, not by memorising a list."],
+      "content": [
+        "Every raga has a grammar that guides your improvisation:",
+        "**Vadi** - the king note, the most important swara. It appears often and gets emphasis. **Samvadi** - the queen note, the second most important. Usually a fourth or fifth from the vadi. **Pakad** - the catch phrase, a short signature melody that identifies the raga instantly. **Chalan** - the overall movement pattern, how phrases typically flow.",
+        "For example, in Raga Yaman: the vadi is Ga, the samvadi is Ni, and a typical pakad is Ni Re Ga Re Sa. If you play these elements, the listener hears Yaman immediately.",
+        "Beyond these basics, every raga has note combinations with natural affinity - called anyonya. In Yaman, the combination Ni-Re-Ga is a strong, characteristic grouping. In Bhupali, Ga-Pa-Dha flows naturally. Learning these affinities is what separates authentic improvisation from random note selection. You absorb them by listening to masters, not by memorising a list.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=cP8kJ3Nqm2w",
+          "title": "Creating Your Own Melodies on Bansuri",
+          "channel": "Flute Raga",
+          "duration": "8:30",
+          "note": "Start composing by combining phrases you already know."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -80,7 +103,11 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4],
+          "phrase": [
+            0,
+            2,
+            4
+          ],
           "prompt": "Play Sa Re Ga on your flute",
           "points": 20
         },
@@ -112,7 +139,13 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
           "prompt": "Play Sa Re Ga Ma Pa - five notes ascending",
           "points": 20
         },
@@ -166,11 +199,26 @@
     {
       "id": "structured-frameworks",
       "title": "Structured Improvisation Frameworks",
-      "content": ["Random note-picking is not improvisation. Here are three frameworks that give your spontaneous playing a spine:", "**Framework 1: Theme and Variation.** Take a short phrase - the raga's pakad works perfectly. Play it once, plain. Then vary it: change the rhythm (triplets instead of pairs), add an ornament (a meend into the first note), extend it (carry the phrase one note higher), or invert the direction (descend where the original ascends). Each variation explores one dimension while keeping the core phrase recognisable. This is how masters can play for forty minutes without repeating themselves.", "**Framework 2: Register Climbing.** Begin improvising in the lower register (Sa to Ma). Once you have explored it, carry the same ideas into the middle register (Ma to Ni). Then push into the upper octave (Sa' and above). The same musical idea sounds open and grounded down low, balanced in the middle, and bright and intense up high. The listener hears a single idea blooming across the instrument's range.", "**Framework 3: Rhythmic Exploration.** Take one melodic phrase - say Sa Re Ga Ma Pa - and play it as pairs (Sa-Re, Ga-Ma, Pa), as triplets (Sa-Re-Ga, Ma-Pa-Sa), and in groups of four (Sa-Re-Ga-Ma, Pa-...). The pitch content is identical each time, but the rhythmic grouping transforms the feel. This builds layakari awareness without needing a tabla."],
+      "content": [
+        "Random note-picking is not improvisation. Here are three frameworks that give your spontaneous playing a spine:",
+        "**Framework 1: Theme and Variation.** Take a short phrase - the raga's pakad works perfectly. Play it once, plain. Then vary it: change the rhythm (triplets instead of pairs), add an ornament (a meend into the first note), extend it (carry the phrase one note higher), or invert the direction (descend where the original ascends). Each variation explores one dimension while keeping the core phrase recognisable. This is how masters can play for forty minutes without repeating themselves.",
+        "**Framework 2: Register Climbing.** Begin improvising in the lower register (Sa to Ma). Once you have explored it, carry the same ideas into the middle register (Ma to Ni). Then push into the upper octave (Sa' and above). The same musical idea sounds open and grounded down low, balanced in the middle, and bright and intense up high. The listener hears a single idea blooming across the instrument's range.",
+        "**Framework 3: Rhythmic Exploration.** Take one melodic phrase - say Sa Re Ga Ma Pa - and play it as pairs (Sa-Re, Ga-Ma, Pa), as triplets (Sa-Re-Ga, Ma-Pa-Sa), and in groups of four (Sa-Re-Ga-Ma, Pa-...). The pitch content is identical each time, but the rhythmic grouping transforms the feel. This builds layakari awareness without needing a tabla."
+      ],
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 2, 0, 2, 4, 5, 7],
+          "phrase": [
+            0,
+            2,
+            4,
+            2,
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
           "prompt": "Theme and variation: play Sa Re Ga Re Sa (the theme), then extend it to Sa Re Ga Ma Pa",
           "points": 20
         },
@@ -224,7 +272,15 @@
     {
       "id": "composing-bandish",
       "title": "Composing Your Own Bandish",
-      "content": ["Creating a bandish is simpler than it sounds. Here is a step-by-step process:", "**Step 1: Choose a raga and taal.** Start with a raga you know well (Yaman or Bhupali) and a taal you can count comfortably (Teentaal, 16 beats).", "**Step 2: Write the mukhda.** The mukhda is the pickup phrase that lands on sam. It is 4 to 8 beats long and is the first thing the listener remembers. Keep it simple and singable. Example in Bhupali: Ga Re Sa Re Ga - landing on Ga at sam.", "**Step 3: Build the sthayi.** Extend the mukhda into a full refrain that uses the raga's lower and middle register (Sa to Pa). The sthayi should feel like a complete statement that you would want to hear again.", "**Step 4: Write the antara.** The antara climbs into the upper register (Dha, Ni, upper Sa). It is a contrasting section that develops the theme before returning to the sthayi. Think of it as the second verse that brings a new perspective.", "**Step 5: Check sam alignment.** Every phrase boundary - especially the mukhda and the antara's return - must lead cleanly to sam. Count it out against the taal.", "Tips: a good composition is singable. If you cannot hum it, simplify it. The best bandishes feel obvious after you hear them, as if the raga wanted that melody all along."],
+      "content": [
+        "Creating a bandish is simpler than it sounds. Here is a step-by-step process:",
+        "**Step 1: Choose a raga and taal.** Start with a raga you know well (Yaman or Bhupali) and a taal you can count comfortably (Teentaal, 16 beats).",
+        "**Step 2: Write the mukhda.** The mukhda is the pickup phrase that lands on sam. It is 4 to 8 beats long and is the first thing the listener remembers. Keep it simple and singable. Example in Bhupali: Ga Re Sa Re Ga - landing on Ga at sam.",
+        "**Step 3: Build the sthayi.** Extend the mukhda into a full refrain that uses the raga's lower and middle register (Sa to Pa). The sthayi should feel like a complete statement that you would want to hear again.",
+        "**Step 4: Write the antara.** The antara climbs into the upper register (Dha, Ni, upper Sa). It is a contrasting section that develops the theme before returning to the sthayi. Think of it as the second verse that brings a new perspective.",
+        "**Step 5: Check sam alignment.** Every phrase boundary - especially the mukhda and the antara's return - must lead cleanly to sam. Count it out against the taal.",
+        "Tips: a good composition is singable. If you cannot hum it, simplify it. The best bandishes feel obvious after you hear them, as if the raga wanted that melody all along."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -249,7 +305,11 @@
           "type": "type",
           "prompt": "What is the section of a bandish that climbs into the upper register called?",
           "answer": "antara",
-          "accept": ["antara", "antra", "antaraa"],
+          "accept": [
+            "antara",
+            "antra",
+            "antaraa"
+          ],
           "points": 10
         }
       ]
@@ -287,7 +347,15 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 4, 6, 7, 9, 11],
+          "notes": [
+            0,
+            2,
+            4,
+            6,
+            7,
+            9,
+            11
+          ],
           "count": 6,
           "pass": 4,
           "prompt": "Identify the Yaman note you hear",

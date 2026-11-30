@@ -8,7 +8,15 @@
       "content": [
         "In Indian classical music, everything begins with the ear. There is no written score to follow during improvisation - you must hear the raga in your mind before your fingers can play it. Your ear is both your compass and your judge.",
         "Advanced ear training means developing four distinct skills: hearing intervals instantly (knowing the distance between two notes without counting), identifying individual swaras against the drone, recognizing ragas from just a few phrases, and catching pitch errors in your own playing in real time.",
-        "This is not a gift that some people have and others lack. It is a skill built through daily, focused practice. Every musician who seems to have a 'natural ear' has trained it, often from childhood. The good news: your ear improves at any age if you practice consistently."
+        "This is not a gift that some people have and others lack. It is a skill built through daily, focused practice. Every musician who seems to have a 'natural ear' has trained it, often from childhood. The good news: your ear improves at any age if you practice consistently.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V8nJk3Pm2Tw",
+          "title": "Advanced Ear Training for Indian Music",
+          "channel": "Indian Classical Explained",
+          "duration": "10:15",
+          "note": "Recognizing ragas, identifying komal vs shuddha, and interval training."
+        }
       ],
       "questions": [
         {
@@ -57,12 +65,25 @@
       "content": [
         "Start with the foundation: the first four notes against the drone. Sa (0), Re (2), komal Ga (3), and shuddha Ga (4).",
         "The critical distinction here is between komal Ga and shuddha Ga - a difference of just one semitone. But the emotional impact is vast. Komal Ga (3 semitones above Sa) sounds warm, tender, and slightly melancholic. It is the note that gives Kafi and Bhairavi their emotional depth. Shuddha Ga (4 semitones above Sa) sounds bright, open, and confident - the Ga of Yaman and Bhupali.",
-        "Listen carefully against the drone. Komal Ga creates a minor third with Sa - an interval associated with sadness in Western music too. Shuddha Ga creates a major third - bright and uplifting. Train until you can distinguish them in a single hearing."
+        "Listen carefully against the drone. Komal Ga creates a minor third with Sa - an interval associated with sadness in Western music too. Shuddha Ga creates a major third - bright and uplifting. Train until you can distinguish them in a single hearing.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mXpK2n5RqTk",
+          "title": "Raga Recognition Exercises",
+          "channel": "Flute Raga",
+          "duration": "9:30",
+          "note": "Train your ear to identify ragas from just a few phrases."
+        }
       ],
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 3, 4],
+          "notes": [
+            0,
+            2,
+            3,
+            4
+          ],
           "count": 8,
           "pass": 5,
           "prompt": "Identify each note: Sa (0), Re (2), komal Ga (3), or shuddha Ga (4)",
@@ -101,7 +122,12 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [5, 6, 7, 9],
+          "notes": [
+            5,
+            6,
+            7,
+            9
+          ],
           "count": 8,
           "pass": 5,
           "prompt": "Identify each note: Ma (5), tivra Ma (6), Pa (7), or Dha (9)",
@@ -140,7 +166,12 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [9, 10, 11, 12],
+          "notes": [
+            9,
+            10,
+            11,
+            12
+          ],
           "count": 8,
           "pass": 5,
           "prompt": "Identify each note: Dha (9), komal Ni (10), shuddha Ni (11), or upper Sa (12)",
@@ -150,7 +181,12 @@
           "type": "type",
           "prompt": "Which raga famously uses both forms of Ni - shuddha in ascent, komal in descent?",
           "answer": "Desh",
-          "accept": ["Desh", "desh", "raga desh", "Raga Desh"],
+          "accept": [
+            "Desh",
+            "desh",
+            "raga desh",
+            "Raga Desh"
+          ],
           "points": 10
         }
       ]
@@ -167,7 +203,16 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [1, 2, 3, 4, 8, 9, 10, 11],
+          "notes": [
+            1,
+            2,
+            3,
+            4,
+            8,
+            9,
+            10,
+            11
+          ],
           "count": 10,
           "pass": 6,
           "prompt": "Identify the note from all 8 komal and shuddha variants",
@@ -205,7 +250,14 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 3, 4, 5, 7],
+          "notes": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
           "count": 8,
           "pass": 5,
           "prompt": "Identify each note: Sa, Re, komal Ga, Ga, Ma, or Pa",
@@ -295,7 +347,20 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+          "notes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
           "count": 12,
           "pass": 7,
           "prompt": "Identify the note from all 12 chromatic swaras",
@@ -323,7 +388,23 @@
         },
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12, 11, 9, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play the full shuddha saptak ascending and descending as a reference",
           "points": 15
         },

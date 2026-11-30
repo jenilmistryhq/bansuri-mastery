@@ -1,7 +1,7 @@
 // Today (#/today) and any single day (#/day/<n>).
-import { h, fmtDate, today } from "../util.js";
+import { h, today } from "../util.js";
 import { getState, update } from "../state.js";
-import { getDay, current, dayState, phaseOf, lessonInfo, milestoneInfo, milestoneState, lastIndex, totals } from "../course.js";
+import { getDay, current, dayState, totals } from "../course.js";
 import { holdGrowth } from "../livestats.js";
 import { listRecordings } from "../recorder.js";
 import { nameOf } from "../core/theory.js";
@@ -19,11 +19,9 @@ import { icon } from "../util.js";
 import { getSettings, setSettings } from "../core/settings.js";
 import { speak, sayButton } from "../voice.js";
 import { stepMeta, plainText } from "../steps.js";
-import { plainCodes } from "../codes.js";
 import { lessonForDay } from "../lessons/index.js";
 import { oneDay } from "../lessons/oneday.js";
 import { practiceLesson, plainBlock } from "../lessons/practice.js";
-import { dayHref } from "../lessons/days.js";
 import { lessonRecord, flatSteps } from "../lesson/player.js";
 import { adaptiveCard, fixToday, messageToast, mondayCard, progressCard, realBansuriCard, reviewsCard, teacherTaskCard, unitStrip, welcomeBackCard } from "./today-cards.js";
 
@@ -93,7 +91,7 @@ function simpleToday(page, cur, day) {
   page.append(
     h("div", { class: "row between simpletop" }, sayButton(["welcome"], "Listen"), langBtn),
     h("div", { class: "simpletiles" },
-      big(day && day.kind === "milestone" ? "#/milestone/" + day.milestone : practiceLesson("p" + cur) ? "#/lesson/p" + cur + "#start" : "#/session/" + cur, "play", "Start practice", "session_start", "primary", day && day.title || "Your next skill"),
+      big("#/course", "play", "Start practice", "session_start", "primary", day && day.title || "Your next skill"),
       big("#/play", "star", "Play a game", "steer_intro"),
       big("#/listen", "listen", "Listen", "listen_intro"),
       big("#/quick", "today", "5 minutes", "quick_intro")));
@@ -114,32 +112,12 @@ export function blockLines(day) {
     plainText(b).then(t => { if (t) text.replaceWith(h("p", { class: "small" }, t)); });
     return h("details", { class: "blockline" },
       h("summary", null, h("span", { class: "stepicon " + b.id, "aria-hidden": "true" }, icon(m.icon)), h("b", null, b.label || m.name), h("span", { class: "small muted" }, b.minutes ? b.minutes + " min" : "")),
-      h("div", { class: "blockbody" }, text,
-        b.read && b.read.length ? h("div", { class: "linklist" }, b.read.map(r => h("a", { href: "#/read/" + r.path + (r.anchor ? "#" + r.anchor : "") }, plainCodes(r.label)))) : null));
+      h("div", { class: "blockbody" }, text));
   }));
   makePlayable(list);
   return list;
 }
 
-// The first screen a new learner sees: what this is, one big button, and the language.
-function firstRun(day) {
-  return h("section", { class: "hero firstrun" },
-    h("h1", null, "Start with your flute"),
-    h("p", { class: "muted" }, "Set up your instrument, find its Sa, and choose your first interactive room."),
-    h("a", { class: "btn primary big", href: "#/rooms/meet-your-flute" }, "Set up my flute"),
-    h("p", { class: "small muted" }, "The path moves when you are ready. Practise on your schedule."));
-}
-
-function welcome() {
-  return h("details", { class: "card" },
-    h("summary", null, h("b", null, "How the course works")),
-    h("ol", { class: "welcome-steps" },
-      h("li", null, h("span", null, h("b", null, "Your first activity sets you up: "), "check your flute, find Sa, and get the tanpura, metronome and tuner ready.")),
-      h("li", null, h("span", null, h("b", null, "Every activity is guided "), "with warm-up, tone, technique, music, ear training and a short log. Timers and tools are built in.")),
-      h("li", null, h("span", null, h("b", null, "Milestones prove progress. "), "You move on by passing practical tests, not by the calendar. A failed test tells you exactly what to practise.")),
-      h("li", null, h("span", null, h("b", null, "Your progress stays on this device. "), "Export a backup in Settings to move it to another device."))),
-    h("p", { class: "small muted" }, "For a 6-hole bansuri. Set or detect your flute's Sa in Me > Flute; the app tunes its notes and drone to match. Already play? ", h("a", { href: "#/settings#already-play" }, "Take the playing test"), " to start at the right phase."));
-}
 
 // The lesson that carries day n (its interactive lesson, or the practice or review day as a lesson),
 // with the day's session folded in as the lesson page plays it; null when the day has none.
@@ -214,7 +192,7 @@ function beforeCard(n, day, ds, action) {
       goal.textContent ? h("p", { class: "todaygoal" }, h("b", null, "Goal:"), " ", goal) : null,
       partWay(at, day, ticked),
       action,
-      h("p", { class: "small muted row todaysub" }, left ? h("span", null, "About " + left + " min left") : null, lesson && lesson.id === "m0" ? null : h("a", { href: "#/session/" + n }, "Step list")),
+      h("p", { class: "small muted row todaysub" }, left ? h("span", null, "About " + left + " min left") : null),
       practiceTime()));
 }
 
@@ -244,7 +222,7 @@ function doneCard(d, cur, cleanups) {
       h("h1", { class: "title donetitle" }, h("span", { class: "donetick", "aria-hidden": "true" }, icon("check")), h("span", null, "Practice session complete")),
       g ? h("p", null, "Longest steady " + (g.key === "any" ? "note" : nameOf(Number(g.key))) + ": ", g.then !== null ? h("span", { class: "muted" }, g.then.toFixed(1) + " s a few weeks ago, ") : null, h("b", null, g.now.toFixed(1) + " s today")) : null,
       rec,
-      h("div", { class: "row todaynext" }, h("span", null, "Your next step is ready"), h("a", { class: "btn", href: dayHref(cur) }, "Keep learning")),
+      h("div", { class: "row todaynext" }, h("span", null, "Your next step is ready"), h("a", { class: "btn", href: "#/course" }, "Keep learning")),
       h("div", { class: "row todayor" }, h("span", { class: "muted" }, "Or:"), h("a", { class: "btn", href: "#/today/quick" }, "5 minutes"),
         getSettings().focus ? null : questGameLink())));
 }
@@ -331,12 +309,9 @@ export async function render(main, { params, view }) {
   const n = isToday ? cur : Math.max(0, Number(params[0]));
   const day = getDay(n);
   const cleanups = [];
-  // One way into a day: #/day/N opens the day's lesson cover (at the step, when part done) or its
-  // milestone, so a day has a single cover (redesign L3).
-  if (!isToday && day) { location.replace(dayHref(n) || "#/session/" + n); return undefined; }
+  if (!isToday && day) { location.replace("#/course"); return undefined; }
   if (!day) { main.append(h("div", { class: "page" }, h("p", null, "That day does not exist."))); return; }
   const ds = dayState(n) || {};
-  const phase = phaseOf(day);
   const s = getState();
   const page = h("div", { class: "page" });
 
@@ -349,91 +324,19 @@ export async function render(main, { params, view }) {
   if (isToday && getSettings().simple) { simpleToday(page, cur, day); main.append(page); return; }
 
   // Status and primary action.
-  let statusChip, action;
-  const blocksDone = Object.values(ds.blocks || {}).filter(Boolean).length;
+  let action;
   if (n === cur) {
-    statusChip = null; // the page itself says this is today
-    const msOpen = day.milestone && milestoneState(day.milestone).status !== "passed";
-    const sessionLabel = blocksDone ? (blocksDone === day.blocks.length ? "Finish this session" : "Resume learning") : (n === 0 ? "Set up my flute" : "Start practising");
-    if (msOpen && day.kind === "milestone") {
-      // A test day: the test is the main action, the session is rehearsal.
-      const ms = milestoneState(day.milestone);
-      action = h("div", { class: "row" },
-        h("a", { class: "btn primary big", href: "#/milestone/" + day.milestone }, ms.status === "failed" ? "Retake the test" : "Take the milestone test"),
-        h("a", { class: "btn", href: "#/session/" + n }, "Rehearse first"));
-      if (ms.status === "failed") statusChip = h("span", { class: "chip warn" }, "Not passed yet");
-    } else if (msOpen) {
-      // A normal day that ends with a short milestone check (Day 0 and M0).
-      action = h("div", { class: "row" },
-        h("a", { class: "btn primary big", href: "#/session/" + n }, sessionLabel),
-        h("a", { class: "btn", href: "#/milestone/" + day.milestone }, "Then complete " + day.milestone));
-    } else if (practiceLesson("p" + n)) {
-      // A practice or review day: its blocks as a lesson, drills from the lessons so far (a review
-      // day opens with a quiz); the step list stays one tap away.
-      const r = lessonRecord("p" + n), started = (r && r.at > 0) || blocksDone, at = lessonAt(n);
-      const label = at ? "Continue: step " + at.step + " of " + at.of : day.kind === "review" ? (started ? "Continue today's review" : "Start today's review") : started ? "Continue today's practice" : "Start today's practice";
-      action = isToday ? h("a", { class: "btn primary big", href: "#/lesson/p" + n + "#start" }, label)
-        : h("div", { class: "row" }, h("a", { class: "btn primary big", href: "#/lesson/p" + n + "#start" }, label), h("a", { class: "btn ghost", href: "#/session/" + n }, "The step list"));
-    } else {
-      action = h("a", { class: "btn primary big", href: "#/session/" + n }, sessionLabel);
-    }
+    const sessionLabel = n === 0 ? "Set up my flute" : "Start practising";
+    action = h("a", { class: "btn primary big", href: "#/course" }, sessionLabel);
   } else if (n < cur) {
-    statusChip = h("span", { class: "chip good" }, "Completed" + (ds.date ? " " + fmtDate(ds.date) : ""));
-    action = h("div", { class: "row" }, h("a", { class: "btn", href: "#/session/" + n }, "Practise this day again"), h("a", { class: "btn primary", href: "#/today" }, "Go to today (Day " + cur + ")"));
+    action = h("div", { class: "row" }, h("a", { class: "btn", href: "#/course" }, "Practise again"), h("a", { class: "btn primary", href: "#/today" }, "Go to today (Day " + cur + ")"));
   } else {
-    statusChip = h("span", { class: "chip mutedc" }, "Locked");
     action = h("p", { class: "notice info" }, "This day unlocks after Day " + (n - 1) + ". You can read ahead, but practise in order: each day builds on the last.");
   }
 
   // Today has a page of its own (redesign 05 L1, L1b); the day's step list, readings, milestone and
   // its neighbours are on the day's cover and in Course.
-  if (isToday) {
-    todayHome(page, { n, day, ds, action, cleanups });
-    main.append(page);
-    return () => cleanups.forEach(f => f());
-  }
-
-  page.append(h("section", { class: "hero" },
-    h("span", { class: "eyebrow" }, (phase ? "Phase " + phase.id + ": " + phase.title : "") + (day.week ? " - Week " + day.week : "") + " - Day " + n + (day.repeatOf !== null ? " (repeats Day " + day.repeatOf + ")" : "")),
-    h("h1", { class: "title" }, day.title || ("Day " + n)),
-    h("div", { class: "row" }, statusChip, h("span", { class: "chip mutedc" }, KIND_LABEL[day.kind] || "Practice"), day.minutes ? h("span", { class: "chip mutedc" }, "About " + day.minutes + " min") : null,
-      day.milestone ? h("a", { class: "chip warn", href: "#/milestone/" + day.milestone }, "Milestone " + day.milestone) : null),
-    action));
-
-  // Two columns on a wide screen: the practice itself, and everything around it.
-  const mainCol = h("div", { class: "todaymain" }), side = h("aside", { class: "todayside", "aria-label": "Your progress and extras" });
-  page.append(h("div", { class: "todaygrid" }, mainCol, side));
-
-  mainCol.append(h("section", { class: "card" },
-    h("div", { class: "row between" }, h("h2", null, "The session"), h("span", { class: "small muted" }, day.blocks.reduce((a, b) => a + (b.minutes || 0), 0) + " min planned")),
-    blockLines(day),
-    day.pass ? h("p", { class: "small passline" }, h("b", null, "To pass: "), day.pass) : null));
-
-  // Lessons to read.
-  const lessons = (day.lessons || []).map(id => [id, lessonInfo(id)]).filter(([, l]) => l);
-  if (lessons.length) {
-    mainCol.append(h("section", { class: "card" }, h("h2", null, "Read for this day"),
-      h("div", { class: "lessonlinks" }, lessons.map(([id, l]) => h("a", { class: "lessonlink", href: "#/read/" + l.path }, icon("read"), h("span", null, h("span", { class: "small muted" }, id), " ", l.title))))));
-  }
-
-  // Milestone summary.
-  if (day.milestone) {
-    const info = milestoneInfo(day.milestone);
-    const ms = milestoneState(day.milestone);
-    mainCol.append(h("section", { class: "card" }, h("h2", null, "Milestone " + day.milestone + ": " + (info ? info.title : "")),
-      h("p", null, "Milestones are the only proof of progress in this course. Pass every required item to unlock the next day."),
-      h("div", { class: "row" }, h("span", { class: "chip " + (ms.status === "passed" ? "good" : ms.status === "failed" ? "warn" : "mutedc") }, ms.status === "passed" ? "Passed" : ms.status === "failed" ? "Not passed yet" : "Not taken"),
-        h("span", { class: "small muted" }, ms.attempts.length + " attempt" + (ms.attempts.length === 1 ? "" : "s")),
-        h("a", { href: "#/milestone/" + day.milestone }, "Open the test"))));
-  }
-
-  // Neighbours.
-  page.append(h("nav", { class: "pager" },
-    n > 0 ? h("a", { class: "btn ghost", href: "#/day/" + (n - 1) }, "Day " + (n - 1)) : h("span"),
-    h("a", { class: "btn ghost", href: "#/course" }, "Course"),
-    n < lastIndex() + 200 ? h("a", { class: "btn ghost", href: "#/day/" + (n + 1) }, "Day " + (n + 1)) : h("span")));
-  if (phase) page.append(h("p", { class: "small muted" }, "This day comes from the ", h("a", { href: "#/read/" + phase.doc }, "Phase " + phase.id + " roadmap"), "."));
-
+  todayHome(page, { n, day, ds, action, cleanups });
   main.append(page);
   return () => cleanups.forEach(f => f());
 }

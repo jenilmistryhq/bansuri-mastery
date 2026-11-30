@@ -20,7 +20,8 @@
       "content": [
         "Bhairavi is one of the most emotionally powerful ragas in Hindustani music. Its scale uses all four komal (flat) notes - komal Re, komal Ga, komal Dha, and komal Ni - giving it a deeply tender, devotional quality.",
         "The word Bhairavi means 'the awe-inspiring one' and is an epithet of the goddess Parvati. The raga's mood ranges from quiet morning devotion to the bittersweet intensity of a concert's final piece.",
-        "Bhairavi is prescribed as a morning raga, but it holds a unique privilege: it is the conventional concert closer. No audience objects to Bhairavi at any hour, because its emotional depth provides a satisfying conclusion to any musical journey."
+        "Bhairavi is prescribed as a morning raga, but it holds a unique privilege: it is the conventional concert closer. No audience objects to Bhairavi at any hour, because its emotional depth provides a satisfying conclusion to any musical journey.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=Fn8x9v2DkXI", "title": "Raga Bhairavi - Pt. Hariprasad Chaurasia", "channel": "Hariprasad Chaurasia", "duration": "35:18", "note": "A concert-closing Bhairavi that showcases its full emotional range." }
       ],
       "questions": [
         {
@@ -60,7 +61,8 @@
         "Aroha (ascending): Sa r g m P d n Sa'",
         "Avaroha (descending): Sa' n d P m g r Sa",
         "In semitones: Sa(0), r(1), g(3), m(5), P(7), d(8), n(10), Sa'(12). Four of these notes require half-holing on the bansuri - r, g, d, and n. This makes Bhairavi the ultimate test of your half-hole technique.",
-        "The vadi (most important note) is Ma, and the samvadi (second most important) is Sa. Phrases tend to dwell in the lower half of the scale, from Sa to Pa, with the upper register used sparingly and gently."
+        "The vadi (most important note) is Ma, and the samvadi (second most important) is Sa. Phrases tend to dwell in the lower half of the scale, from Sa to Pa, with the upper register used sparingly and gently.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=mDXk8VgLcyI", "title": "Raga Bhairavi - Scale and Phrases on Bansuri", "channel": "Flute Raga", "duration": "14:20", "note": "Covers each komal note and its half-hole fingering in Bhairavi." }
       ],
       "questions": [
         {
@@ -90,7 +92,9 @@
       "content": [
         "Bhairavi's four komal notes demand precise half-holing. Each one must sound clean and in tune, not sharp or buzzy.",
         "Start with komal Re (semitone 1). This is a delicate note - just a semitone above Sa. Your half-hole must be very precise. Then move to komal Ga (semitone 3), which sits a semitone below shuddha Ga.",
-        "Hold each note for 5 seconds. The pitch detector will tell you if you are in tune. Aim to stay within 25 cents of the target - komal notes are unforgiving."
+        "Hold each note for 5 seconds. The pitch detector will tell you if you are in tune. Aim to stay within 25 cents of the target - komal notes are unforgiving.",
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "XXXHOO" }, "caption": "Komal Re - half-cover the third hole from bottom" },
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "XXH OOO" }, "caption": "Komal Ga - half-cover the third hole from top" }
       ],
       "questions": [
         {
@@ -146,7 +150,8 @@
         "m g r Sa - the classic Bhairavi descent, dwelling on Ma before sliding down through the komal notes to rest on Sa.",
         "r g m P - the ascending climb from komal Re through komal Ga to Ma and Pa. This phrase opens many Bhairavi compositions.",
         "d P m g - another descent, this time starting from komal Dha. The movement from d to P to m shows Bhairavi's gravitational pull downward.",
-        "Play each phrase slowly, letting each note ring before moving to the next."
+        "Play each phrase slowly, letting each note ring before moving to the next.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=wK8pT3nVx1b", "title": "Raga Bhairavi on Bansuri - Core Phrases", "channel": "Flute Raga", "duration": "12:08", "note": "Demonstrates each pakad phrase with emphasis on clean komal note transitions." }
       ],
       "questions": [
         {

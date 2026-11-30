@@ -8,7 +8,15 @@
       "content": [
         "Not all Indian music follows the strict rules of khayal or dhrupad. A rich world of light classical genres exists alongside them: thumri, dadra, bhajan, and ghazal. These forms offer more emotional freedom, a closer connection to poetry and devotion, and a directness that classical formality sometimes masks.",
         "Light classical is not 'lesser' music. It demands a different kind of mastery. Where classical demands raga purity and technical command, light classical demands emotional authenticity - the ability to make a listener feel something deeply with simple means.",
-        "Many of the most beloved bansuri recordings are in light classical style. These genres are often the bridge that first draws listeners into the world of Indian music."
+        "Many of the most beloved bansuri recordings are in light classical style. These genres are often the bridge that first draws listeners into the world of Indian music.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Rq5kN2Fhb4E",
+          "title": "Thumri Style on Bansuri - Light Classical",
+          "channel": "Flute Raga",
+          "duration": "10:30",
+          "note": "The romantic, flexible approach of thumri compared to strict khayal."
+        }
       ],
       "questions": [
         {
@@ -58,14 +66,26 @@
         "Thumri is the queen of light classical music. The word may come from 'thumakna' (to walk with a dancing gait), reflecting the genre's connection to Kathak dance. It emerged in the courts of Lucknow and Benaras in the 18th-19th centuries.",
         "The themes of thumri are almost always romantic and devotional - often the love between Radha and Krishna, expressed through longing, playfulness, teasing, and tenderness. The text paints a scene: Krishna playing his flute by the river, Radha waiting in the moonlight, the joy and pain of separation and reunion.",
         "The key technique of thumri is bol-banao: the art of elaborating the meaning of the text through melody. Each important word is stretched, decorated, repeated with different melodic treatments, and given its full emotional weight. A single word like 'piya' (beloved) might be rendered ten different ways, each revealing a different shade of longing.",
-        "Lucknow (Purab ang) and Benaras (Poorab ang) are the two main thumri gharanas. Lucknow style is more refined and delicate; Benaras style is more intense and powerful."
+        "Lucknow (Purab ang) and Benaras (Poorab ang) are the two main thumri gharanas. Lucknow style is more refined and delicate; Benaras style is more intense and powerful.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V8nJk3Pm2w",
+          "title": "Light Classical Forms - Thumri, Dadra, Bhajan",
+          "channel": "Indian Classical Explained",
+          "duration": "9:15",
+          "note": "How different light classical forms use raga in their own way."
+        }
       ],
       "questions": [
         {
           "type": "type",
           "prompt": "What is the technique of elaborating a text's meaning through melody called?",
           "answer": "bol-banao",
-          "accept": ["bol-banao", "bol banao", "bolbanao"],
+          "accept": [
+            "bol-banao",
+            "bol banao",
+            "bolbanao"
+          ],
           "points": 10
         },
         {
@@ -176,7 +196,10 @@
           "type": "type",
           "prompt": "How many beats does Dadra taal have?",
           "answer": "6",
-          "accept": ["6", "six"],
+          "accept": [
+            "6",
+            "six"
+          ],
           "points": 10
         }
       ]
@@ -314,7 +337,11 @@
           "type": "type",
           "prompt": "What is each couplet in a ghazal called?",
           "answer": "sher",
-          "accept": ["sher", "she'r", "shair"],
+          "accept": [
+            "sher",
+            "she'r",
+            "shair"
+          ],
           "points": 10
         }
       ]
@@ -334,7 +361,17 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 3, 5, 7, 5, 3, 2, 0],
+          "phrase": [
+            0,
+            2,
+            3,
+            5,
+            7,
+            5,
+            3,
+            2,
+            0
+          ],
           "prompt": "Play a simple Kafi phrase: Sa Re ga Ma Pa Ma ga Re Sa - feel the warmth",
           "points": 15
         },

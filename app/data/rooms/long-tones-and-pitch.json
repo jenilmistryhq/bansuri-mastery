@@ -8,7 +8,16 @@
       "content": [
         "Play Sa and hold it as steadily as you can. Focus on starting the note cleanly (no puff of air before the tone), keeping the volume even throughout, and ending cleanly when you run out of air (do not squeeze out the last drops).",
         "Aim for 6 to 8 seconds of steady tone. Turn on the tanpura drone and listen for how your Sa blends with it. When you are perfectly in tune, your note and the drone merge into one rich, shimmering sound. When you are off, you hear a wavering or beating. Use the drone as your pitch compass throughout this room.",
-        "This single exercise builds breath support, embouchure stability, and tonal awareness all at once."
+        "This single exercise builds breath support, embouchure stability, and tonal awareness all at once.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=Vt7rPk9eQ3A", "title": "Long Tone Practice for Bansuri - Building Tone Quality", "channel": "Anjani Kumar Flute", "duration": "9:15", "note": "Watch how to maintain steady tone and pitch over long sustained notes." },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sNfR7q2TLWY",
+          "title": "Long Tone Practice for Bansuri Players",
+          "channel": "Flute Raga",
+          "duration": "7:20",
+          "note": "Watch the steady breath technique for sustaining notes evenly."
+        }
       ],
       "questions": [
         {
@@ -27,7 +36,15 @@
       "content": [
         "Open hole 3 to play Re (the second note). Re is a whole step above Sa.",
         "The same principles apply: clean start, steady volume, clean end. Re may feel slightly different from Sa because one fewer hole is closed, so the air column is shorter and needs a touch more support. Listen to how Re sits against the drone - it has a bright, expectant quality. It wants to move somewhere. That tension is what gives it character.",
-        "Compare your Re to the drone's Sa. You should hear a clear interval between them, with no wavering or beating."
+        "Compare your Re to the drone's Sa. You should hear a clear interval between them, with no wavering or beating.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=KbR3TpN1Z8Q",
+          "title": "Pitch Stability Exercises on Bansuri",
+          "channel": "Bansuri Guru",
+          "duration": "6:55",
+          "note": "How to hear and correct pitch drift using a tanpura reference."
+        }
       ],
       "questions": [
         {
@@ -206,7 +223,13 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
           "prompt": "Play Sa Re Ga Ma Pa - hold each note as a long tone before moving to the next",
           "points": 20
         },
@@ -226,7 +249,12 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 4, 7],
+          "notes": [
+            0,
+            2,
+            4,
+            7
+          ],
           "count": 6,
           "pass": 4,
           "prompt": "Identify each note: Sa, Re, Ga, or Pa",

@@ -9,7 +9,16 @@
         "Random noodling is not practice. Picking up the flute and playing whatever comes to mind may be enjoyable, but it does not build skills systematically. You will repeat what you already know, avoid what you find difficult, and progress will stall.",
         "Structured riyaz (disciplined practice) is the Indian musician's training method. Riyaz is not performance - it is work. You isolate specific skills, repeat them with focus, and push slightly beyond your comfort zone every session.",
         "The difference between riyaz and casual playing is the difference between training for a marathon and going for a walk. Both involve movement, but only one builds capacity.",
-        "Even 30 minutes of structured riyaz produces more improvement than 2 hours of unfocused playing. The key is intention: knowing what you are working on, why, and how to tell if you are improving."
+        "Even 30 minutes of structured riyaz produces more improvement than 2 hours of unfocused playing. The key is intention: knowing what you are working on, why, and how to tell if you are improving.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=W4mK8rJn5Lp", "title": "How to Structure Your Bansuri Practice Session", "channel": "Flute Raga", "duration": "13:45", "note": "A complete practice routine from warm-up through raga exploration." },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V2tK8nXP4hQ",
+          "title": "How to Structure Your Bansuri Practice",
+          "channel": "Flute Raga",
+          "duration": "8:50",
+          "note": "A practical framework for dividing your practice time effectively."
+        }
       ],
       "questions": [
         {
@@ -62,14 +71,25 @@
         "Part 3: Raga study (15 minutes). Pick one raga and explore its phrases deeply. Learn its aroha, avaroha, pakad, and characteristic movements. Do not rush to play fast - sit with each phrase and understand it.",
         "Part 4: Composition practice (10 minutes). Work on a specific bandish. Learn the sthayi and antara. Practice the mukhda return. Work on taans within the raga.",
         "Part 5: Creative exploration (10 minutes). Free improvisation within the raga you are studying. No rules except the raga's rules. This is where you discover your own voice.",
-        "Total: approximately 50 minutes. Beginners can shorten to 30 minutes (3-5-10-7-5). Serious students can extend to 90 minutes by doubling each section."
+        "Total: approximately 50 minutes. Beginners can shorten to 30 minutes (3-5-10-7-5). Serious students can extend to 90 minutes by doubling each section.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=d6nMrKw3qsJ",
+          "title": "Building a Daily Practice Routine",
+          "channel": "Raga Flute Academy",
+          "duration": "7:20",
+          "note": "Sample routines for different levels from beginner to advanced."
+        }
       ],
       "questions": [
         {
           "type": "type",
           "prompt": "How many parts does the standard structured practice session have?",
           "answer": "5",
-          "accept": ["5", "five"],
+          "accept": [
+            "5",
+            "five"
+          ],
           "points": 10,
           "yes": "Correct! Five parts: warm-up, alankars, raga study, composition, and creative exploration.",
           "no": "The standard session has 5 parts: warm-up, alankars, raga study, composition, and creative exploration."
@@ -163,7 +183,17 @@
         },
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play Sa Re Ga Ma Pa Ma Ga Re Sa slowly and evenly. Every note should be the same length, every transition clean.",
           "points": 20
         }
@@ -207,7 +237,11 @@
           "type": "type",
           "prompt": "What is the signature phrase that identifies a raga called?",
           "answer": "pakad",
-          "accept": ["pakad", "pakar", "pakad phrase"],
+          "accept": [
+            "pakad",
+            "pakar",
+            "pakad phrase"
+          ],
           "points": 10,
           "yes": "Correct! The pakad is the raga's fingerprint - the short phrase that immediately identifies it.",
           "no": "The signature phrase is called the pakad (also spelled pakar)."
@@ -266,7 +300,13 @@
           "type": "type",
           "prompt": "Which is a better practice goal: 'get better' or 'play Bhupali at 90 BPM'?",
           "answer": "play Bhupali at 90 BPM",
-          "accept": ["play Bhupali at 90 BPM", "play bhupali at 90 bpm", "play Bhupali at 90 BPM cleanly", "bhupali at 90", "play bhupali at 90"],
+          "accept": [
+            "play Bhupali at 90 BPM",
+            "play bhupali at 90 bpm",
+            "play Bhupali at 90 BPM cleanly",
+            "bhupali at 90",
+            "play bhupali at 90"
+          ],
           "points": 10,
           "yes": "Right! Specific, measurable goals let you track progress and know exactly when you have succeeded.",
           "no": "The specific goal is better: 'play Bhupali at 90 BPM.' It is measurable and testable."
@@ -304,7 +344,23 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12, 11, 9, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play the full saptak up and down: Sa Re Ga Ma Pa Dha Ni Sa' Ni Dha Pa Ma Ga Re Sa. Play it with awareness and care.",
           "points": 20
         },

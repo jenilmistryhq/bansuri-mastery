@@ -3,7 +3,7 @@
 // Me > Flute's Check my flute (#/me/flute/check): a recording of each note, checked against the chart.
 import { h } from "../util.js";
 import { mountBench } from "../bench/bench.js";
-import { recordEar } from "./session.js";
+import { recordEar } from "../session-utils.js";
 import { bestHold } from "../livestats.js";
 import { backHead } from "../backhead.js";
 

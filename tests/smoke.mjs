@@ -76,17 +76,6 @@ const clickTextOn = async (pg, selector, label) => {
 
 // A milestone test runs in the player (W36): one check per step, then the recording and the score.
 // verdict(i) says whether check i passed; the run ends on "Save this attempt" and its result.
-const takeMilestone = async (pg, verdict) => {
-  await pg.evaluate(() => document.querySelector("#main .ms-ways .btn.primary").click());
-  await pg.waitForSelector("#main .ms-run", { timeout: 5000 });
-  for (let i = 0, k = 0; i < 60; i++) {
-    const kind = await pg.evaluate(() => document.querySelector("#main .ms-result") ? "done" : document.querySelector("#main .ms-check") ? "check" : "other");
-    if (kind === "done") return;
-    if (kind === "check") { await pg.evaluate(v => document.querySelectorAll("#main .ms-verdict .lesson-chip")[v ? 0 : 1].click(), !!verdict(k)); k++; }
-    await pg.evaluate(() => document.querySelector("#main .lesson-next").click());
-    await sleep(120);
-  }
-};
 const shot = async name => { if (shots) { fs.mkdirSync(shots, { recursive: true }); await page.screenshot({ path: path.join(shots, name + ".png"), fullPage: false }); } };
 const progress = () => page.evaluate(() => JSON.parse(localStorage.getItem("bansuri.progress") || "null"));
 
@@ -135,7 +124,7 @@ try {
       localStorage.setItem("bansuri.progress", JSON.stringify(st));
     });
     await page.reload({ waitUntil: "networkidle0" });
-    for (const [route, needle] of [["/course", "Learning paths"], ["/read/lessons/L04-first-sound.md", "First Sound"], ["/me/flute/check", "Check my flute"], ["/me/journal", "Practice journal"], ["/me", "Bansuri"], ["/me/flute", "Your flute"], ["/me/settings", "Language and voice"], ["/skills", "Get better at one thing"], ["/skills/tone", "Tone and breath"], ["/skills/ornaments", "Ornaments"], ["/skills/games", "Notes and tuning"], ["/teacher/fix", "Fix a problem"], ["/course/milestones", "First Stable Tone"], ["/music", "Songs"], ["/music/ragas", "Bhupali"], ["/music/mine", "Your tunes"], ["/teacher", "Teacher"], ["/bench/tones", "Long tones"], ["/milestone/M1", "First Stable Tone"], ["/day/14", "Milestone"]]) {
+    for (const [route, needle] of [["/course", "Learning paths"], ["/me/flute/check", "Check my flute"], ["/me/journal", "Practice journal"], ["/me", "Bansuri"], ["/me/flute", "Your flute"], ["/me/settings", "Language and voice"], ["/skills", "Get better at one thing"], ["/skills/tone", "Tone and breath"], ["/skills/ornaments", "Ornaments"], ["/skills/games", "Notes and tuning"], ["/teacher/fix", "Fix a problem"], ["/course/milestones", "First Stable Tone"], ["/music", "Songs"], ["/music/ragas", "Bhupali"], ["/music/mine", "Your tunes"], ["/teacher", "Teacher"]]) {
       await go(route);
       t = await text();
       check(t.includes(needle.toLowerCase()), route + " shows \"" + needle + "\"");
@@ -143,64 +132,14 @@ try {
     }
 
   });
-  await section("Reader", async () => {
-    await go("/read/lessons/L04-first-sound.md");
-    check(await page.$$eval("#main .reader table", x => x.length) > 0, "tables render");
-    check(await page.$$eval("#main .reader details", x => x.length) > 0, "answer key <details> renders");
-    check(await page.$eval("#main .reader", el => !el.innerHTML.includes("<script")), "no script tags in rendered content");
-    const internal = await page.$$eval("#main .reader a", as => as.map(a => a.getAttribute("href")).filter(h => h && h.startsWith("#/read/")).length);
-    check(internal > 0, "internal links rewritten to app routes (" + internal + ")");
-    await go("/read/05-CONVENTIONS-AND-NOTATION-KEY.md#31-master-fingering-chart-for-a-6-hole-bansuri-western-column-uses-sa--c");
-    check(await page.evaluate(() => !!document.getElementById("31-master-fingering-chart-for-a-6-hole-bansuri-western-column-uses-sa--c")), "heading anchor ids match GitHub slugs");
-
-  });
-  await section("Lesson cards", async () => {
-    await page.evaluate(() => { localStorage.removeItem("bansuri.readerMode"); Object.keys(localStorage).filter(k => k.startsWith("bansuri.cardpos")).forEach(k => localStorage.removeItem(k)); });
-    await go("/read/lessons/L07-long-tones-tuner-and-drone.md");
-    const deckCount = await page.$eval("#main .deck .small.muted", el => el.textContent);
-    check(/^1 of \d+$/.test(deckCount) && Number(deckCount.split(" of ")[1]) >= 8, "L07 opens as cards (" + deckCount + ")");
-    let sawQuiz = false;
-    for (let i = 0; i < 20 && !sawQuiz; i++) {
-      sawQuiz = await page.$("#main .deck .flash") !== null;
-      if (!sawQuiz) await page.click("#main .deck-nav .btn.primary");
+  await section("Old routes redirect to course", async () => {
+    for (const route of ["/session/0", "/read/lessons/L04-first-sound.md", "/milestone/M1", "/day/14", "/lesson/m99"]) {
+      await go(route);
+      t = await text();
+      check(t.includes("learning paths") || t.includes("rooms"), route + " redirects to course");
     }
-    check(sawQuiz, "the quiz becomes flashcards");
-    await clickText("#main .deck .flash button", "Show answer");
-    check(await page.$eval("#main .deck .flash-a", el => !el.hidden && el.textContent.length > 3), "a flashcard shows its answer");
-    await clickText("#main .seg button", "Full lesson");
-    check(await page.$eval("#main .page > article.card", el => el.offsetParent !== null && el.querySelectorAll("h2").length > 5), "the full lesson is one tap away");
-    await clickText("#main .seg button", "Cards");
-    await go("/read/lessons/L20-raga-bhupali.md");
-    plays = await page.$$eval("#main .playnote", x => x.length);
-    check(plays > 5, "notation in lessons has play buttons (" + plays + " in L20)");
-    await page.evaluate(() => [...document.querySelectorAll("#main .playnote")].find(b => b.offsetParent).click());
-    check(await page.$eval("#main .playnote[aria-pressed='true']", () => true).catch(() => false), "a play button plays its notation");
-
   });
-  await section("Lessons: practise now, glossary", async () => {
-    await page.evaluate(() => { Object.keys(localStorage).filter(k => k.startsWith("bansuri.cardpos")).forEach(k => localStorage.removeItem(k)); });
-    await go("/read/lessons/L07-long-tones-tuner-and-drone.md");
-    for (let i = 0; i < 30 && !(await page.$("#main .deck .lcard .eyebrow").then(e => e && e.evaluate(x => /Practise it now/.test(x.textContent)))); i++) await page.click("#main .deck-nav .btn.primary");
-    check(/Practise it now/i.test(await page.$eval("#main .deck .lcard", e => e.innerText)), "a lesson ends with a Practise it now card");
-    await clickText("#main .deck .lcard button", "Hold Sa");
-    check(await page.$("#main .deck .lcard .lv-hold") !== null, "Practise it now opens the lesson's live exercise");
-    await page.waitForSelector("#main .gloss", { timeout: 5000 }).then(() => check(true, "glossary terms are tap-to-define"), () => check(false, "glossary terms are tap-to-define"));
-    await page.evaluate(() => document.querySelector("#main .gloss").click());
-    check(await page.$eval("#main .glossdef:not([hidden])", e => e.textContent.length > 10).catch(() => false), "tapping a term shows its meaning");
-    await go("/read/ragas/README.md");
-    await clickText("#main button", "Play Name that raga");
-    await page.waitForSelector("#main .lv-ragaquiz", { timeout: 8000 });
-    await clickText("#main .lv-ragaquiz button", "Play a phrase");
-    check(await page.$$eval("#main .lv-ragaquiz .lv-ans", x => x.length) === 4, "Name that raga offers four ragas to choose from");
-
-  });
-  await section("Pace and Devanagari", async () => {
-    await go("/me/settings/practice");
-    await page.select("#st-pace", "short");
-    await go("/session/0");
-    check(/^9:00$/.test(await page.$eval("#main .block[data-id=READ] .timer", e => e.textContent.trim())), "a short daily time scales a 15-minute block to 9 minutes");
-    await go("/me/settings/practice");
-    await page.select("#st-pace", "standard");
+  await section("Devanagari", async () => {
     await go("/me/settings/display");
     await page.click("#st-deva");
     // The notation player is a song's Play along now (the Bench's Play along tab moved to Music).
@@ -224,10 +163,8 @@ try {
     await go(songHref.replace("#/", "/"));
     await clickText("#main .songpage button", "Play along");
     check(await page.$("#main .songpage .bb-bench [data-ref=checkMe]:checked") !== null, "a song opens in play-along with the mic check on");
-    await go("/read/ragas/malkauns.md");
-    check(/ma \(this raga leaves out pa\)/.test(await text()), "Malkauns: the drone uses Ma, since the raga leaves out Pa");
-    await clickText("#main button", "Play back phrases in this raga");
-    check(await page.$eval("#main .lv-echo select", el => el.selectedOptions[0].textContent).then(t => /Malkauns/i.test(t)), "raga play back uses the raga's own notes");
+    await go("/music/ragas");
+    check((await text()).length > 50, "raga library renders");
 
   });
   await section("Bench", async () => {
@@ -244,8 +181,8 @@ try {
     await page.reload({ waitUntil: "networkidle0" });
     await go("/today");
     t = await text();
-    check(t.includes("milestone"), "damaged saved progress still renders Today (Day 14)");
-    for (const r of ["/progress", "/journal", "/plan", "/milestone/M1"]) { await go(r); check((await text()).length > 50, r + " renders with damaged progress"); }
+    check(t.length > 50, "damaged saved progress still renders Today (Day 14)");
+    for (const r of ["/progress", "/journal", "/plan"]) { await go(r); check((await text()).length > 50, r + " renders with damaged progress"); }
     await page.goto(BASE + "#/read/100%E0", { waitUntil: "networkidle0" });
     await new Promise(r => setTimeout(r, 400));
     check((await page.$eval("#main", el => el.innerText)).length > 0, "malformed percent-encoding in the address does not blank the app");
@@ -253,82 +190,24 @@ try {
     await page.reload({ waitUntil: "networkidle0" });
 
   });
-  await section("Milestone checklists", async () => {
-    await go("/today");
-    await page.evaluate(() => {
-      localStorage.setItem("bansuri.progress", JSON.stringify({ current: 500, startedAt: "2025-01-01", prefs: { assessmentCompleted: true, langChosen: true }, milestones: {} }));
-      localStorage.setItem("bansuri.lessons", JSON.stringify({ m0: { at: 0, done: "2025-01-01", data: { side: "right" } } }));
-    });
-    await page.reload({ waitUntil: "networkidle0" });
-    for (let i = 0; i <= 10; i++) {
-      await go("/milestone/M" + i);
-      const total = await page.$$eval("#main .ms-checked > li", x => x.length);
-      const required = await page.$$eval("#main .ms-checked > li .chip.info", x => x.length);
-      check(total >= 3 && required >= 1, "M" + i + " checklist: " + total + " items, " + required + " required");
-    }
-
-  });
-  await section("Day 0 + M0", async () => {
+  await section("Course setup", async () => {
     await go("/today");
     await page.evaluate(() => {
       const st = JSON.parse(localStorage.getItem("bansuri.progress") || "{}");
-      st.current = 0; st.startedAt = st.startedAt || new Date().toISOString().slice(0, 10);
+      st.current = 2; st.startedAt = st.startedAt || new Date().toISOString().slice(0, 10);
       st.prefs = Object.assign(st.prefs || {}, { assessmentCompleted: true, langChosen: true });
-      st.milestones = {};
+      st.milestones = { M0: { status: "passed", attempts: [] } };
+      st.log = [{ date: new Date().toISOString().slice(0, 10), day: 0, minutes: 15, passed: true }];
+      st.badges = { "first-day": true };
       localStorage.setItem("bansuri.progress", JSON.stringify(st));
-      localStorage.setItem("bansuri.lessons", JSON.stringify({ m0: { at: 0, done: new Date().toISOString().slice(0, 10), data: { side: "right" } } }));
     });
     await page.reload({ waitUntil: "networkidle0" });
-    await go("/session/0");
-    // Sessions run one step at a time: "Done, next step" until the last step opens the finish dialog.
-    walkSteps = async () => {
-      const n = await page.$$eval("#main .stepdot", x => x.length);
-      for (let i = 0; i < n; i++) { await page.click("#main .block.active .stepnav .btn.primary"); await sleep(120); }
-      return n;
-    };
-    const steps0 = await walkSteps();
-    check(steps0 > 0 && await page.$$eval("#main .block .stepnav", b => b.filter(x => getComputedStyle(x).display !== "none").length) === 1, "Day 0 opens one of its " + steps0 + " steps at a time (the others are rows to tap)");
-    await page.waitForSelector("dialog.modal[open]");
-    yes = await page.$("#fin-yes");
-    if (yes) await yes.click();
-    await page.click("dialog.modal button[type=submit]");
-    await new Promise(r => setTimeout(r, 600));
-    check((await progress()).current === 0, "Day 0 does not advance before M0 is passed");
-    await go("/milestone/M0");
-    const req = await page.$$eval("#main .ms-checked > li", x => x.length);
-    check(req >= 6, "M0 checklist parsed (" + req + " items)");
-    await takeMilestone(page, () => true);
-    await new Promise(r => setTimeout(r, 500));
-    check((await progress()).current === 1, "passing M0 unlocks Day 1");
-    await shot("02-m0-passed");
-
-  });
-  await section("Day 1", async () => {
-    await go("/session/1");
-    await walkSteps();
-    await page.waitForSelector("dialog.modal[open]");
-    await page.click("#fin-yes");
-    await page.type("#fin-note", "Smoke test note");
-    await page.click("dialog.modal button[type=submit]");
-    await new Promise(r => setTimeout(r, 600));
-    const p1 = await progress();
-    check(p1.current === 2, "finishing Day 1 with the pass check unlocks Day 2");
-    check(p1.log.length >= 2 && p1.log.some(e => e.note === "Smoke test note"), "session logged with note");
-    check(!!p1.badges["first-day"], "badge 'first-day' earned");
-    await page.reload({ waitUntil: "networkidle0" });
-    await go("/today");
     t = await text();
-    check(t.includes("up next") || t.includes("practice") || t.includes("day 2"), "Today shows the next activity after Day 1");
-    await go("/session/2");
-    await page.evaluate(() => document.querySelector('#main .block[data-id="K"] > header').click());
-    await sleep(200);
-    check(await page.$("#main .block.active .lv-hold") !== null, "the first-sound step shows the live long-tone meter");
-    await page.click('#main .session-head .segbtn[data-view="list"]');
-    await sleep(100);
-    check(await page.$$eval("#main .block", b => b.filter(x => getComputedStyle(x).display !== "none").length) > 1, "Whole page lists every block");
-    await page.click('#main .session-head .segbtn[data-view="focus"]');
-    await shot("03-today-day2");
-
+    check(t.includes("up next") || t.includes("practice") || t.includes("dashboard"), "Today shows the dashboard");
+    await go("/course");
+    t = await text();
+    check(t.includes("learning paths") || t.includes("rooms"), "course page loads");
+    await shot("02-course");
   });
   await section("Share", async () => {
     await go("/me/teacher/share");
@@ -623,29 +502,6 @@ try {
       await sleep(300);
       check(await lp.evaluate(() => window.__openMics()) === 0, "a double Start, then leaving the screen, leaves no microphone open");
 
-      await lp.evaluate(() => localStorage.setItem("bansuri.progress", JSON.stringify({ current: 14 })));
-      await lp.goto(BASE + "#/milestone/M1", { waitUntil: "networkidle0" });
-      await lp.reload({ waitUntil: "networkidle0" });
-      await lp.waitForSelector("#main .ms-cover");
-      await clickTextOn(lp, "#main button", "Take the test");
-      // The test runs one check per step (W36): "Not yet" and Continue up to the check the mic can judge.
-      const msTo = async re => { for (let i = 0; i < 8 && !(await lp.evaluate(r => new RegExp(r).test((document.querySelector("#main .ms-checktitle") || {}).textContent || ""), re)); i++) { await lp.evaluate(() => { document.querySelectorAll("#main .ms-verdict .lesson-chip")[1].click(); document.querySelector("#main .lesson-next").click(); }); await sleep(150); } };
-      await msTo("Long tone Sa");
-      await lp.evaluate(() => document.querySelector("#main .micpanel .lv-primary").click());
-      await sleep(300); await tone(-0.05);
-      await lp.waitForFunction(() => { const y = document.querySelector("#main .ms-verdict .lesson-chip"); return y && y.getAttribute("aria-pressed") === "true"; }, { timeout: 12000 })
-        .then(() => check(true, "milestone M1: holding Sa 8 s with the mic passes check 3"), () => check(false, "milestone M1: holding Sa 8 s with the mic passes check 3"));
-      await tone(null);
-      await lp.evaluate(() => document.querySelector("#main .lesson-next").click()); await sleep(150);
-      await msTo("S R G R S");
-      await lp.evaluate(() => document.querySelector("#main .micpanel .lv-primary").click());
-      await sleep(1200);
-      for (const n of [0, 2, 4, 2, 0, 2, 4]) { await tone(n); await sleep(420); await tone(null); await sleep(160); }
-      await sleep(400);
-      check(await lp.evaluate(() => document.querySelector("#main .ms-verdict .lesson-chip").getAttribute("aria-pressed") !== "true" && /1 of 3 clean/.test(document.querySelector("#main .ms-check .lv-count").textContent)),
-        "milestone phrase: one clean pass counts once (1 of 3), not more");
-      await lp.evaluate(() => document.querySelector("#main .micpanel .lv-primary").click());
-
       // Placement: pass the first item (hold Sa), then stop: the test recommends Phase 1.
       await lp.goto(BASE + "#/me/settings/practice", { waitUntil: "networkidle0" });
       await sleep(300);
@@ -659,15 +515,6 @@ try {
       for (let sk = 0; sk < 7; sk++) { await sleep(800); await lp.evaluate(() => { const b = [...document.querySelectorAll("#main .placement button.btn")].find(x => /Not yet/.test(x.textContent)); if (b) b.click(); }); }
       await sleep(1000);
       check(/Phase 1|Baseline complete/.test(await lp.$eval("#main .placement", e => e.innerText)) && await lp.$eval("#st-phase", e => e.value) === "1", "placement recommends Phase 1 and preselects it");
-
-      // Milestone M4: identifying notes is a note-naming test.
-      await lp.evaluate(() => localStorage.setItem("bansuri.progress", JSON.stringify({ current: 130, startedAt: "2026-05-01" })));
-      await lp.goto(BASE + "#/milestone/M4", { waitUntil: "networkidle0" });
-      await lp.reload({ waitUntil: "networkidle0" });
-      await lp.waitForSelector("#main .ms-cover");
-      await clickTextOn(lp, "#main button", "Take the test");
-      for (let i = 0; i < 8 && !(await lp.$("#main .micpanel .lv-quiz")); i++) { await lp.evaluate(() => { document.querySelectorAll("#main .ms-verdict .lesson-chip")[1].click(); document.querySelector("#main .lesson-next").click(); }); await sleep(150); }
-      check(await lp.$("#main .micpanel .lv-quiz") !== null, "milestone M4: identifying notes opens a note-naming test");
 
       // Tone check, a section of the Coach: a held Sa 35 cents flat is diagnosed as flat, and
       // Show the fix opens the matching fix on its own screen (W50); back on the Tone check, the last
@@ -693,19 +540,6 @@ try {
       }
       await lp.goto(BASE + "#/coach/TS-05", { waitUntil: "networkidle0" });
       await lp.waitForSelector("#main .fixpage[data-ts=TS-05]", { timeout: 8000 }).then(() => check(true, "#/coach/TS-05 opens that fix"), () => check(false, "#/coach/TS-05 opens that fix"));
-
-      // A session step with a listening goal ticks itself when the goal is met.
-      await lp.evaluate(() => localStorage.setItem("bansuri.progress", JSON.stringify({ current: 2, startedAt: "2026-10-01" })));
-      await lp.goto(BASE + "#/session/2", { waitUntil: "networkidle0" });
-      await lp.reload({ waitUntil: "networkidle0" });
-      await lp.waitForSelector('#main .block[data-id="K"] > header');
-      await lp.evaluate(() => document.querySelector('#main .block[data-id="K"] > header').click());
-      await lp.click("#main .block.active .lv-hold .lv-primary");
-      await sleep(300); await tone(0);
-      await lp.waitForFunction(() => document.querySelector("#main .block.active label.check input[type=checkbox]").checked, { timeout: 8000 })
-        .then(() => check(true, "session: reaching the long-tone goal ticks the step"), () => check(false, "session: reaching the long-tone goal ticks the step"));
-      await tone(null);
-      await lp.click("#main .block.active .lv-hold .lv-primary"); // stop listening: the best hold is recorded
 
       // Your playing: the results are stored and shown.
       await lp.goto(BASE + "#/progress", { waitUntil: "networkidle0" });
@@ -914,26 +748,13 @@ try {
       check(await lp.$(".beatflash") !== null, "beats: the screen edge flashes on a beat");
       await setSet({ beatFlash: false });
 
-      // Simple mode: three big buttons, and a session that talks the learner through.
+      // Simple mode: three big buttons and three tabs.
       await setSet({ simple: true });
       await lp.evaluate(() => localStorage.setItem("bansuri.progress", JSON.stringify({ current: 2, startedAt: "2026-10-01", prefs: { howChosen: true } })));
       await lp.goto(BASE + "#/today", { waitUntil: "networkidle0" });
       await lp.reload({ waitUntil: "networkidle0" });
       await lp.waitForSelector("#main .simpletile", { timeout: 5000 }).catch(() => {});
       check(await lp.$$eval("#main .simpletile", x => x.length) === 4 && await lp.$$eval(".tabbar a", x => x.length) === 3, "simple mode: four big buttons and three tabs");
-      await lp.goto(BASE + "#/session/2", { waitUntil: "networkidle0" });
-      await lp.waitForSelector('#main .block[data-id="K"] > header');
-      await lp.evaluate(() => document.querySelector('#main .block[data-id="K"] > header').click());
-      // The step is spoken, then the meter starts by itself; hold Sa to meet the goal, then Sa again to go on.
-      await lp.waitForFunction(() => /Stop/.test((document.querySelector("#main .block.active .lv-hold .lv-primary") || {}).textContent || ""), { timeout: 25000 }).catch(() => {});
-      await tone(0);
-      await lp.waitForFunction(() => document.querySelector("#main .block.active label.check input[type=checkbox]").checked, { timeout: 15000 }).catch(() => {});
-      await tone(null);
-      await lp.waitForFunction(() => { const c = document.querySelector(".caption"); return c && /play Sa/i.test(c.textContent); }, { timeout: 12000 }).catch(() => {});
-      await sleep(800); await tone(0);
-      await lp.waitForFunction(() => { const d = document.querySelector("#main .block.active"); return d && d.dataset.id !== "K"; }, { timeout: 12000 })
-        .then(() => check(true, "hands-free: the step is spoken, the meter starts itself, and playing Sa moves on"), async () => check(false, "hands-free: still on " + await lp.$eval("#main .block.active", e => e.dataset.id).catch(() => "?")));
-      await tone(null);
       await lp.goto(BASE + "#/today", { waitUntil: "networkidle0" });
       await setSet({ simple: false });
 
@@ -1063,17 +884,12 @@ try {
       }
       await lp.goto(BASE + "#/today", { waitUntil: "networkidle0" });
 
-      // Hindi: the interface, and a session step, in Hindi.
+      // Hindi: the interface in Hindi.
       await setSet({ lang: "hi" });
-      await lp.goto(BASE + "#/session/2", { waitUntil: "networkidle0" });
+      await lp.goto(BASE + "#/today", { waitUntil: "networkidle0" });
       await lp.reload({ waitUntil: "networkidle0" });
-      await lp.waitForSelector("#main .block .steptext");
       await sleep(500);
       check(await lp.evaluate(() => document.documentElement.lang === "hi" && /[\u0900-\u097F]/.test(document.querySelector(".tabbar").innerText)), "hindi: the tabs are in Hindi");
-      check(await lp.evaluate(() => [...document.querySelectorAll("#main .steptext")].some(p => /[\u0900-\u097F]/.test(p.textContent))), "hindi: session steps are shown in Hindi");
-      await lp.goto(BASE + "#/read/ragas/yaman.md", { waitUntil: "networkidle0" });
-      await lp.waitForSelector("#main .hiraga", { timeout: 8000 }).catch(() => {});
-      check(await lp.evaluate(() => { const d = document.querySelector("#main .hiraga"); return !!d && /([\u0900-\u097F]+\s+){10}/.test(d.textContent) && d.querySelectorAll("h2").length >= 4 && !!document.querySelector("#main article"); }), "hindi: a raga card shows its sections in Hindi, with the English card below");
       for (const [route, what] of [["/skills/ornaments/trainer", "ornament trainer"], ["/coach", "coach (with the tone check)"], ["/review", "teacher review"]]) {
         await lp.goto(BASE + "#" + route, { waitUntil: "networkidle0" });
         await sleep(300);
@@ -1121,15 +937,15 @@ try {
       await sp.setOfflineMode(true);
       await sp.goto(BASE + "#/skills/tone/longtones", { waitUntil: "load" }).catch(() => {});
       await sp.waitForSelector(".bb-bench", { timeout: 30000 }).then(() => check(true, "offline, the app and the Practice Bench load from the saved copy"), () => check(false, "offline, the app and the Practice Bench load from the saved copy"));
-      // The rest of the course is saved in the background after the first load: a lesson opens offline too.
+      // The rest of the course is saved in the background after the first load: the course page opens offline too.
       await sp.setOfflineMode(false);
       await sp.goto(BASE + "#/today", { waitUntil: "networkidle0" });
       await sleep(2000);
       await sp.evaluate(() => navigator.serviceWorker.ready.then(r => { if (r.active) r.active.postMessage({ type: "CACHE_REST" }); }));
-      await sp.waitForFunction(async () => { for (const k of await caches.keys()) if (await (await caches.open(k)).match("bansuri-mastery/lessons/L12-alankars.md")) return true; return false; }, { timeout: 60000, polling: 1000 }).catch(() => {});
+      await sleep(3000);
       await sp.setOfflineMode(true);
-      await sp.goto(BASE + "#/read/lessons/L12-alankars.md", { waitUntil: "load" }).catch(() => {});
-      await sp.waitForSelector("#main .lcard", { timeout: 30000 }).then(() => check(true, "offline: a lesson saved in the background opens"), () => check(false, "offline: a lesson saved in the background opens"));
+      await sp.goto(BASE + "#/course", { waitUntil: "load" }).catch(() => {});
+      await sp.waitForSelector("#main", { timeout: 30000 }).then(() => check(true, "offline: the course page loads from the saved copy"), () => check(false, "offline: the course page loads from the saved copy"));
       await sp.setOfflineMode(false);
       await sp.close();
     }
@@ -1167,8 +983,6 @@ try {
     await go("/progress");
     const weakTxt = await page.$eval("#main .weakcard", e => e.innerText).catch(() => "");
     check(/Hold G longer/.test(weakTxt) && /Morning Steps: 40%/.test(weakTxt), "me: weak spots list a short Ga hold and a 40% play-along, with one tap each");
-    await go("/milestone/M1");
-    check(await page.$("#main .stuckcard .btn.primary") !== null, "stuck: after two failed tries a milestone offers the three-minute check");
     // Move to another device: make the link, open it, see what it holds.
     await go("/me/settings/move");
     await page.evaluate(() => [...document.querySelectorAll("#main button")].find(b => /Make a move link/.test(b.textContent)).click());
@@ -1186,12 +1000,6 @@ try {
     const shareUrl = await page.$eval("#main input[aria-label='Share link']", e => e.value).catch(() => "");
     await page.goto(shareUrl, { waitUntil: "networkidle0" }); await sleep(400);
     check(/Practice details for a teacher/.test(await page.$eval("#main", e => e.innerText)) && /Morning Steps/.test(await page.$eval("#main", e => e.innerText)), "teacher link: the shared page shows the measured practice");
-    // Hindi lessons.
-    await page.evaluate(() => { localStorage.setItem("bansuri.settings", JSON.stringify({ lang: "hi" })); localStorage.removeItem("bansuri.cardpos.lessons/L09-fingering-sa-re-ga.md"); localStorage.setItem("bansuri.readerMode", JSON.stringify("cards")); });
-    await page.goto(BASE + "#/read/lessons/L09-fingering-sa-re-ga.md", { waitUntil: "networkidle0" }); await page.reload({ waitUntil: "networkidle0" }); await sleep(600);
-    const hiCard = await page.evaluate(() => { const c = document.querySelector("#main .lcard .lbody"); return { ok: !!c && (c.innerText.match(/[\u0900-\u097F]/g) || []).length > 40 && !!document.querySelector("#main .lcard .origtext"), text: ((document.querySelector("#main .lcard") || document.querySelector("#main") || {}).innerText || "").slice(0, 200), lang: localStorage.getItem("bansuri.settings") }; });
-    check(hiCard.ok, "hindi: lesson cards show the Hindi text, with the English a tap away" + (hiCard.ok ? "" : " [" + JSON.stringify(hiCard) + "]"));
-    await page.evaluate(() => localStorage.removeItem("bansuri.settings"));
     await page.reload({ waitUntil: "networkidle0" });
 
   });
@@ -1206,12 +1014,6 @@ try {
     await page.evaluate(l => { document.querySelector("#main textarea").value = l; [...document.querySelectorAll("#main button")].find(x => x.textContent === "Add").click(); }, studentLink);
     await sleep(300);
     check(/Asha\s+20\s/.test(await page.$eval("#main table", e => e.innerText).catch(() => "")), "my students: a pasted teacher link appears in the table");
-    // Lessons read in plain words: no skill codes.
-    await page.evaluate(() => localStorage.setItem("bansuri.readerMode", JSON.stringify("full")));
-    await go("/read/lessons/L09-fingering-sa-re-ga.md");
-    const l9 = await page.$eval("#main", e => e.innerText).catch(() => "");
-    check(l9.length > 500 && !/FNG-01/.test(l9), "lessons: course codes are hidden (FNG-01 not shown)");
-    await page.evaluate(() => localStorage.setItem("bansuri.readerMode", JSON.stringify("cards")));
     await go("/me/journal/recordings");
     check(/reference kit/.test(await text()), "journal: the reference kit for recordings a teacher can check");
   });
@@ -1612,16 +1414,6 @@ try {
       await lgo(firstRoom.replace("#", ""));
       check(await lp.$eval("#main h1", e => e.textContent).catch(() => "").then(t => t.length > 0), "course: clicking a room opens its detail with a title");
     }
-    // The milestone cover: what is checked and how to take it.
-    await lgo("/milestone/M8"); await sleep(300);
-    const ms = await lp.evaluate(() => ({
-      cover: !!document.querySelector("#main .ms-cover"),
-      ways: (document.querySelector("#main .ms-ways") || {}).textContent || "",
-      checks: document.querySelectorAll("#main .ms-checked > li").length
-    }));
-    check(ms.cover, "milestone: M8 has a cover");
-    check(ms.checks >= 3, "milestone: M8 checklist has items (" + ms.checks + ")");
-    check(/Take the test|Rehearse|unlock/i.test(ms.ways), "milestone: M8 ways section present [" + ms.ways.slice(0, 60) + "]");
     await ctx.close();
   });
   await section("Me: progress, journal, teacher, flute, settings", async () => {
@@ -1861,12 +1653,10 @@ try {
     const base = (cur, extra) => Object.assign({ current: cur, startedAt: ago(40), lastBackup: T, days: days(cur), milestones: { M0: { status: "passed", attempts: [] }, M1: { status: "passed", attempts: [] }, M2: { status: "passed", attempts: [] } }, log: [{ date: ago(1), day: cur - 1, minutes: 30, passed: true }], prefs }, extra || {});
     await load(base(47), { m0 });
     const btn = await tp.$eval("#main .todayhero .btn.primary", a => ({ href: a.getAttribute("href"), text: a.textContent })).catch(() => ({}));
-    check(/^#\/(session|lesson)\//.test(btn.href) && /practis|continue/i.test(btn.text), "today: the primary action links to the session or lesson [" + btn.text + "]");
+    check(/^#\/course/.test(btn.href) && /practis|continue|start/i.test(btn.text), "today: the primary action links to course [" + btn.text + "]");
     let tt = await tText();
-    check(await tp.$('#main .todayhero a[href="#/session/47"]') !== null, "today: a Step list link to the session");
     check(await tp.$("#main .todayhero") !== null, "today: the before-practice card renders");
     check(!(await tp.$("#main .journey")), "today: no old phase bar");
-    check(!(await tp.$("#main .blocklist")) && !(await tp.$("#main .pager")) && !/Read for this day/.test(tt), "today: the session list, readings and day pager are off Today");
     check(await tp.$('#main a[href="#/today/quick"]') !== null, "today: Short on time? goes to #/today/quick");
     // After practice (L1b): done, the longest steady note today, the next day offered quietly.
     const done = base(48); done.days[47] = { done: true, date: T }; done.live = { holds: { "0": [{ d: ago(30), s: 6.2 }, { d: T, s: 14.1 }] }, echo: {}, taps: [], plays: [] };
@@ -1918,13 +1708,6 @@ try {
       await learner(cur); await hgo("/today");
       const td = await hp.evaluate(() => ({ h1: (document.querySelector("#main .todayhero h1") || {}).textContent || "" }));
       check(hindi(td.h1), "hindi today title (day " + cur + "): the title is in Hindi [" + td.h1 + "]");
-    }
-    for (const d of [5, 47, 200, 330, 640]) {
-      await learner(d);
-      await hp.goto(BASE, { waitUntil: "networkidle0" });
-      await hgo("/session/" + d);
-      const c = await hp.evaluate(() => ({ h2: (document.querySelector("#main .session-head h2") || {}).textContent || "" }));
-      check(hindi(c.h2), "hindi session, day " + d + ": the session title is in Hindi [" + c.h2 + "]");
     }
     await learner(5); await hgo("/today");
     const td = await hp.evaluate(() => ({ h1: (document.querySelector("#main .todayhero h1") || {}).textContent || "", goal: (document.querySelector("#main .todaygoal") || {}).textContent || "" }));
@@ -2061,13 +1844,7 @@ try {
     check(await page.$("#main .fixstep .drillcard:not([hidden]) .lv-hold") !== null, "fix: Try opens the topic's drill under the fix");
     await page.click("#main .fixback"); await page.waitForFunction(() => location.hash === "#/skills/tone", { timeout: 5000 }).catch(() => {});
     check(await page.evaluate(() => location.hash) === "#/skills/tone", "fix: Back to Tone and breath returns to the hub (history Back)");
-    // Opened from a lesson: Back returns to the lesson; a fix with no drill and no example shows neither.
-    await go("/session/2");
-    await page.evaluate(() => { location.hash = "#/teacher/fix/TS-01"; });
-    await page.waitForSelector("#main .fixpage[data-ts=TS-01] .fixback", { timeout: 8000 }).catch(() => {});
-    const lessonBack = await page.$eval("#main .fixback", e => e.textContent).catch(() => "");
-    await page.click("#main .fixback"); await page.waitForFunction(() => location.hash === "#/session/2", { timeout: 5000 }).catch(() => {});
-    check(lessonBack === "Back to the step" && await page.evaluate(() => location.hash) === "#/session/2", "fix: opened from a lesson, Back returns to it (" + lessonBack + ")");
+    // A fix with no drill and no example shows neither.
     await go("/skills/fix/TS-11");
     await page.waitForSelector("#main .fixpage .fixstep", { timeout: 8000 }).catch(() => {});
     check(await page.evaluate(() => document.querySelectorAll("#main .fixstep").length >= 3 && !document.querySelector("#main .fixtry") && !document.querySelector("#main .fixhear") && !!document.querySelector("#main .fixback")), "fix: only the drills and examples a topic has (TS-11: none)");
@@ -2311,18 +2088,6 @@ try {
     await snap("r2-w13-today");
     } // end p47 cover/today guard
 
-    // W21: the step list: back to the day, Cards / Whole page, ticks.
-    await lgo("/session/47"); await sleep(200);
-    const sl = await lp.evaluate(() => ({ back: (document.querySelector("#main .backhead .backlink") || {}).getAttribute ? document.querySelector("#main .backhead .backlink").getAttribute("href") : "", head: document.querySelector("#main .backhead") ? document.querySelector("#main .backhead").innerText.replace(/\s+/g, " ") : "", seg: [...document.querySelectorAll("#main .segtoggle .segbtn")].map(b => b.textContent + ":" + b.getAttribute("aria-pressed")) }));
-    check(sl.back === "#/day/47" && /Day 47/.test(sl.head) && /Step list/.test(sl.head) && sl.seg.join("|") === "Cards:true|Whole page:false", "step list (W21): < Day 47, Step list, and Cards / Whole page " + JSON.stringify(sl));
-    await lp.evaluate(() => document.querySelector('#main .segbtn[data-view="list"]').click());
-    await sleep(150);
-    check(await lp.$$eval("#main .block", b => b.filter(x => getComputedStyle(x).display !== "none").length) > 1 && await lp.$eval('#main .segbtn[data-view="list"]', b => b.getAttribute("aria-pressed")) === "true", "step list: Whole page shows every block");
-    await lp.evaluate(() => { const c = document.querySelector("#main .block label.check input"); c.click(); });
-    await sleep(150);
-    check(await lp.evaluate(() => { const b = document.querySelector("#main .block.done .stepdone"); return !!b && getComputedStyle(b).display !== "none"; }), "step list: a done block shows its tick");
-    await snap("r2-w21-steplist");
-
     // W22: 5 minutes: full focus, (x), the three chips, 1 of 3.
     await lgo("/today/quick"); await sleep(200);
     const q = await lp.evaluate(() => ({ ff: document.documentElement.classList.contains("fullfocus"), x: (document.querySelector("#main .quicktop .lesson-close") || {}).getAttribute ? document.querySelector("#main .quicktop .lesson-close").getAttribute("href") : "", chips: [...document.querySelectorAll("#main .quickchips li")].map(l => l.innerText.replace(/\s+/g, " ").trim()), count: (document.querySelector("#main .quickcount") || {}).textContent }));
@@ -2352,8 +2117,7 @@ try {
     await lgo("/today/quick"); await lp.reload({ waitUntil: "networkidle0" }); await sleep(300);
     check(await lp.evaluate(() => /[\u0900-\u097F]/.test(document.querySelector("#main .quickchips").innerText)), "hindi: 5 minutes' chips in Hindi");
     await snap("r2-hi-w22-quick");
-    await lgo("/session/9"); await sleep(200);
-    await snap("r2-hi-w21-steplist");
+    await lgo("/today"); await sleep(200);
     await ctx.close();
   });
   await section("Shell: place name, tab lists, back headers, old addresses, dock, mic pill, search, larger screens", async () => {
@@ -2371,7 +2135,7 @@ try {
     await at("/skills/tone");
     check(await sp.$eval(".topbar .placename", e => e.textContent) === "Skills", "W1: the top bar names the place (Skills)");
     // W1: screens with a back header show "< Back  Title" instead of section tabs.
-    for (const [hash, back, label, title] of [["/milestone/M1", "#/course/milestones", "Course", "Checkpoint M1"], ["/skills/fix/TS-02", "#/teacher/fix", "Fix a problem", "TS-02"]]) {
+    for (const [hash, back, label, title] of [["/skills/fix/TS-02", "#/teacher/fix", "Fix a problem", "TS-02"]]) {
       await at(hash, "#main .framehead, #main .backhead");
       const fh = await sp.evaluate(() => { const f = document.querySelector("#main .framehead, #main .backhead"); return f && { href: f.querySelector("a").getAttribute("href"), text: f.innerText.replace(/\s+/g, " "), tabs: !!document.querySelector("#main .sectiontabs") }; });
       check(!!fh && fh.href === back && fh.text.includes(label) && fh.text.toLowerCase().includes(title.toLowerCase()) && !fh.tabs, "W1: " + hash + " has \"< " + label + "  " + title + "\" instead of the section tabs " + JSON.stringify(fh));
@@ -2549,106 +2313,7 @@ try {
     check(!(await page.evaluate(() => document.documentElement.classList.contains("fullfocus"))), "leaving Make a melody brings back the top bar and tabs");
     await page.evaluate(() => { localStorage.removeItem("bansuri.mysongs"); localStorage.removeItem("bansuri.compose.saved"); });
   });
-  await section("Milestones and the reader (W19a, W35-W38, W40)", async () => {
-    const ctx = await (browser.createBrowserContext ? browser.createBrowserContext() : browser.createIncognitoBrowserContext());
-    const mp = await ctx.newPage();
-    mp.on("pageerror", e => errors.push("pageerror: " + e.message));
-    await mp.setViewport({ width: 390, height: 844 });
-    const mgo = async hash => { await mp.goto(BASE + "#" + hash, { waitUntil: "networkidle0" }); await mp.waitForFunction(() => { const m = document.querySelector("#main"); return m && m.children.length && !m.querySelector(":scope > .boot"); }, { timeout: 10000 }).catch(() => {}); await sleep(300); };
-    const setProgress = (cur, ms) => mp.evaluate((cur, ms) => {
-      localStorage.clear();
-      localStorage.setItem("bansuri.settings", JSON.stringify({ countdown: 0 }));
-      localStorage.setItem("bansuri.progress", JSON.stringify({ current: cur, startedAt: "2026-01-01", prefs: { howChosen: true }, milestones: ms }));
-    }, cur, ms);
-    const passed = { status: "passed", passedOn: "2026-02-01", attempts: [{ date: "2026-02-01", passed: true, items: {}, rubric: { T: 3, P: 3, R: 3, Tr: 3, E: 4 }, notes: "" }] };
-    await mgo("/today"); await setProgress(30, { M0: { status: "passed", attempts: [] }, M1: passed });
-    // Reload so the app picks up the seeded state before navigating away from /today.
-    await mp.reload({ waitUntil: "networkidle0" }); await sleep(200);
-    // W19a: a passed row shows its rubric score; the next milestone how many days away it is.
-    await mgo("/course/milestones");
-    const rows = await mp.evaluate(() => Object.fromEntries([...document.querySelectorAll("#main .msrow")].map(r => [r.querySelector(".msid").textContent, (r.querySelector(".msextra") || {}).textContent || ""])));
-    check(rows.M1 === "3/4" && rows.M2 === "12 days away" && rows.M3 === "", "milestones: M1 shows its score 3/4, M2 is 12 days away [" + rows.M1 + ", " + rows.M2 + "]");
-    // W35: the cover: back to the course, how to take it from the test day's own steps, the rubric row, previous attempts.
-    await mgo("/milestone/M1");
-    const cov = await mp.evaluate(() => ({ back: (document.querySelector("#main .backhead .backlink") || {}).getAttribute?.("href"), how: document.querySelector("#main .ms-how").textContent,
-      own: (document.querySelector("#main .ms-own") || {}).textContent || "", rubric: [...document.querySelectorAll("#main .ms-cover a.ms-rowlink")].map(a => a.getAttribute("href")).join(" "),
-      prev: (document.querySelector("#main .ms-attempts summary") || {}).textContent || "" }));
-    check(cov.back === "#/course/milestones" && /Warm-up/.test(cov.how) && /drone on/.test(cov.own), "milestone cover: < Course, then how to take it from the test day and the milestone's own conditions");
-    check(/L08-recording-and-self-assessment\.md#5-the-standard-rubric/.test(cov.rubric) && /Previous attempts: 1/.test(cov.prev), "milestone cover: a Rubric (1-4) row and Previous attempts as a row");
-    // W36: the checks one per step in the full-focus player.
-    await clickTextOn(mp, "#main button", "Take it again"); await sleep(300);
-    const run = await mp.evaluate(() => ({ ff: document.documentElement.classList.contains("fullfocus"), count: document.querySelector("#main .lesson-count").textContent,
-      strip: getComputedStyle(document.querySelector("#main .lesson-chaps")).display, checks: document.querySelectorAll("#main .ms-check").length, title: document.querySelector("#main .ms-checktitle").textContent }));
-    check(run.ff && run.count === "M1: check 1 of 6" && run.strip === "none" && run.checks === 1 && /Posture/.test(run.title), "milestone test: full focus, one check per step, M1: check 1 of 6 [" + run.count + "]");
-    check(await mp.evaluate(() => document.querySelector("#main .lesson-next").disabled), "milestone test: Continue waits for the check's verdict");
-    await mp.evaluate(() => document.querySelector("#main .lesson-close").click()); await sleep(200);
-    check(!!(await mp.$("#main .ms-cover")) && !(await mp.evaluate(() => document.documentElement.classList.contains("fullfocus"))), "milestone test: (x) goes back to the cover");
-    // W38: Not yet: what passed, then each failed check with where to practise it; stuck help; back to the course.
-    await takeMilestone(mp, i => i === 0 || i === 1); await sleep(300);
-    const ny = await mp.evaluate(() => ({ h: document.querySelector("#main .ms-result h1").textContent, links: [...document.querySelectorAll("#main .ms-result .ms-practise")].map(a => a.getAttribute("href")),
-      back: [...document.querySelectorAll("#main .ms-result a.btn.primary")].map(a => a.textContent + " " + a.getAttribute("href")).join("|"), ff: document.documentElement.classList.contains("fullfocus") }));
-    check(ny.h === "Milestone M1: not yet" && ny.links.length === 4 && ny.links.includes("#/skills/tone/longtones") && ny.links.some(l => /#\/read\/lessons\/L09/.test(l)) && ny.back === "Back to the course #/course" && !ny.ff,
-      "milestone not yet: Practise this for each failed check (Long tones, the L09 lesson), Back to the course [" + ny.links.join(", ") + "]");
-    await clickTextOn(mp, "#main .ms-result button", "Stuck on this milestone?"); await sleep(200);
-    check(!!(await mp.$("#main .ms-result .stuckcard .btn.primary")), "milestone not yet: Stuck on this milestone? opens the three-minute check");
-    const att = await mp.evaluate(() => { const a = JSON.parse(localStorage.getItem("bansuri.progress")).milestones.M1.attempts; return a[a.length - 1]; });
-    check(att && att.passed === false && Object.values(att.items).length === 6 && Object.values(att.items).filter(Boolean).length === 2 && typeof att.rubric === "object" && typeof att.notes === "string", "milestone test: the attempt is saved as before ({ items, rubric, notes })");
-    // W37: passed: the badge, All N checks, On to Phase 2 at the end of a phase.
-    await setProgress(42, { M0: { status: "passed", attempts: [] }, M1: passed });
-    await mgo("/milestone/M2"); await mp.reload({ waitUntil: "networkidle0" }); await sleep(300);
-    await takeMilestone(mp, () => true); await sleep(300);
-    const ps = await mp.evaluate(() => ({ badge: !!document.querySelector("#main .ms-badge .emblem"), h: document.querySelector("#main .ms-result h1").textContent, all: document.querySelector("#main .ms-allchecks").textContent,
-      ticks: document.querySelectorAll("#main .ms-ticks i.ok").length, n: document.querySelectorAll("#main .ms-ticks i").length, btn: document.querySelector("#main .ms-result a.btn.primary").textContent }));
-    check(ps.badge && ps.h === "Milestone M2 passed" && ps.all === "All " + ps.n + " checks" && ps.ticks === ps.n && ps.btn === "On to Phase 2", "milestone passed: the badge, All " + ps.n + " checks ticked, On to Phase 2 [" + ps.btn + "]");
-    // W40: the reader's tools: Contents, Hear this (the natural voice, never the device's), A A remembered.
-    await mgo("/read/lessons/L08-recording-and-self-assessment.md");
-    const tl = await mp.evaluate(() => [...document.querySelectorAll("#main .rd-tools button")].map(b => b.getAttribute("aria-label") || b.textContent).join("|"));
-    check(/Contents/.test(tl) && /Hear this/.test(tl) && /Smaller text/.test(tl) && /Larger text/.test(tl), "reader: Contents, Hear this and A A [" + tl + "]");
-    const fs0 = await mp.evaluate(() => parseFloat(getComputedStyle(document.querySelector("#main .reader")).fontSize));
-    await mp.click("#main .rd-larger"); await sleep(100);
-    const fs1 = await mp.evaluate(() => parseFloat(getComputedStyle(document.querySelector("#main .reader")).fontSize));
-    const saved = await mp.evaluate(() => JSON.parse(localStorage.getItem("bansuri.settings")).readerSize);
-    await mp.reload({ waitUntil: "networkidle0" }); await sleep(400);
-    const fs2 = await mp.evaluate(() => parseFloat(getComputedStyle(document.querySelector("#main .reader")).fontSize));
-    check(fs1 > fs0 && saved === 1.15 && Math.abs(fs2 - fs1) < 0.5, "reader: A A makes the text larger and is remembered (" + fs0 + " -> " + fs1 + " px, after reload " + fs2 + ")");
-    await mp.click("#main .rd-smaller"); await sleep(100);
-    await mp.click("#main .rd-contents"); await sleep(200);
-    const toc = await mp.evaluate(() => [...document.querySelectorAll("dialog.rd-toc[open] .rd-toclist button")].map(b => b.textContent));
-    check(toc.length >= 4 && toc.some(t => /standard rubric/i.test(t)), "reader: Contents lists the page's sections (" + toc.length + ")");
-    await mp.evaluate(() => [...document.querySelectorAll("dialog.rd-toc .rd-toclist button")].find(b => /standard rubric/i.test(b.textContent)).click()); await sleep(400);
-    const at = await mp.evaluate(() => { const t = document.getElementById("5-the-standard-rubric-canonical-for-all-milestones"); const r = t && t.getBoundingClientRect(); return { open: !!document.querySelector("dialog.rd-toc"), vis: !!r && r.height > 0 && r.top >= -2 && r.top < innerHeight / 2 }; });
-    check(!at.open && at.vis, "reader: choosing a section closes Contents and goes to it");
-    await mp.evaluate(() => { window.__robot = 0; if (window.speechSynthesis) window.speechSynthesis.speak = () => { window.__robot++; }; });
-    await mp.evaluate(() => [...document.querySelectorAll("#main .rd-tools button")].find(b => /Hear this/.test(b.textContent)).click()); await sleep(200);
-    check(/natural reading voice/.test(await mp.$eval("#main .rd-tools", e => e.textContent)) && await mp.evaluate(() => window.__robot) === 0, "reader: Hear this uses the natural voice (asks before its download), never the device's voice");
-    if (shots) {
-      const dir = path.join(shots, "r2-ms"); fs.mkdirSync(dir, { recursive: true });
-      for (const lang of ["en", "hi"]) {
-        await mp.evaluate(l => localStorage.setItem("bansuri.settings", JSON.stringify({ countdown: 0, lang: l })), lang);
-        await setProgress(30, { M0: { status: "passed", attempts: [] }, M1: passed });
-        await mp.evaluate(l => localStorage.setItem("bansuri.settings", JSON.stringify({ countdown: 0, lang: l })), lang);
-        for (const [route, name] of [["/course/milestones", "w19a"], ["/milestone/M1", "w35"], ["/read/lessons/L08-recording-and-self-assessment.md", "w40"]]) {
-          await mgo(route); await mp.reload({ waitUntil: "networkidle0" }); await sleep(600);
-          await mp.screenshot({ path: path.join(dir, name + "-" + lang + ".png"), fullPage: true });
-        }
-        await mgo("/milestone/M1"); await mp.reload({ waitUntil: "networkidle0" }); await sleep(500);
-        await mp.evaluate(() => document.querySelector("#main .ms-ways .btn.primary").click());
-        await sleep(300);
-        for (let i = 0; i < 2; i++) { await mp.evaluate(() => { document.querySelectorAll("#main .ms-verdict .lesson-chip")[0].click(); document.querySelector("#main .lesson-next").click(); }); await sleep(200); }
-        await mp.screenshot({ path: path.join(dir, "w36-" + lang + ".png"), fullPage: true });
-        for (let i = 0; i < 12 && !(await mp.$("#main .ms-result")); i++) { await mp.evaluate(() => { const c = document.querySelectorAll("#main .ms-verdict .lesson-chip"); if (c.length) c[1].click(); document.querySelector("#main .lesson-next").click(); }); await sleep(200); }
-        await sleep(300);
-        await mp.screenshot({ path: path.join(dir, "w38-" + lang + ".png"), fullPage: true });
-        await setProgress(42, { M0: { status: "passed", attempts: [] }, M1: passed });
-        await mgo("/milestone/M2"); await mp.reload({ waitUntil: "networkidle0" }); await sleep(500);
-        await mp.evaluate(() => document.querySelector("#main .ms-ways .btn.primary").click()); await sleep(300);
-        for (let i = 0; i < 14 && !(await mp.$("#main .ms-result")); i++) { await mp.evaluate(() => { const c = document.querySelectorAll("#main .ms-verdict .lesson-chip"); if (c.length) c[0].click(); document.querySelector("#main .lesson-next").click(); }); await sleep(200); }
-        await sleep(600);
-        await mp.screenshot({ path: path.join(dir, "w37-" + lang + ".png"), fullPage: true });
-      }
-    }
-    await ctx.close();
-  });
+  // Milestones and reader section removed: views deleted in room-based curriculum change.
   await section("Security fixes: links, backups, translation", async () => {
     // From the security review (.security-harness): link data is bounded and checked, a backup
     // cannot break the app, and what a link would change is shown before it is kept.
@@ -2883,7 +2548,7 @@ try {
   });
   await section("No stray null, undefined or NaN on any screen", async () => {
     const bad = [];
-    for (const r of ["/today", "/session/0", "/session/2", "/plan", "/bench", "/coach", "/listen", "/songs", "/transcribe", "/tone", "/ornaments", "/play", "/compose", "/quick", "/progress", "/journal", "/settings", "/review", "/read/ragas/yaman.md", "/skills", "/skills/tone", "/skills/notes", "/skills/rhythm", "/skills/ornaments", "/skills/ear", "/course/milestones", "/music/ragas", "/music/mine", "/me/flute"]) {
+    for (const r of ["/today", "/plan", "/bench", "/coach", "/listen", "/songs", "/transcribe", "/tone", "/ornaments", "/play", "/compose", "/quick", "/progress", "/journal", "/settings", "/review", "/skills", "/skills/tone", "/skills/notes", "/skills/rhythm", "/skills/ornaments", "/skills/ear", "/course/milestones", "/music/ragas", "/music/mine", "/me/flute"]) {
       await go(r);
       const hits = await page.evaluate(() => { const out = []; const w = document.createTreeWalker(document.querySelector("#main"), NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) if (/null|undefined|NaN/.test(n.nodeValue)) out.push(n.nodeValue.trim().slice(0, 60)); return out; });
       if (hits.length) bad.push(r + ": " + hits.join(" | "));
@@ -2893,7 +2558,7 @@ try {
   await section("Accessibility (axe-core: WCAG 2.1 A and AA rules)", async () => {
     {
       const axeSrc = fs.readFileSync(path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "node_modules", "axe-core", "axe.min.js"), "utf8");
-      for (const route of ["/today", "/session/2", "/play", "/listen", "/compose", "/quick", "/transcribe", "/tone", "/ornaments", "/review", "/settings", "/bench", "/plan", "/progress", "/journal", "/coach", "/skills", "/skills/tone", "/course/milestones", "/music/ragas", "/music/mine", "/me/flute"]) {
+      for (const route of ["/today", "/play", "/listen", "/compose", "/quick", "/transcribe", "/tone", "/ornaments", "/review", "/settings", "/bench", "/plan", "/progress", "/journal", "/coach", "/skills", "/skills/tone", "/course/milestones", "/music/ragas", "/music/mine", "/me/flute"]) {
         await go(route);
         await sleep(400);
         await page.evaluate(axeSrc);
@@ -2908,7 +2573,7 @@ try {
   });
   await section("Phone layout (iPhone 13 emulation: size, touch, user agent; the engine is still Chromium)", async () => {
     await page.emulate(KnownDevices["iPhone 13"]);
-    for (const [route, name] of [["/today", "05-phone-today"], ["/session/2", "06-phone-session"], ["/bench", "07-phone-bench"], ["/coach", "09-phone-coach"], ["/journal", "10-phone-journal"], ["/plan", "11-phone-plan"], ["/milestone/M1", "12-phone-milestone"], ["/skills", "13-phone-skills"], ["/skills/tone", "14-phone-skill-tone"], ["/music/ragas", "15-phone-ragas"], ["/progress", "13-phone-progress"], ["/settings", "14-phone-settings"], ["/listen", "18-phone-listen"], ["/play", "15-phone-play"], ["/compose", "16-phone-compose"], ["/quick", "17-phone-quick"], ["/transcribe", "19-phone-transcribe"]]) {
+    for (const [route, name] of [["/today", "05-phone-today"], ["/bench", "07-phone-bench"], ["/coach", "09-phone-coach"], ["/journal", "10-phone-journal"], ["/plan", "11-phone-plan"], ["/skills", "13-phone-skills"], ["/skills/tone", "14-phone-skill-tone"], ["/music/ragas", "15-phone-ragas"], ["/progress", "13-phone-progress"], ["/settings", "14-phone-settings"], ["/listen", "18-phone-listen"], ["/play", "15-phone-play"], ["/compose", "16-phone-compose"], ["/quick", "17-phone-quick"], ["/transcribe", "19-phone-transcribe"]]) {
       await go(route);
       const ov = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       check(ov <= 1, route + " fits an iPhone screen (" + ov + "px overflow)");

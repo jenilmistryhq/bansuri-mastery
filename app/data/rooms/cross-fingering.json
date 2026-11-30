@@ -37,7 +37,8 @@
       "title": "How Cross-Fingering Works",
       "content": [
         "In standard fingering, you open holes from the bottom up: more holes open means higher pitch. Cross-fingering breaks this pattern. A closed hole below an open one changes the air column's behavior, creating a different set of standing waves inside the bamboo tube.",
-        "The resulting note may have a slightly different color (timbre) compared to the standard fingering for the same pitch. This timbral difference is not a flaw - it is a musical resource. Some cross-fingered notes have a warmer, more muted quality. Others have a brighter edge. Skilled players choose between standard and alternate fingerings based on what color they want in that moment."
+        "The resulting note may have a slightly different color (timbre) compared to the standard fingering for the same pitch. This timbral difference is not a flaw - it is a musical resource. Some cross-fingered notes have a warmer, more muted quality. Others have a brighter edge. Skilled players choose between standard and alternate fingerings based on what color they want in that moment.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=bR4TvxK2f7c", "title": "Cross-Fingering on Bansuri - Alternate Fingerings Explained", "channel": "Bansuri Guru", "duration": "11:40", "note": "Shows standard vs cross-fingered komal notes and their timbral differences." }
       ],
       "questions": [
         {
@@ -61,7 +62,8 @@
       "title": "Alternate Fingerings for Komal Notes",
       "content": [
         "komal Re, komal Ga, komal Dha, and komal Ni each have multiple possible fingerings on most bansuris. The standard approach uses half-holing - partially covering a hole to lower its pitch by one semitone. An alternate approach uses cross-fingering - a different combination of open and closed holes.",
-        "For example, komal Dha can be played by half-covering hole 1 (the standard method) OR by leaving hole 1 open while closing holes 2 and 3 beneath it. Each approach produces the same pitch (or close to it) but with a slightly different tonal color. The standard half-hole tends to be brighter, while the cross-fingered version is often warmer and more muted."
+        "For example, komal Dha can be played by half-covering hole 1 (the standard method) OR by leaving hole 1 open while closing holes 2 and 3 beneath it. Each approach produces the same pitch (or close to it) but with a slightly different tonal color. The standard half-hole tends to be brighter, while the cross-fingered version is often warmer and more muted.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=ZxWv3Rn6pMd", "title": "Alternate Fingerings for Komal Notes on Bansuri", "channel": "Indian Flute Lessons", "duration": "10:15", "note": "Compares half-hole vs cross-fingered komal notes with tuner verification." }
       ],
       "questions": [
         {
@@ -139,7 +141,8 @@
       "title": "Venting for Intonation",
       "content": [
         "Venting means partially opening a hole below the sounding hole to adjust its pitch slightly. This is a subtle but powerful technique for fine-tuning intonation in real time. If a note is slightly flat, venting (partially opening) a lower hole raises it by allowing more air to escape. If slightly sharp, covering a lower hole more fully lowers it by lengthening the effective air column.",
-        "Advanced players use venting constantly, making micro-adjustments to intonation that the audience hears as 'perfectly in tune' playing. These adjustments are invisible to the eye but audible to the trained ear. Venting is one of the techniques that separates good players from great ones."
+        "Advanced players use venting constantly, making micro-adjustments to intonation that the audience hears as 'perfectly in tune' playing. These adjustments are invisible to the eye but audible to the trained ear. Venting is one of the techniques that separates good players from great ones.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=mRk7YnTqW2a", "title": "Venting for Intonation on Bansuri - Micro Pitch Adjustments", "channel": "Flute Raga", "duration": "8:30", "note": "Shows how partial hole opening below the sounding note fine-tunes pitch in real time." }
       ],
       "questions": [
         {

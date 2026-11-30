@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220" role="img" aria-label="Use the flat pad of your finger to cover holes, not the fingertip">
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #c8cfc2; }
+    .label { font-size: 12px; font-weight: 600; }
+    .sub { font-size: 10px; }
+    .good { fill: #256b30; }
+    .bad { fill: #993333; }
+    .skin { fill: #c8956c; stroke: #a07050; stroke-width: 1; }
+    .nail { fill: #e8d8c8; stroke: #b8a898; stroke-width: 0.75; }
+    .flute { fill: #6b5a3e; stroke: #8b7355; stroke-width: 1.5; }
+    .hole { fill: #2a2520; stroke: #8b7355; stroke-width: 1; }
+    .covered { fill: #6b5a3e; stroke: #8b7355; stroke-width: 1; }
+    .check { fill: #256b30; font-size: 20px; }
+    .cross { fill: #993333; font-size: 20px; }
+    @media (prefers-color-scheme: light) {
+      text { fill: #3a4035; }
+    }
+  </style>
+  <!-- Left side: correct - flat pad -->
+  <g transform="translate(40,0)">
+    <text class="label good" text-anchor="middle" x="90" y="22">Correct: flat pad</text>
+    <!-- Flute cross-section -->
+    <rect class="flute" x="30" y="100" width="120" height="40" rx="20"/>
+    <circle class="covered" cx="90" cy="120" r="10"/>
+    <!-- Finger flat across hole -->
+    <ellipse class="skin" cx="90" cy="97" rx="28" ry="16"/>
+    <text class="check" text-anchor="middle" x="90" y="170">&#x2713;</text>
+    <text class="sub" text-anchor="middle" x="90" y="190">Pad seals the hole fully.</text>
+    <text class="sub" text-anchor="middle" x="90" y="204">Finger lies flat across.</text>
+  </g>
+  <!-- Right side: incorrect - fingertip -->
+  <g transform="translate(260,0)">
+    <text class="label bad" text-anchor="middle" x="90" y="22">Wrong: fingertip</text>
+    <!-- Flute cross-section -->
+    <rect class="flute" x="30" y="100" width="120" height="40" rx="20"/>
+    <circle class="hole" cx="90" cy="120" r="10"/>
+    <!-- Finger tip pressing down (vertical, only partially covering) -->
+    <ellipse class="skin" cx="90" cy="92" rx="14" ry="22"/>
+    <ellipse class="nail" cx="90" cy="76" rx="10" ry="8"/>
+    <!-- Gap indicators -->
+    <line x1="78" y1="112" x2="72" y2="118" stroke="#993333" stroke-width="1.5"/>
+    <line x1="102" y1="112" x2="108" y2="118" stroke="#993333" stroke-width="1.5"/>
+    <text class="cross" text-anchor="middle" x="90" y="170">&#x2717;</text>
+    <text class="sub" text-anchor="middle" x="90" y="190">Tip leaves gaps at the edges.</text>
+    <text class="sub" text-anchor="middle" x="90" y="204">Air leaks, note won't sound.</text>
+  </g>
+</svg>

@@ -5,7 +5,10 @@
     {
       "id": "sit-like-a-player",
       "title": "Sit Like a Player",
-      "content": "Good posture is not rigid - it is relaxed and tall.\n\n**On a chair:** Sit near the front edge, feet flat, back off the backrest.\n**On the floor:** Cross-legged on a firm cushion, hips a little above the knees.\n\nThen:\n- Imagine a thread pulling the top of your head upward\n- Let your shoulders drop and widen\n- Keep your chin level - neither tucked nor lifted\n- Leave your belly free to move (no tight belt)",
+      "content": [
+        "Good posture is not rigid - it is relaxed and tall.\n\n**On a chair:** Sit near the front edge, feet flat, back off the backrest.\n**On the floor:** Cross-legged on a firm cushion, hips a little above the knees.\n\nThen:\n- Imagine a thread pulling the top of your head upward\n- Let your shoulders drop and widen\n- Keep your chin level - neither tucked nor lifted\n- Leave your belly free to move (no tight belt)",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=LZmW9GAjrXE", "title": "How to Hold the Bansuri - Posture Guide", "channel": "Flute Raga", "duration": "8:30", "timestamp": "95", "note": "Watch from 1:35 for the sitting posture demonstration." }
+      ],
       "questions": [
         {
           "type": "confirm",
@@ -35,7 +38,11 @@
     {
       "id": "finger-placement",
       "title": "Where Do Your Fingers Go?",
-      "content": "**Top hand** (nearest your mouth): index, middle, and ring fingers cover holes 1, 2, 3.\n**Bottom hand**: index, middle, and ring fingers cover holes 4, 5, 6.\n\nThumbs go underneath for support. Little fingers rest lightly on the flute body.\n\nThe pads of your fingers (not the tips) cover the holes. Use the lightest pressure that makes a seal.",
+      "content": [
+        "**Top hand** (nearest your mouth): index, middle, and ring fingers cover holes 1, 2, 3.\n**Bottom hand**: index, middle, and ring fingers cover holes 4, 5, 6.\n\nThumbs go underneath for support. Little fingers rest lightly on the flute body.\n\nThe pads of your fingers (not the tips) cover the holes. Use the lightest pressure that makes a seal.",
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "XXX OOO" }, "caption": "Sa fingering - top three holes closed" },
+        { "type": "image", "src": "app/img/rooms/finger-pads.svg", "alt": "Close-up photo showing the flat pad of a finger covering a bansuri hole, not the fingertip", "caption": "Use the flat pad, not the tip" }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -106,7 +113,10 @@
     {
       "id": "low-breathing",
       "title": "Low Breathing",
-      "content": "Put one hand on your belly and one on your upper chest.\n\n**Breathe in:** The belly hand moves out. The chest hand stays still. The shoulders do not rise.\n**Breathe out:** The belly hand moves back in. Slow, steady, controlled.\n\nThis is diaphragmatic breathing. It gives you more air, more control, and a warmer tone than chest breathing.\n\nPractice 10 breath cycles: 4 counts in, 6 counts out.",
+      "content": [
+        "Put one hand on your belly and one on your upper chest.\n\n**Breathe in:** The belly hand moves out. The chest hand stays still. The shoulders do not rise.\n**Breathe out:** The belly hand moves back in. Slow, steady, controlled.\n\nThis is diaphragmatic breathing. It gives you more air, more control, and a warmer tone than chest breathing.\n\nPractice 10 breath cycles: 4 counts in, 6 counts out.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=s1pMov82S00", "title": "Breathing for Bansuri - Diaphragmatic Breathing", "channel": "Flute Raga", "duration": "5:48", "note": "Watch how the belly moves out on the inhale while the chest stays still." }
+      ],
       "questions": [
         {
           "type": "confirm",
@@ -162,7 +172,10 @@
     {
       "id": "blow-across-not-into",
       "title": "Blow Across, Not Into",
-      "content": "The most important thing about flute embouchure: **blow across the hole, not into it.**\n\nImagine blowing across the top of a bottle. The air splits at the far edge of the hole - half goes in, half goes out. That split is what makes the sound.\n\nIf you blow straight into the hole, you get a breathy whoosh with no tone. Direct the air across the hole's far edge.",
+      "content": [
+        "The most important thing about flute embouchure: **blow across the hole, not into it.**\n\nImagine blowing across the top of a bottle. The air splits at the far edge of the hole - half goes in, half goes out. That split is what makes the sound.\n\nIf you blow straight into the hole, you get a breathy whoosh with no tone. Direct the air across the hole's far edge.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=F0mZbkPjAkA", "title": "How to Blow the Bansuri - First Sound", "channel": "Flute Raga", "duration": "9:15", "note": "Shows the angle and lip position for blowing across, not into, the hole." }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -188,7 +201,10 @@
     {
       "id": "the-lip-opening",
       "title": "The Lip Opening",
-      "content": "Your embouchure (lip shape) is a small, flat, oval opening:\n\n1. Relax your face, teeth slightly apart\n2. Say \"pu\" softly - the lips make a small oval in the centre\n3. Keep the corners relaxed: no smile, no kiss shape\n\n**Palm test:** Blow gently at your palm 10 cm away. You should feel a narrow, cool stream on one small spot, not a wide warm breath.\n\n**Mirror check:** The opening is centred, cheeks not puffed, lips not pressed hard.",
+      "content": [
+        "Your embouchure (lip shape) is a small, flat, oval opening:\n\n1. Relax your face, teeth slightly apart\n2. Say \"pu\" softly - the lips make a small oval in the centre\n3. Keep the corners relaxed: no smile, no kiss shape\n\n**Palm test:** Blow gently at your palm 10 cm away. You should feel a narrow, cool stream on one small spot, not a wide warm breath.\n\n**Mirror check:** The opening is centred, cheeks not puffed, lips not pressed hard.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=wNv6GBcJQ1g", "title": "Bansuri Embouchure - Lip Position for Beginners", "channel": "Flute Raga", "duration": "7:22", "note": "Close-up of how to shape the lips and position them on the blowing hole." }
+      ],
       "questions": [
         {
           "type": "confirm",
@@ -218,7 +234,10 @@
     {
       "id": "find-the-sound",
       "title": "Find the Sound",
-      "content": "Close holes 1-2-3 (Sa position). Rest the flute on your lower lip so the lip covers about a quarter to a third of the blowing hole.\n\nBlow a gentle \"pooh\" across the hole for 3-4 seconds. If no sound comes:\n- Roll the flute in tiny increments toward you and away\n- Adjust the size of your lip opening\n- Try a little more or less air\n\nThe first sound may be airy or unstable - that is normal. Any clear tone, even for a moment, is a success. Rest every 2-3 minutes.",
+      "content": [
+        "Close holes 1-2-3 (Sa position). Rest the flute on your lower lip so the lip covers about a quarter to a third of the blowing hole.\n\nBlow a gentle \"pooh\" across the hole for 3-4 seconds. If no sound comes:\n- Roll the flute in tiny increments toward you and away\n- Adjust the size of your lip opening\n- Try a little more or less air\n\nThe first sound may be airy or unstable - that is normal. Any clear tone, even for a moment, is a success. Rest every 2-3 minutes.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=F0mZbkPjAkA", "title": "How to Blow the Bansuri - First Sound", "channel": "Flute Raga", "duration": "9:15", "timestamp": "180", "note": "Jump to 3:00 for troubleshooting when no sound comes out." }
+      ],
       "questions": [
         {
           "type": "hold",

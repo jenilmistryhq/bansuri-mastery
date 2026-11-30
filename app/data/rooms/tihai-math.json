@@ -9,7 +9,15 @@
         "A tihai is a phrase repeated exactly three times that lands precisely on sam - beat 1 of the rhythmic cycle. It is the most dramatic rhythmic device in Indian classical music.",
         "The power of a tihai comes from two forces working together: repetition creates expectation, and mathematical precision delivers resolution. The audience hears the phrase once, twice, and knows the third repetition will arrive home on sam. When it lands, the effect is electrifying.",
         "Tihais appear everywhere in Indian music. A taan ends with a tihai. A tabla solo climaxes with a tihai. A bandish section closes with a tihai. Learning to calculate and play tihais is essential for any serious musician.",
-        "The word 'tihai' comes from 'teen' (three). Every tihai, no matter how complex, follows one rule: three repetitions, landing on sam."
+        "The word 'tihai' comes from 'teen' (three). Every tihai, no matter how complex, follows one rule: three repetitions, landing on sam.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=jH8cN1mRqLw",
+          "title": "What Is a Tihai? - The Triple Cadence",
+          "channel": "Indian Classical Explained",
+          "duration": "9:30",
+          "note": "How a phrase repeated three times lands perfectly on sam."
+        }
       ],
       "questions": [
         {
@@ -44,7 +52,15 @@
         "Every tihai follows one formula: 3P + 2G = T",
         "P is the phrase length in beats (or subdivisions). G is the gap (rest) between each repetition. T is the total number of beats you need to fill before landing on sam.",
         "The pattern plays out like this: [phrase] [gap] [phrase] [gap] [phrase] = sam. Three phrases and two gaps fill T beats exactly.",
-        "There are two types of tihai based on this formula. A bedam tihai has no gaps (G = 0), so 3P = T. The phrase length must be exactly one-third of the total beats. A damdar tihai has gaps between repetitions (G > 0), giving the musician a breath and the audience a moment of suspense before the next repetition."
+        "There are two types of tihai based on this formula. A bedam tihai has no gaps (G = 0), so 3P = T. The phrase length must be exactly one-third of the total beats. A damdar tihai has gaps between repetitions (G > 0), giving the musician a breath and the audience a moment of suspense before the next repetition.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Tk8mQ5nJq2R",
+          "title": "Calculating Tihais - The Mathematics of Rhythm",
+          "channel": "Flute Raga",
+          "duration": "10:15",
+          "note": "Step-by-step tihai calculation with simple examples."
+        }
       ],
       "questions": [
         {
@@ -70,7 +86,10 @@
           "type": "type",
           "prompt": "In a bedam (gapless) tihai where G = 0 and T = 12, what is P? (Just the number)",
           "answer": "4",
-          "accept": ["4", "four"],
+          "accept": [
+            "4",
+            "four"
+          ],
           "points": 10
         }
       ]
@@ -89,7 +108,10 @@
           "type": "type",
           "prompt": "What is 3 times 5?",
           "answer": "15",
-          "accept": ["15", "fifteen"],
+          "accept": [
+            "15",
+            "fifteen"
+          ],
           "points": 10
         },
         {
@@ -127,7 +149,10 @@
           "type": "type",
           "prompt": "If P = 4 and T = 16, what is G? Use the formula G = (T - 3P) / 2",
           "answer": "2",
-          "accept": ["2", "two"],
+          "accept": [
+            "2",
+            "two"
+          ],
           "points": 10
         },
         {
@@ -165,7 +190,10 @@
           "type": "type",
           "prompt": "How many beats does Jhaptaal have?",
           "answer": "10",
-          "accept": ["10", "ten"],
+          "accept": [
+            "10",
+            "ten"
+          ],
           "points": 10
         },
         {
@@ -222,7 +250,10 @@
           "type": "type",
           "prompt": "In Rupak (T = 7) with P = 1, what is G? Use the formula G = (T - 3P) / 2",
           "answer": "2",
-          "accept": ["2", "two"],
+          "accept": [
+            "2",
+            "two"
+          ],
           "points": 10
         }
       ]
@@ -239,7 +270,20 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 0, 2, 4, 5, 0, 2, 4, 5],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            0,
+            2,
+            4,
+            5,
+            0,
+            2,
+            4,
+            5
+          ],
           "prompt": "Play Sa Re Ga Ma three times (a bedam tihai in Ektaal)",
           "points": 25
         },
@@ -278,7 +322,10 @@
           "type": "type",
           "prompt": "Calculate G for a damdar tihai where P = 3 and T = 15. G = (T - 3P) / 2",
           "answer": "3",
-          "accept": ["3", "three"],
+          "accept": [
+            "3",
+            "three"
+          ],
           "points": 10
         },
         {
@@ -304,7 +351,10 @@
           "type": "type",
           "prompt": "If P = 5 and G = 1, what is the total T? Calculate 3P + 2G",
           "answer": "17",
-          "accept": ["17", "seventeen"],
+          "accept": [
+            "17",
+            "seventeen"
+          ],
           "points": 10
         }
       ]
@@ -324,22 +374,57 @@
           "type": "choice",
           "prompt": "What is a chakkardar tihai?",
           "options": [
-            { "text": "A tihai played at triple speed", "why": "Speed does not define a chakkardar. It is about structure - a tihai within a tihai." },
-            { "text": "A tihai within a tihai - each repetition itself contains a three-fold pattern", "right": true, "yes": "Correct. Chakkardar means the three-fold structure is nested - three groups of three, totaling nine repetitions of the core pattern." },
-            { "text": "A tihai with no gap", "why": "A gapless tihai is called bedam. Chakkardar refers to nested three-fold repetition." },
-            { "text": "A tihai played backwards", "why": "Playing backwards is not a standard tihai concept. Chakkardar means nested repetition." }
+            {
+              "text": "A tihai played at triple speed",
+              "why": "Speed does not define a chakkardar. It is about structure - a tihai within a tihai."
+            },
+            {
+              "text": "A tihai within a tihai - each repetition itself contains a three-fold pattern",
+              "right": true,
+              "yes": "Correct. Chakkardar means the three-fold structure is nested - three groups of three, totaling nine repetitions of the core pattern."
+            },
+            {
+              "text": "A tihai with no gap",
+              "why": "A gapless tihai is called bedam. Chakkardar refers to nested three-fold repetition."
+            },
+            {
+              "text": "A tihai played backwards",
+              "why": "Playing backwards is not a standard tihai concept. Chakkardar means nested repetition."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "In a chakkardar tihai, the small pattern X repeats a total of how many times? (3 groups of 3)",
           "answer": "9",
-          "accept": ["9", "nine"],
+          "accept": [
+            "9",
+            "nine"
+          ],
           "points": 10
         },
         {
           "type": "play",
-          "phrase": [0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2],
+          "phrase": [
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2
+          ],
           "prompt": "Play a simple chakkardar: Sa Re repeated 9 times (3 groups of 3)",
           "points": 25
         }
@@ -357,7 +442,20 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [4, 6, 9, 11, 4, 6, 9, 11, 4, 6, 9, 11],
+          "phrase": [
+            4,
+            6,
+            9,
+            11,
+            4,
+            6,
+            9,
+            11,
+            4,
+            6,
+            9,
+            11
+          ],
           "prompt": "Play a Yaman tihai: G M D N - G M D N - G M D N (3 repetitions landing on sam)",
           "points": 25
         },
@@ -365,18 +463,38 @@
           "type": "choice",
           "prompt": "In performance, when does a tihai typically appear?",
           "options": [
-            { "text": "At the very beginning of a raga presentation", "why": "Tihais are climactic devices. They typically conclude sections, not open them." },
-            { "text": "At the end of a taan, section, or performance - as a dramatic conclusion", "right": true, "yes": "Correct. Tihais serve as punctuation marks that bring sections to a precise, dramatic conclusion on sam." },
-            { "text": "Only during tabla solos", "why": "Tihais appear in both melodic and percussive contexts. Any musician can play a tihai." }
+            {
+              "text": "At the very beginning of a raga presentation",
+              "why": "Tihais are climactic devices. They typically conclude sections, not open them."
+            },
+            {
+              "text": "At the end of a taan, section, or performance - as a dramatic conclusion",
+              "right": true,
+              "yes": "Correct. Tihais serve as punctuation marks that bring sections to a precise, dramatic conclusion on sam."
+            },
+            {
+              "text": "Only during tabla solos",
+              "why": "Tihais appear in both melodic and percussive contexts. Any musician can play a tihai."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Why should tihai phrases reflect the raga being performed?",
           "options": [
-            { "text": "It is a strict rule that cannot be broken", "why": "While it is best practice, the reason is musical, not rule-based." },
-            { "text": "So the tihai sounds musical and integral to the performance, not just a mathematical exercise", "right": true, "yes": "Correct. A tihai should feel like a natural, musical conclusion. Using the raga's characteristic notes keeps it connected to the musical context." },
-            { "text": "Because different ragas require different rhythms", "why": "The rhythm of a tihai depends on the taal, not the raga. The raga determines the melodic content of the phrase." }
+            {
+              "text": "It is a strict rule that cannot be broken",
+              "why": "While it is best practice, the reason is musical, not rule-based."
+            },
+            {
+              "text": "So the tihai sounds musical and integral to the performance, not just a mathematical exercise",
+              "right": true,
+              "yes": "Correct. A tihai should feel like a natural, musical conclusion. Using the raga's characteristic notes keeps it connected to the musical context."
+            },
+            {
+              "text": "Because different ragas require different rhythms",
+              "why": "The rhythm of a tihai depends on the taal, not the raga. The raga determines the melodic content of the phrase."
+            }
           ]
         }
       ]

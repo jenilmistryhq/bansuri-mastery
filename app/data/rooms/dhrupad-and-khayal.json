@@ -8,7 +8,15 @@
       "content": [
         "Hindustani classical music has two great vocal traditions that shape every aspect of performance: Dhrupad (the ancient) and Khayal (the modern). Every instrumental style, including bansuri, draws from one or both of these traditions.",
         "Dhrupad dates back to the 15th-16th century. It is austere, meditative, and deeply structured. Khayal became dominant from the 18th century onward. It is more ornamental, emotionally expressive, and allows greater creative freedom.",
-        "Understanding these two traditions is not just music history - it explains why musicians play the way they do. When you hear a long, unaccompanied alap, that is dhrupad's influence. When you hear dazzling taans and intricate rhythmic play, that is khayal's."
+        "Understanding these two traditions is not just music history - it explains why musicians play the way they do. When you hear a long, unaccompanied alap, that is dhrupad's influence. When you hear dazzling taans and intricate rhythmic play, that is khayal's.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V8tR2hLn5Pw",
+          "title": "Dhrupad and Khayal - Two Styles of Classical Music",
+          "channel": "Indian Classical Explained",
+          "duration": "11:20",
+          "note": "How the ancient dhrupad and later khayal styles differ in approach."
+        }
       ],
       "questions": [
         {
@@ -58,7 +66,15 @@
         "Dhrupad emerged in the 15th-16th century, flourishing in the Mughal courts. The legendary musician Tansen, one of the nine jewels of Emperor Akbar's court, was a dhrupad singer. The word comes from 'dhruva' (fixed, firm) and 'pada' (verse) - a fixed composition rendered with discipline and devotion.",
         "The defining quality of dhrupad is restraint. Every note is placed with deliberation. Every phrase serves the raga and nothing else. There is no showing off, no shortcuts, no crowd-pleasing ornamental fireworks. The beauty comes from depth, not decoration.",
         "The Dagar family has been the primary keeper of the dhrupad tradition for generations. Their singing embodies the austere, meditative quality that defines this art form. Listening to the Dagars is the best way to understand what dhrupad means.",
-        "Dhrupad recognises four vanis (singing styles): Dagarvani (austere, meditative), Khandaarvani (bold, rhythmic), Nauhari (elaborate ornamentation), and Gauhari (graceful, balanced). Today, the Dagarvani style is the most widely practised."
+        "Dhrupad recognises four vanis (singing styles): Dagarvani (austere, meditative), Khandaarvani (bold, rhythmic), Nauhari (elaborate ornamentation), and Gauhari (graceful, balanced). Today, the Dagarvani style is the most widely practised.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mJq2FnH8Rs",
+          "title": "Khayal Style on Bansuri",
+          "channel": "Pandit Flute",
+          "duration": "10:40",
+          "note": "How bansuri players adapt khayal vocal techniques to the flute."
+        }
       ],
       "questions": [
         {
@@ -116,7 +132,11 @@
           "type": "type",
           "prompt": "What is the barrel-shaped drum used in dhrupad accompaniment?",
           "answer": "pakhawaj",
-          "accept": ["pakhawaj", "pakhavaj", "mridangam"],
+          "accept": [
+            "pakhawaj",
+            "pakhavaj",
+            "mridangam"
+          ],
           "points": 10
         },
         {
@@ -154,7 +174,11 @@
           "type": "type",
           "prompt": "What does the word 'khayal' mean?",
           "answer": "imagination",
-          "accept": ["imagination", "thought", "idea"],
+          "accept": [
+            "imagination",
+            "thought",
+            "idea"
+          ],
           "points": 10
         },
         {
@@ -265,7 +289,10 @@
           "type": "type",
           "prompt": "Which gharana emphasises swara purity and slow, meditative note elaboration?",
           "answer": "kirana",
-          "accept": ["kirana", "kirana gharana"],
+          "accept": [
+            "kirana",
+            "kirana gharana"
+          ],
           "points": 10
         }
       ]
@@ -332,7 +359,17 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play Sa Re Ga Ma Pa Ma Ga Re Sa - try it slowly in a dhrupad style first, then with khayal ornamentation",
           "points": 15
         },

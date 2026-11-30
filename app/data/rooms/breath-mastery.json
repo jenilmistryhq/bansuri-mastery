@@ -9,7 +9,15 @@
         "The bansuri is unique among instruments. There is no reed to vibrate, no mouthpiece to buzz into, no mechanism between you and the sound. Your breath hits the far edge of the blowing hole, splits, and becomes music. That is all there is.",
         "This directness means breath control IS tone control. Every aspect of your sound - pitch, volume, timbre, stability - depends entirely on how you manage your air. A pianist can press a key with poor posture and still produce the correct pitch. A bansuri player with poor breath produces nothing usable.",
         "On a reed instrument like the shehnai or clarinet, the reed does much of the work of converting air into vibration. The player's breath activates the reed, but the reed has its own resonant frequency. On the bansuri, YOU are the reed. Your lips shape the air, your breath speed sets the pitch, and your diaphragm controls the volume. There is no intermediary.",
-        "This is why breath mastery is not just one skill among many for a bansuri player. It is THE fundamental skill on which every other skill depends."
+        "This is why breath mastery is not just one skill among many for a bansuri player. It is THE fundamental skill on which every other skill depends.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Rq5kVbN2cTw",
+          "title": "Advanced Breath Control for Bansuri",
+          "channel": "Flute Raga",
+          "duration": "8:40",
+          "note": "Techniques for extending breath duration and maintaining steady airflow."
+        }
       ],
       "questions": [
         {
@@ -41,7 +49,15 @@
         "This is called diaphragmatic breathing (or belly breathing), and it is the correct way to breathe for bansuri. It fills the lungs completely, gives you maximum air capacity, and keeps your upper body relaxed.",
         "The opposite - chest breathing - fills only the top portion of the lungs. Your shoulders rise, your neck tenses, and you get perhaps half the air capacity. Chest breathing is a survival reflex (gasping for air when startled), not a musical technique.",
         "Test yourself right now: place one hand on your belly and one on your chest. Take a slow, deep breath. If your belly hand moves outward first and your chest hand stays mostly still, you are breathing correctly. If your chest rises and your shoulders lift, you need to retrain your breath.",
-        "To practice: lie on your back with a book on your belly. Breathe so the book rises on the inhale and falls on the exhale. Your chest should barely move. Do this for 5 minutes daily until it becomes automatic."
+        "To practice: lie on your back with a book on your belly. Breathe so the book rises on the inhale and falls on the exhale. Your chest should barely move. Do this for 5 minutes daily until it becomes automatic.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=YnF8vLc7qDs",
+          "title": "Breath Management in Long Phrases",
+          "channel": "Bansuri Guru",
+          "duration": "7:15",
+          "note": "How to plan breathing points within musical phrases."
+        }
       ],
       "questions": [
         {
@@ -166,7 +182,17 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play Sa Re Ga Ma Pa Ma Ga Re Sa in one smooth breath. Keep the air steady throughout.",
           "points": 20
         },
@@ -292,7 +318,23 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12, 11, 9, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play the full saptak up and down: Sa Re Ga Ma Pa Dha Ni Sa' Ni Dha Pa Ma Ga Re Sa. Try to play it in one breath.",
           "points": 25
         },

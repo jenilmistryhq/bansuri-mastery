@@ -20,7 +20,8 @@
       "content": [
         "Kafi thaat is one of the ten parent thaats of Hindustani music. Its scale - Sa Re ga ma Pa Dha ni Sa' - has two komal (flat) notes: komal Ga and komal Ni. All other notes are shuddha.",
         "If you know Western music theory, Kafi thaat maps to the Dorian mode. Play a D major scale using only white keys (D E F G A B C D) and you hear the same intervals. But Kafi is not Dorian - it is a raga with specific phrases, moods, and rules that go far beyond a scale.",
-        "Kafi thaat is enormously fertile. Dozens of ragas live within it - Bhimpalasi, Bageshri, Dhanashri, Pilu, and many more. Learning Raga Kafi gives you the foundation for all of them."
+        "Kafi thaat is enormously fertile. Dozens of ragas live within it - Bhimpalasi, Bageshri, Dhanashri, Pilu, and many more. Learning Raga Kafi gives you the foundation for all of them.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=V3hT7oPcsRY", "title": "Raga Kafi - Pt. Ronu Majumdar", "channel": "Ronu Majumdar", "duration": "24:30", "note": "A warm, playful Kafi that captures the raga's romantic character." }
       ],
       "questions": [
         {
@@ -53,7 +54,8 @@
         "Raga Kafi is sampurna - it uses all seven notes in both directions.",
         "Aroha: Sa Re ga ma Pa Dha ni Sa'\nAvaroha: Sa' ni Dha Pa ma ga Re Sa",
         "The vadi (most important note) is Pa, and the samvadi is Re. This means Pa is where phrases linger and resolve, while Re provides the answering tension.",
-        "Kafi's time is late night, though in practice it is heard at all hours in lighter forms. Its mood is romantic, playful, sometimes bittersweet - the raga of Holi songs, folk melodies, and thumri. Where Yaman is regal and Bhupali serene, Kafi is warm and human."
+        "Kafi's time is late night, though in practice it is heard at all hours in lighter forms. Its mood is romantic, playful, sometimes bittersweet - the raga of Holi songs, folk melodies, and thumri. Where Yaman is regal and Bhupali serene, Kafi is warm and human.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=g7PNbRJE2Vk", "title": "Raga Kafi - Scale and Phrases for Bansuri", "channel": "Flute Raga", "duration": "11:55", "note": "Demonstrates komal Ga and komal Ni fingerings and core Kafi phrases." }
       ],
       "questions": [
         {
@@ -85,7 +87,8 @@
       "content": [
         "Komal Ga is produced by a half-hole technique similar to shuddha Ma but on a different hole. The pitch sits a semitone above Re - close enough that sloppy half-holing makes it sound like a badly tuned Re rather than a distinct note.",
         "The key is committing to the komal position. Do not hover between Re and Ga - place your finger decisively at the komal Ga position and hold it. The note should feel settled, not like a note in transit.",
-        "Hold komal Ga for 5 seconds. Keep it within 20 cents of the target. If it drifts toward Re, you are covering too much of the hole. If it drifts toward shuddha Ga, you are covering too little."
+        "Hold komal Ga for 5 seconds. Keep it within 20 cents of the target. If it drifts toward Re, you are covering too much of the hole. If it drifts toward shuddha Ga, you are covering too little.",
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "XXH OOO" }, "caption": "Komal Ga - half-cover for the flattened third" }
       ],
       "questions": [
         {
@@ -128,7 +131,8 @@
         "Other essential phrases:",
         "Sa Re ga ma Pa - the full ascent from Sa to Pa, covering the lower half of the raga.\nni Dha Pa ma ga Re Sa - the descent, with komal Ni leading into Dha and then stepping down through the komal Ga.",
         "Notice how ga (komal Ga) appears in almost every phrase. It is the note that colors everything - without it, you are playing Bilawal or Khamaj, not Kafi.",
-        "Play the core ascending phrase now: ga ma Pa."
+        "Play the core ascending phrase now: ga ma Pa.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=jM6xR4pLn2c", "title": "Raga Kafi Lesson - Core Phrases on Bansuri", "channel": "Indian Flute Lessons", "duration": "10:45", "note": "Shows how komal Ga colours every phrase and how the ga-ma-Pa gesture defines Kafi." }
       ],
       "questions": [
         {

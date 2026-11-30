@@ -8,7 +8,15 @@
       "content": [
         "In Indian mythology, Lord Krishna plays the bansuri. His flute's music enchants all beings - animals stop to listen, rivers pause their flow, the gopis leave everything to follow the sound. The bansuri is hollow - empty of ego. The music comes not from the bamboo but from the breath of the player.",
         "This metaphor holds a deep truth: the best music comes not from effort or ego but from letting yourself become a channel for sound. The flute does not create music on its own. It needs breath - prana - life force. And the player who lets go of self-consciousness, who becomes fully absorbed in the act of playing, produces the sweetest sound.",
-        "Krishna's flute represents the divine call - the longing of the soul to return to its source. In the Bhagavata Purana, the sound of Krishna's venu (flute) is described as so beautiful that even the gods pause to listen. The flute is considered the most intimate of instruments because it carries the player's breath directly to the listener's ear."
+        "Krishna's flute represents the divine call - the longing of the soul to return to its source. In the Bhagavata Purana, the sound of Krishna's venu (flute) is described as so beautiful that even the gods pause to listen. The flute is considered the most intimate of instruments because it carries the player's breath directly to the listener's ear.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=kW7rTqNb5Ls",
+          "title": "Meditation Through Bansuri Playing",
+          "channel": "Flute Raga",
+          "duration": "9:50",
+          "note": "Using long tones and slow phrases as a meditative practice."
+        }
       ],
       "questions": [
         {
@@ -58,14 +66,27 @@
         "Nada Yoga is an ancient Indian practice that teaches sound (nada) as a path to spiritual awakening. The word 'nada' comes from the Sanskrit root 'nad' meaning to flow or to sound. In this tradition, all creation emerged from primordial sound.",
         "There are two kinds of nada. Ahata nada is 'struck' sound - sound produced by physical vibration. Every note you play on the bansuri, every word you speak, every clap of thunder is ahata nada. It is sound that has a physical source.",
         "Anahata nada is 'unstruck' sound - the inner cosmic vibration that mystics hear in deep meditation. It has no physical source. It is described as a continuous hum, a ringing, a subtle vibration that pervades all existence. The ancient texts say this is the sound of the universe itself.",
-        "When you play the bansuri, you produce ahata nada (physical sound). But when you listen deeply enough - to the tanpura's overtones, to the resonance of a perfectly tuned note, to the silence between notes - you approach anahata nada. Playing the bansuri bridges the physical and the subtle."
+        "When you play the bansuri, you produce ahata nada (physical sound). But when you listen deeply enough - to the tanpura's overtones, to the resonance of a perfectly tuned note, to the silence between notes - you approach anahata nada. Playing the bansuri bridges the physical and the subtle.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=LRw2Q8nFb4E",
+          "title": "The Spiritual Dimension of Bansuri",
+          "channel": "Indian Classical Explained",
+          "duration": "8:30",
+          "note": "The ancient connection between flute playing and inner peace."
+        }
       ],
       "questions": [
         {
           "type": "type",
           "prompt": "What does 'nada' mean in Sanskrit?",
           "answer": "sound",
-          "accept": ["sound", "to sound", "to flow", "flow"],
+          "accept": [
+            "sound",
+            "to sound",
+            "to flow",
+            "flow"
+          ],
           "points": 10
         },
         {
@@ -135,7 +156,15 @@
         "Before playing, sit with the drone (tanpura or shruti box) for 5 minutes. Do not play. Just listen. Hear the Sa droning. Listen for the overtones - faint suggestions of other notes within the drone.",
         "As your mind settles, the drone seems to open up. You hear more and more within what seemed like a single note. The fifth (Pa) often appears first as a faint shimmer. Then the third (Ga). Then subtler intervals. The tanpura is not playing these notes - your ear is discovering the natural harmonic series hidden within the fundamental.",
         "This deep listening is both a meditation practice and ear training. It attunes your awareness to the sonic foundation everything is built on. When you finally pick up your bansuri and play a note, that note will sit differently in the drone - you will hear how it interacts with the overtones you just discovered.",
-        "The tanpura drone has been used as a meditation tool in India for centuries. Its continuous, unchanging sound calms the restless mind. There is nothing to follow, nothing to anticipate - just pure, continuous sound. In this stillness, the mind becomes quiet and the ears become sharp."
+        "The tanpura drone has been used as a meditation tool in India for centuries. Its continuous, unchanging sound calms the restless mind. There is nothing to follow, nothing to anticipate - just pure, continuous sound. In this stillness, the mind becomes quiet and the ears become sharp.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Fn3rKj8pJwI",
+          "title": "Meditative Bansuri Playing - Finding Stillness",
+          "channel": "Pt. Hariprasad Chaurasia",
+          "duration": "20:15",
+          "note": "Listen to the long, spacious phrases with deep silences between them."
+        }
       ],
       "questions": [
         {
@@ -215,7 +244,15 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 0, 2, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            0,
+            2,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play this slow alap phrase: Sa Re Sa Re Ga Re Sa. Take your time with each note - let it breathe before moving to the next.",
           "points": 20
         },
@@ -288,7 +325,23 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12, 11, 9, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play the full saptak up and down: Sa Re Ga Ma Pa Dha Ni Sa' Ni Dha Pa Ma Ga Re Sa. Play slowly and mindfully - think of one continuous flow, not individual notes.",
           "points": 25
         },

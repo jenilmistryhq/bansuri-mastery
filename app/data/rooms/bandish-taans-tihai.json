@@ -5,7 +5,17 @@
     {
       "id": "bandish-structure",
       "title": "Bandish Structure",
-      "content": "A bandish (composition) has two main parts:\n\n- **Sthayi** - the refrain, using the lower and middle registers. It states the raga's main theme and always returns to sam (beat 1).\n- **Antara** - the verse, moving into the upper register. It develops the theme and then returns to the sthayi.\n\nSome compositions add:\n- **Sanchari** - a development section exploring the full range\n- **Abhog** - a concluding section that resolves everything\n\nThe sthayi is the heart. No matter where the music goes, it always returns to the sthayi.",
+      "content": [
+        "A bandish (composition) has two main parts:\n\n- **Sthayi** - the refrain, using the lower and middle registers. It states the raga's main theme and always returns to sam (beat 1).\n- **Antara** - the verse, moving into the upper register. It develops the theme and then returns to the sthayi.\n\nSome compositions add:\n- **Sanchari** - a development section exploring the full range\n- **Abhog** - a concluding section that resolves everything\n\nThe sthayi is the heart. No matter where the music goes, it always returns to the sthayi.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Rh5LcvFT8Gw",
+          "title": "What Is a Bandish? - Composition in Indian Music",
+          "channel": "Indian Classical Explained",
+          "duration": "9:40",
+          "note": "How a fixed composition provides the framework for improvisation."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,7 +41,17 @@
     {
       "id": "sthayi-anchor",
       "title": "The Sthayi as Anchor",
-      "content": "The sthayi is not just a melody - it is the anchor for the entire performance. Here is how it works in practice:\n\n1. The musician plays the sthayi to establish the composition\n2. They improvise - exploring the raga with taans, bol-bant, or bol-taan\n3. After each improvisation, they return to the sthayi\n4. This cycle repeats with increasing intensity\n5. The sthayi is the last thing played before a tihai ends the section\n\nThe audience recognises the sthayi. When you return to it after an improvisation, it grounds everyone. The longer and more adventurous the improvisation, the more satisfying the return.",
+      "content": [
+        "The sthayi is not just a melody - it is the anchor for the entire performance. Here is how it works in practice:\n\n1. The musician plays the sthayi to establish the composition\n2. They improvise - exploring the raga with taans, bol-bant, or bol-taan\n3. After each improvisation, they return to the sthayi\n4. This cycle repeats with increasing intensity\n5. The sthayi is the last thing played before a tihai ends the section\n\nThe audience recognises the sthayi. When you return to it after an improvisation, it grounds everyone. The longer and more adventurous the improvisation, the more satisfying the return.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V2tK8XnhP4Q",
+          "title": "Bandish, Taans and Tihai on Bansuri",
+          "channel": "Flute Raga",
+          "duration": "11:20",
+          "note": "Watch how a composition is presented with taans and concluding tihai."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -113,7 +133,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play a full ascending run: Sa Re Ga Ma Pa Dha Ni Sa'",
           "points": 20
         }
@@ -154,7 +183,10 @@
           "type": "type",
           "prompt": "A tihai phrase is 3 beats long with a 1-beat gap. What is the total length in beats?",
           "answer": "11",
-          "accept": ["11", "eleven"],
+          "accept": [
+            "11",
+            "eleven"
+          ],
           "points": 10
         }
       ]
@@ -213,14 +245,20 @@
           "type": "type",
           "prompt": "In tihai math, 3P + 2G = T. If P = 4 and T = 16, what is G?",
           "answer": "2",
-          "accept": ["2", "two"],
+          "accept": [
+            "2",
+            "two"
+          ],
           "points": 10
         },
         {
           "type": "type",
           "prompt": "For a bedam tihai in a 15-beat cycle (3P = T, G = 0), what is P?",
           "answer": "5",
-          "accept": ["5", "five"],
+          "accept": [
+            "5",
+            "five"
+          ],
           "points": 10
         },
         {
@@ -251,7 +289,12 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [7, 5, 2, 0],
+          "phrase": [
+            7,
+            5,
+            2,
+            0
+          ],
           "prompt": "Play Pa Ma Re Sa - descending to home",
           "points": 20
         }

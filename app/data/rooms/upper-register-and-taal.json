@@ -5,7 +5,20 @@
     {
       "id": "overblowing",
       "title": "The Upper Octave",
-      "content": ["Every note on the bansuri can be played an octave higher by overblowing - increasing air speed while keeping the same fingering. The air column inside the flute vibrates at twice the frequency (the second harmonic), producing a note one octave above.", "The upper octave needs:\n- Faster, more focused air (not necessarily more volume)\n- A slightly smaller lip opening\n- More forward direction of the airstream", "The key insight is air speed, not air volume. Think of the difference between blowing out a candle across a table (fast, narrow stream) versus cooling a bowl of soup (slow, wide breath). Upper notes need the candle approach. Blowing harder just wastes air and makes the note sharp or squeaky.", "The jump between octaves should be clean, not a gradual slide. If you hear a squeak, you are forcing too much air. If the note will not come, narrow your lip opening and speed up the air."],
+      "content": [
+        "Every note on the bansuri can be played an octave higher by overblowing - increasing air speed while keeping the same fingering. The air column inside the flute vibrates at twice the frequency (the second harmonic), producing a note one octave above.",
+        "The upper octave needs:\n- Faster, more focused air (not necessarily more volume)\n- A slightly smaller lip opening\n- More forward direction of the airstream",
+        "The key insight is air speed, not air volume. Think of the difference between blowing out a candle across a table (fast, narrow stream) versus cooling a bowl of soup (slow, wide breath). Upper notes need the candle approach. Blowing harder just wastes air and makes the note sharp or squeaky.",
+        "The jump between octaves should be clean, not a gradual slide. If you hear a squeak, you are forcing too much air. If the note will not come, narrow your lip opening and speed up the air.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mJq2FnH8Rks",
+          "title": "Upper Register Mastery with Taal",
+          "channel": "Flute Raga",
+          "duration": "9:20",
+          "note": "Playing fast passages in the upper octave while keeping time."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,7 +44,19 @@
     {
       "id": "overblowing-technique",
       "title": "The Overblowing Sweet Spot",
-      "content": ["Each upper note has a sweet spot - a narrow range of air speed that produces a clean, stable tone. Too little speed and you stay in the middle octave. Too much and the note cracks, squeaks, or goes very sharp.", "Finding the sweet spot for upper Sa: start by playing a steady middle Sa. Without changing your fingering, gradually increase air speed while making your lip opening slightly smaller and more focused. At some point, the note will flip up to the octave. That transition point is what you are looking for.", "Important details:\n- Each upper note requires a slightly different air speed. Upper Pa needs more speed than upper Sa because less of the flute is covered.\n- The lip aperture (the opening between your lips) should narrow as you go higher. Think of it as a nozzle - smaller opening means faster air at the same effort.\n- Diaphragm support is critical. The steady pressure must come from below, not from your throat or cheeks.\n- Common problems: squeaking (too much pressure too fast), going sharp (too much air volume), breathiness (air stream not focused enough on the blowing edge)."],
+      "content": [
+        "Each upper note has a sweet spot - a narrow range of air speed that produces a clean, stable tone. Too little speed and you stay in the middle octave. Too much and the note cracks, squeaks, or goes very sharp.",
+        "Finding the sweet spot for upper Sa: start by playing a steady middle Sa. Without changing your fingering, gradually increase air speed while making your lip opening slightly smaller and more focused. At some point, the note will flip up to the octave. That transition point is what you are looking for.",
+        "Important details:\n- Each upper note requires a slightly different air speed. Upper Pa needs more speed than upper Sa because less of the flute is covered.\n- The lip aperture (the opening between your lips) should narrow as you go higher. Think of it as a nozzle - smaller opening means faster air at the same effort.\n- Diaphragm support is critical. The steady pressure must come from below, not from your throat or cheeks.\n- Common problems: squeaking (too much pressure too fast), going sharp (too much air volume), breathiness (air stream not focused enough on the blowing edge).",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Rq5kN2hFb4E",
+          "title": "Combining Taar Saptak with Rhythmic Patterns",
+          "channel": "Raga Flute Academy",
+          "duration": "8:45",
+          "note": "Exercises for maintaining rhythmic accuracy in the upper register."
+        }
+      ],
       "questions": [
         {
           "type": "hold",
@@ -95,7 +120,11 @@
     {
       "id": "what-is-taal",
       "title": "What Is Taal?",
-      "content": ["Taal is the rhythmic cycle in Indian music. Unlike a simple time signature that counts beats, a taal is a repeating pattern with specific accented and unaccented positions.", "Key concepts:\n- **Sam** (beat 1) - the strongest beat. Everything resolves here. Phrases land on sam. Tihais end on sam.\n- **Taali** - accented beats, marked by a clap\n- **Khali** - the empty beat, marked by a wave of the hand. It provides contrast.\n- **Vibhag** - groups of beats within the cycle\n- **Matra** - a single beat. Teentaal has 16 matras. Each matra can be subdivided further for faster patterns.", "The cycle repeats endlessly. A musician always knows where they are in the cycle, even during complex improvisation. Each matra can be subdivided into 2 (dugun), 3 (tigun), or 4 (chaugun) sub-beats, allowing increasingly fast rhythmic patterns while the underlying pulse stays constant."],
+      "content": [
+        "Taal is the rhythmic cycle in Indian music. Unlike a simple time signature that counts beats, a taal is a repeating pattern with specific accented and unaccented positions.",
+        "Key concepts:\n- **Sam** (beat 1) - the strongest beat. Everything resolves here. Phrases land on sam. Tihais end on sam.\n- **Taali** - accented beats, marked by a clap\n- **Khali** - the empty beat, marked by a wave of the hand. It provides contrast.\n- **Vibhag** - groups of beats within the cycle\n- **Matra** - a single beat. Teentaal has 16 matras. Each matra can be subdivided further for faster patterns.",
+        "The cycle repeats endlessly. A musician always knows where they are in the cycle, even during complex improvisation. Each matra can be subdivided into 2 (dugun), 3 (tigun), or 4 (chaugun) sub-beats, allowing increasingly fast rhythmic patterns while the underlying pulse stays constant."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -196,11 +225,26 @@
     {
       "id": "taal-while-playing",
       "title": "Taal Awareness While Playing",
-      "content": ["The ultimate rhythmic challenge: maintaining awareness of the taal cycle while simultaneously playing melodic phrases. In performance, your mind must track four things at once:\n1. Where you are in the taal cycle (which beat?)\n2. What melodic phrase you are playing or planning\n3. The physical execution on the instrument\n4. Listening to the tabla for rhythmic cues and dialogue", "This sounds overwhelming, but with practice, taal awareness becomes automatic - like keeping your balance while walking. You do not think about it; you feel it.", "Practice technique: play a simple ascending and descending scale (Sa Re Ga Ma Pa Ma Ga Re Sa) while silently counting Teentaal. At first, you will lose the count whenever the melody gets your attention. That is normal. Keep at it. The goal is for the taal to run in the background of your mind like a clock.", "When taal counting becomes automatic, your creative energy is freed up for melody, expression, and dialogue with the tabla. This is when music-making becomes truly spontaneous."],
+      "content": [
+        "The ultimate rhythmic challenge: maintaining awareness of the taal cycle while simultaneously playing melodic phrases. In performance, your mind must track four things at once:\n1. Where you are in the taal cycle (which beat?)\n2. What melodic phrase you are playing or planning\n3. The physical execution on the instrument\n4. Listening to the tabla for rhythmic cues and dialogue",
+        "This sounds overwhelming, but with practice, taal awareness becomes automatic - like keeping your balance while walking. You do not think about it; you feel it.",
+        "Practice technique: play a simple ascending and descending scale (Sa Re Ga Ma Pa Ma Ga Re Sa) while silently counting Teentaal. At first, you will lose the count whenever the melody gets your attention. That is normal. Keep at it. The goal is for the taal to run in the background of your mind like a clock.",
+        "When taal counting becomes automatic, your creative energy is freed up for melody, expression, and dialogue with the tabla. This is when music-making becomes truly spontaneous."
+      ],
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play Sa Re Ga Ma Pa Ma Ga Re Sa while silently counting to 16",
           "points": 20
         },
@@ -232,7 +276,12 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [7, 9, 11, 12],
+          "notes": [
+            7,
+            9,
+            11,
+            12
+          ],
           "count": 5,
           "pass": 3,
           "prompt": "Identify upper-range notes (Pa, Dha, Ni, upper Sa). Get 3 of 5 to pass.",

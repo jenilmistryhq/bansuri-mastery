@@ -8,7 +8,8 @@
       "content": [
         "Todi is one of the most challenging and profound ragas in the Hindustani tradition. It is so important that one of the 10 parent scales (thaats) is named after it - the Todi thaat. Learning Todi marks a significant milestone in a musician's development.",
         "What makes Todi extraordinary is the sheer number of altered notes it uses. Three notes are komal (flat) - Re, Ga, and Dha - and Ma is tivra (sharp). Only Sa, Pa, and Ni remain in their natural positions. No other commonly performed raga alters this many notes from the shuddha (natural) scale.",
-        "The result is a sound world that is dark, intense, and deeply spiritual. Todi expresses viraha (the pain of separation) and karuna (pathos) with a gravity that few other ragas can match. It is a morning raga, performed during the second prahar (9 AM to noon), and it is considered one of the 'big six' ragas that every serious student must eventually master."
+        "The result is a sound world that is dark, intense, and deeply spiritual. Todi expresses viraha (the pain of separation) and karuna (pathos) with a gravity that few other ragas can match. It is a morning raga, performed during the second prahar (9 AM to noon), and it is considered one of the 'big six' ragas that every serious student must eventually master.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=X5Ee3H2GCFI", "title": "Raga Todi - Pt. Hariprasad Chaurasia", "channel": "Hariprasad Chaurasia", "duration": "34:50", "note": "A masterful Todi showing the raga's dark intensity and spiritual depth." }
       ],
       "questions": [
         {
@@ -58,7 +59,8 @@
         "Todi's seven notes: Sa(0), komal Re(1), komal Ga(3), tivra Ma(6), Pa(7), komal Dha(8), shuddha Ni(11).",
         "Count the alterations from the shuddha (natural) scale: komal Re (down from 2 to 1), komal Ga (down from 4 to 3), tivra Ma (up from 5 to 6), komal Dha (down from 9 to 8). That is four altered notes out of seven. Only Sa, Pa, and Ni sit at their natural positions.",
         "This extreme chromaticism creates Todi's intense, compressed sound. The notes cluster tightly in some places (komal Re to komal Ga is only 2 semitones, komal Dha to Pa is only 1 semitone) and spread widely in others (komal Ga to tivra Ma is 3 semitones, komal Dha to Ni is 3 semitones). These uneven intervals are what give Todi its restless, searching character.",
-        "Play komal Re against the drone. It sits just one semitone above Sa - closer to home than any other Re. This closeness creates a tension that defines Todi's lower register."
+        "Play komal Re against the drone. It sits just one semitone above Sa - closer to home than any other Re. This closeness creates a tension that defines Todi's lower register.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=Rk9pXfQ2vPE", "title": "Raga Todi - Scale and Fingerings on Bansuri", "channel": "Flute Raga", "duration": "16:35", "note": "Shows the challenging altered-note fingerings and how the intervals create Todi's tension." }
       ],
       "questions": [
         {

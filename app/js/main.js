@@ -14,7 +14,6 @@ import { award, onXp, levelOf, xpState, markLevelSeen } from "./xp.js";
 import { openPalette, installPaletteKey } from "./palette.js";
 import { notePractice } from "./reminder.js";
 import { createDock } from "./dock.js";
-import { stepReturnBar } from "./lesson/stepreturn.js";
 installPaletteKey();
 // The address before this one, for screens whose Back returns to where they were opened from (a fix).
 window.addEventListener("hashchange", e => { try { sessionStorage.setItem("bansuri.nav.prev", new URL(e.oldURL).hash); } catch (x) { /* Back then goes to the screen's home */ } });
@@ -79,11 +78,10 @@ const ROUTES = [
   [/^\/me\/journal\/record$/, "record"], [/^\/me\/flute\/check(?:\/(\d+))?$/, "flutecheck"], [/^\/me\/flute\/(mic|calibrate)$/, "flutetool"],
   [/^\/me\/settings\/move$/, "moveout"],
   [/^\/bench\/([a-z]+)$/, "bench"],
-  [/^\/?$/, "today"], [/^\/today$/, "today"], [/^\/today\/quick$/, "quick"],[/^\/day\/(\d+)$/, "today"], [/^\/session\/(\d+)$/, "session"],
-  [/^\/read\/(.+)$/, "reader"], [/^\/milestone\/(M\d+)$/, "milestone"],
+  [/^\/?$/, "today"], [/^\/today$/, "today"], [/^\/today\/quick$/, "quick"],
   [/^\/share\/([A-Za-z0-9_-]+)$/, "share"],
   [/^\/bench$/, "bench"], [/^\/coach\/(TS-\d\d)$/, "coach"],
-  [/^\/play\/([a-z]+)$/, "play"], [/^\/challenge\/([A-Za-z0-9_-]+)$/, "challenge"], [/^\/quick$/, "quick"], [/^\/privacy$/, "privacy"], [/^\/tone$/, "coach"], [/^\/lesson\/([a-z0-9]+)$/, "lesson"], [/^\/ornaments$/, "ornaments"], [/^\/review\/([A-Za-z0-9_-]+)$/, "review"], [/^\/feedback\/([A-Za-z0-9_-]+)$/, "feedback"], [/^\/students$/, "students"], [/^\/move\/([A-Za-z0-9_-]+)$/, "move"], [/^\/teacher(\/coach)?$/, "coach"],
+  [/^\/play\/([a-z]+)$/, "play"], [/^\/challenge\/([A-Za-z0-9_-]+)$/, "challenge"], [/^\/quick$/, "quick"], [/^\/privacy$/, "privacy"], [/^\/tone$/, "coach"], [/^\/ornaments$/, "ornaments"], [/^\/review\/([A-Za-z0-9_-]+)$/, "review"], [/^\/feedback\/([A-Za-z0-9_-]+)$/, "feedback"], [/^\/students$/, "students"], [/^\/move\/([A-Za-z0-9_-]+)$/, "move"], [/^\/teacher(\/coach)?$/, "coach"],
   // Check my flute from a recording (the Bench's upload check), linked from Me > Flute > Check my flute.
   [/^\/me\/flute\/recording$/, "benchcheck"],
 ];
@@ -99,7 +97,10 @@ const BENCH_TO = { "": ["/skills/notes", "fingers"], chart: ["/skills/notes", "f
   rhythm: ["/skills/rhythm", "taal"], play: ["/music"], check: ["/me/flute/check"], about: ["/me/settings/help"] };
 function forwardOf(path) {
   let m;
-  if ((m = /^\/lesson\/([a-z0-9]+)/.exec(path))) { const room = LESSON_TO_ROOM[m[1]]; if (room) return ["/rooms/" + room]; }
+  if ((m = /^\/lesson\/([a-z0-9]+)/.exec(path))) { const room = LESSON_TO_ROOM[m[1]]; if (room) return ["/rooms/" + room]; return ["/course"]; }
+  if (/^\/session\/\d+$/.test(path) || /^\/day\/\d+$/.test(path)) return ["/course"];
+  if (/^\/read\/.+$/.test(path)) return ["/course"];
+  if (/^\/milestone\/M\d+$/.test(path)) return ["/course"];
   if (path === "/quick") return ["/today/quick"];
   if (path === "/ornaments") return ["/skills/ornaments"];
   if (path === "/tone") return ["/skills/tone"];
@@ -128,7 +129,7 @@ const BENCH_HOME = { tones: ["skills", "tone"], echo: ["skills", "ear"], ear: ["
 function placeOf(view, params, path) {
   const p = params && params[0];
   switch (view) {
-    case "rooms2": case "plan": case "rooms": case "milestones": case "milestone": case "library": case "reader": case "lesson": case "session": return ["course", null];
+    case "rooms2": case "plan": case "rooms": case "milestones": case "library": return ["course", null];
     case "skills": return ["skills", p || "foryou"];
     case "play": case "challenge": return ["skills", "games"];
     case "coach": return ["teacher", null];
@@ -162,7 +163,7 @@ const NAV_SIMPLE = [["today", "#/today", "Practice"], ["play", "#/play", "Play"]
 const MODULE = { challenge: "play", flute: "settings", benchcheck: "bench" };
 Object.assign(MODULE, { song: "songs", raga: "ragas" });
 // Screens inside a section (a tool, a song, a raga) have a back link instead of the section tabs.
-const INNER = new Set(["skilltool", "song", "raga", "milestone", "reader", "benchcheck"]);
+const INNER = new Set(["skilltool", "song", "raga", "benchcheck"]);
 Object.assign(MODULE, { record: "journal", flutetool: "settings", moveout: "move", rates: "review" });
 ["record", "flutecheck", "flutetool", "moveout", "rates"].forEach(v => INNER.add(v));
 // A fix on its own screen (redesign W50) is drawn by the Fix tab's module, with a back link instead of the tabs.
@@ -466,9 +467,6 @@ async function route() {
     const tabs = inner ? null : sectionTabs();
     if (tabs) mainEl.prepend(tabs);
     else if (inner) { const head = backHeader(view, params); if (head) mainEl.prepend(head); }
-    // A fix opened from a lesson step ("Having trouble?") leads back to that step.
-    const stepBack = stepReturnBar(path);
-    if (stepBack) mainEl.prepend(stepBack);
     if (document.activeElement && document.activeElement.closest && document.activeElement.closest(".tabbar, .topbar")) mainEl.focus({ preventScroll: true });
     if (anchor) {
       const target = document.getElementById(anchor);

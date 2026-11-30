@@ -9,16 +9,34 @@
         "A drone is a continuous, sustained sound that provides a harmonic reference for the music. In Indian classical music, the drone is not background noise - it is the foundation. Every note, every phrase, every ornament is heard against and defined by the drone.",
         "The tanpura (also called tambura) is the instrument traditionally used to provide this drone. It has four strings that are plucked in a continuous cycle, creating a rich, shimmering curtain of sound. The tanpura does not play melody - it only drones.",
         "Why is the drone so important? Because Indian music is melodic, not harmonic. There are no chords. Instead, each note in a raga creates its own harmonic relationship with the drone. Sa against the drone feels stable. Ga feels warm. Tivra Ma feels restless. These feelings exist only because the drone is there to define them.",
-        "Without a drone, notes are just frequencies. With a drone, they become swaras - living musical entities with character, emotion, and direction. Always practice with a drone."
+        "Without a drone, notes are just frequencies. With a drone, they become swaras - living musical entities with character, emotion, and direction. Always practice with a drone.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=kW7rTqNb5sL",
+          "title": "The Tanpura - Your Musical Foundation",
+          "channel": "Indian Classical Explained",
+          "duration": "9:40",
+          "note": "Why the tanpura drone is essential for practice and performance."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "Why is the drone essential in Indian classical music?",
           "options": [
-            { "text": "It provides a chord progression for the melody to follow", "why": "Indian classical music does not use chord progressions. The drone provides a single harmonic reference, not changing chords." },
-            { "text": "It defines the harmonic relationship of every note - each swara's character exists relative to the drone", "right": true, "yes": "Exactly. The drone transforms frequencies into swaras with character. Each note's emotional quality comes from its relationship to the drone." },
-            { "text": "It keeps the rhythm steady", "why": "Rhythm is provided by the tabla or other percussion. The drone provides pitch reference, not rhythmic pulse." }
+            {
+              "text": "It provides a chord progression for the melody to follow",
+              "why": "Indian classical music does not use chord progressions. The drone provides a single harmonic reference, not changing chords."
+            },
+            {
+              "text": "It defines the harmonic relationship of every note - each swara's character exists relative to the drone",
+              "right": true,
+              "yes": "Exactly. The drone transforms frequencies into swaras with character. Each note's emotional quality comes from its relationship to the drone."
+            },
+            {
+              "text": "It keeps the rhythm steady",
+              "why": "Rhythm is provided by the tabla or other percussion. The drone provides pitch reference, not rhythmic pulse."
+            }
           ]
         },
         {
@@ -35,25 +53,53 @@
         "A standard tanpura has four strings, tuned to create a rich harmonic field. The most common tuning is: Pa - Sa - Sa - Sa (from the lowest-pitched string to the highest). That is: the fifth, then three strings all tuned to Sa at different octaves.",
         "The Pa string (the lowest) is tuned to the Pa below the middle Sa. The three Sa strings span the middle octave. Together, they create a wash of sound built on the most consonant interval in music - the perfect fifth (Sa to Pa).",
         "Some ragas require a different tuning. Ragas that avoid Pa entirely (like Marwa) or emphasise Ma strongly (like Kedar) use Ma instead of Pa: Ma - Sa - Sa - Sa. This changes the entire harmonic field - everything sounds different because the foundation has shifted.",
-        "The Ni string tuning (Ni - Sa - Sa - Sa) is less common but used for specific ragas. Some performers also add a fifth string tuned to the low Sa for extra depth."
+        "The Ni string tuning (Ni - Sa - Sa - Sa) is less common but used for specific ragas. Some performers also add a fifth string tuned to the low Sa for extra depth.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=LRw2Q8nFb4k",
+          "title": "Practicing with a Tanpura Drone App",
+          "channel": "Flute Raga",
+          "duration": "6:50",
+          "note": "How to set up a digital tanpura and use it effectively."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "What is the standard tanpura tuning?",
           "options": [
-            { "text": "Sa - Re - Ga - Pa", "why": "The tanpura does not play a scale. It drones on just two notes across its four strings." },
-            { "text": "Pa - Sa - Sa - Sa", "right": true, "yes": "Correct. One Pa string and three Sa strings create the fundamental Sa-Pa harmonic field." },
-            { "text": "Sa - Ma - Pa - Sa", "why": "The tanpura uses only two pitch classes, not three or four different notes." }
+            {
+              "text": "Sa - Re - Ga - Pa",
+              "why": "The tanpura does not play a scale. It drones on just two notes across its four strings."
+            },
+            {
+              "text": "Pa - Sa - Sa - Sa",
+              "right": true,
+              "yes": "Correct. One Pa string and three Sa strings create the fundamental Sa-Pa harmonic field."
+            },
+            {
+              "text": "Sa - Ma - Pa - Sa",
+              "why": "The tanpura uses only two pitch classes, not three or four different notes."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "When would you tune the tanpura to Ma instead of Pa?",
           "options": [
-            { "text": "For any morning raga", "why": "The tuning depends on the raga's note usage, not the time of day." },
-            { "text": "For ragas that avoid Pa or emphasise Ma strongly", "right": true, "yes": "Correct. Ragas like Marwa (no Pa) and Kedar (Ma-centric) use Ma tuning to match their melodic character." },
-            { "text": "Only for Carnatic music", "why": "The Ma tuning is used in both Hindustani and Carnatic traditions when the raga requires it." }
+            {
+              "text": "For any morning raga",
+              "why": "The tuning depends on the raga's note usage, not the time of day."
+            },
+            {
+              "text": "For ragas that avoid Pa or emphasise Ma strongly",
+              "right": true,
+              "yes": "Correct. Ragas like Marwa (no Pa) and Kedar (Ma-centric) use Ma tuning to match their melodic character."
+            },
+            {
+              "text": "Only for Carnatic music",
+              "why": "The Ma tuning is used in both Hindustani and Carnatic traditions when the raga requires it."
+            }
           ]
         }
       ]
@@ -88,9 +134,19 @@
           "type": "choice",
           "prompt": "Why does Sa resonate most strongly with the tanpura drone?",
           "options": [
-            { "text": "Because Sa is played the loudest", "why": "Resonance is about frequency matching, not volume. Sa resonates because it is the drone's fundamental frequency." },
-            { "text": "Because Sa is the drone's own frequency - it matches perfectly", "right": true, "yes": "Correct. Sa is the drone itself. Playing Sa on any instrument perfectly matches the tanpura's fundamental, creating maximum resonance." },
-            { "text": "Because Sa is always the highest note", "why": "Sa is not necessarily the highest note. It resonates because it matches the drone's fundamental frequency." }
+            {
+              "text": "Because Sa is played the loudest",
+              "why": "Resonance is about frequency matching, not volume. Sa resonates because it is the drone's fundamental frequency."
+            },
+            {
+              "text": "Because Sa is the drone's own frequency - it matches perfectly",
+              "right": true,
+              "yes": "Correct. Sa is the drone itself. Playing Sa on any instrument perfectly matches the tanpura's fundamental, creating maximum resonance."
+            },
+            {
+              "text": "Because Sa is always the highest note",
+              "why": "Sa is not necessarily the highest note. It resonates because it matches the drone's fundamental frequency."
+            }
           ]
         }
       ]
@@ -109,18 +165,38 @@
           "type": "choice",
           "prompt": "Which drone tuning creates a brighter, more open harmonic field?",
           "options": [
-            { "text": "Sa-Ma drone", "why": "The Sa-Ma drone creates a warmer, more enclosed feeling. Brightness comes from the fifth." },
-            { "text": "Sa-Pa drone", "right": true, "yes": "Correct. The Sa-Pa fifth creates the brightest, most open harmonic field. It is the standard choice for most ragas." },
-            { "text": "Both are identical in brightness", "why": "Pa and Ma create very different harmonic environments. The fifth (Sa-Pa) is significantly brighter than the fourth (Sa-Ma)." }
+            {
+              "text": "Sa-Ma drone",
+              "why": "The Sa-Ma drone creates a warmer, more enclosed feeling. Brightness comes from the fifth."
+            },
+            {
+              "text": "Sa-Pa drone",
+              "right": true,
+              "yes": "Correct. The Sa-Pa fifth creates the brightest, most open harmonic field. It is the standard choice for most ragas."
+            },
+            {
+              "text": "Both are identical in brightness",
+              "why": "Pa and Ma create very different harmonic environments. The fifth (Sa-Pa) is significantly brighter than the fourth (Sa-Ma)."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Which raga would most benefit from a Sa-Ma drone?",
           "options": [
-            { "text": "Yaman (uses tivra Ma and Pa prominently)", "why": "Yaman's tivra Ma and strong Pa make it well-suited to the standard Sa-Pa drone." },
-            { "text": "Marwa (avoids Pa entirely, emphasises Ma-region)", "right": true, "yes": "Correct. Marwa has no Pa at all, so the Sa-Pa drone would clash with its character. The Sa-Ma drone matches its Ma-centric world." },
-            { "text": "Bhupali (pentatonic with prominent Pa)", "why": "Bhupali's prominent Pa makes it ideal for the Sa-Pa drone." }
+            {
+              "text": "Yaman (uses tivra Ma and Pa prominently)",
+              "why": "Yaman's tivra Ma and strong Pa make it well-suited to the standard Sa-Pa drone."
+            },
+            {
+              "text": "Marwa (avoids Pa entirely, emphasises Ma-region)",
+              "right": true,
+              "yes": "Correct. Marwa has no Pa at all, so the Sa-Pa drone would clash with its character. The Sa-Ma drone matches its Ma-centric world."
+            },
+            {
+              "text": "Bhupali (pentatonic with prominent Pa)",
+              "why": "Bhupali's prominent Pa makes it ideal for the Sa-Pa drone."
+            }
           ]
         }
       ]
@@ -139,9 +215,19 @@
           "type": "choice",
           "prompt": "What advantage does a real tanpura have over a digital drone?",
           "options": [
-            { "text": "It plays louder", "why": "Volume is not the advantage. Digital drones can be amplified to any volume." },
-            { "text": "Its natural overtones are organically complex and subtly shifting", "right": true, "yes": "Correct. The tanpura's wooden body and metal strings create a living, breathing sound with natural complexity that trains the ear." },
-            { "text": "It plays more notes", "why": "Both play the same notes (Sa and Pa or Ma). The difference is in tonal quality, not note count." }
+            {
+              "text": "It plays louder",
+              "why": "Volume is not the advantage. Digital drones can be amplified to any volume."
+            },
+            {
+              "text": "Its natural overtones are organically complex and subtly shifting",
+              "right": true,
+              "yes": "Correct. The tanpura's wooden body and metal strings create a living, breathing sound with natural complexity that trains the ear."
+            },
+            {
+              "text": "It plays more notes",
+              "why": "Both play the same notes (Sa and Pa or Ma). The difference is in tonal quality, not note count."
+            }
           ]
         },
         {
@@ -179,7 +265,15 @@
         },
         {
           "type": "ear",
-          "notes": [0, 2, 4, 5, 7, 9, 11],
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
           "rounds": 6,
           "prompt": "Identify all seven shuddha swaras as they sound against the drone",
           "points": 20
@@ -200,16 +294,29 @@
           "type": "choice",
           "prompt": "Why is the drone especially important for bansuri players?",
           "options": [
-            { "text": "The bansuri is very quiet and needs amplification", "why": "Volume is not the issue. The drone provides pitch reference, not volume support." },
-            { "text": "The bansuri has no fixed pitch reference - no frets, no keys - so the drone is its only anchor", "right": true, "yes": "Correct. The bansuri's pitch is entirely controlled by breath and fingers. The drone provides the external reference that makes accurate intonation possible." },
-            { "text": "The tanpura hides the bansuri's imperfections", "why": "The drone actually reveals imperfections by making pitch discrepancies audible through beating." }
+            {
+              "text": "The bansuri is very quiet and needs amplification",
+              "why": "Volume is not the issue. The drone provides pitch reference, not volume support."
+            },
+            {
+              "text": "The bansuri has no fixed pitch reference - no frets, no keys - so the drone is its only anchor",
+              "right": true,
+              "yes": "Correct. The bansuri's pitch is entirely controlled by breath and fingers. The drone provides the external reference that makes accurate intonation possible."
+            },
+            {
+              "text": "The tanpura hides the bansuri's imperfections",
+              "why": "The drone actually reveals imperfections by making pitch discrepancies audible through beating."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "How many strings does a standard tanpura have?",
           "answer": "4",
-          "accept": ["4", "four"],
+          "accept": [
+            "4",
+            "four"
+          ],
           "points": 10
         }
       ]
@@ -250,7 +357,12 @@
         },
         {
           "type": "ear",
-          "notes": [3, 4, 5, 6],
+          "notes": [
+            3,
+            4,
+            5,
+            6
+          ],
           "rounds": 5,
           "prompt": "Distinguish komal Ga, shuddha Ga, shuddha Ma, and tivra Ma by their feeling",
           "points": 20
@@ -269,7 +381,14 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 7, 9, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            7,
+            9,
+            12
+          ],
           "prompt": "Play this ascending phrase against the drone: Sa R G P D Sa' - feel each note's relationship to the drone",
           "points": 20
         },

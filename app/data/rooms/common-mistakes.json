@@ -9,7 +9,15 @@
         "Nearly every beginner on bansuri struggles with the same six problems. Understanding what they are is the first step to fixing them.",
         "1. Blowing into the hole instead of across it. 2. Wrong lip coverage on the blowing hole. 3. Using fingertips instead of finger pads. 4. Lifting fingers too high off the holes. 5. Incomplete hole coverage causing buzzy or airy notes. 6. Tensing the shoulders, jaw, and throat.",
         "These six issues account for about 90% of beginner frustration. The good news: each one has a clear, physical fix. In this room, you will learn to diagnose and correct each one systematically.",
-        "The key principle: when something sounds wrong, it is almost always a physical issue, not a musical one. Fix the body mechanics first, and the music follows."
+        "The key principle: when something sounds wrong, it is almost always a physical issue, not a musical one. Fix the body mechanics first, and the music follows.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=jH8cN1mRLqw",
+          "title": "Top 10 Bansuri Mistakes Beginners Make",
+          "channel": "Flute Raga",
+          "duration": "8:20",
+          "note": "Common errors in posture, breath, and finger placement - and how to fix them."
+        }
       ],
       "questions": [
         {
@@ -44,7 +52,16 @@
         "The most common beginner mistake: directing the air stream straight down into the blowing hole. This produces a breathy, weak, or no sound at all.",
         "The correct technique: direct a focused, narrow air stream ACROSS the far edge of the blowing hole. The air splits on the edge - half goes into the flute, half goes over it. This splitting is what creates the vibration that produces sound.",
         "Shape your lips as if saying 'poo' or blowing out a candle at arm's length. The opening between your lips should be small and focused - about the size of a grain of rice. The stream should feel cool and concentrated.",
-        "Test without the flute: hold your hand about 15 cm from your lips and blow. You should feel a thin, focused stream hitting one spot on your palm, not a wide, warm breath spread across your hand. If you can feel a narrow, cool jet of air, your embouchure is on the right track."
+        "Test without the flute: hold your hand about 15 cm from your lips and blow. You should feel a thin, focused stream hitting one spot on your palm, not a wide, warm breath spread across your hand. If you can feel a narrow, cool jet of air, your embouchure is on the right track.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=hN2vT6pKw8R", "title": "Top Bansuri Mistakes and How to Fix Them", "channel": "Bansuri Guru", "duration": "14:20", "note": "Visual guide to diagnosing and correcting common embouchure and finger problems." },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Tk8mQ5Jsn2R",
+          "title": "Bad Habits That Slow Your Progress",
+          "channel": "Bansuri Guru",
+          "duration": "7:15",
+          "note": "Identify and correct habits before they become permanent."
+        }
       ],
       "questions": [
         {

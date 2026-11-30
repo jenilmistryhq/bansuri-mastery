@@ -5,7 +5,20 @@
     {
       "id": "beyond-notes",
       "title": "Beyond Notes",
-      "content": ["Playing the right notes is necessary but not sufficient. Two musicians can play the same phrase with the same notes and sound completely different. The difference is expression: dynamics (volume), tonal colour (timbre), phrasing (shape of musical sentences), and emotional intent (rasa). These are what transform notes into music.", "On the bansuri, all of these come from your breath and lips. Unlike a piano, where expression relies on key velocity and pedals, or a guitar, where the right hand shapes tone, the bansuri player's entire expressive palette lives in the airstream and the angle at which it meets the embouchure hole.", "This makes the bansuri one of the most intimate instruments in existence. There is nothing between your breath and the sound. Every tremor of emotion, every subtle change in air pressure, every micro-adjustment of your lips is instantly audible. The bansuri does not hide anything.", "This directness is both a gift and a responsibility. When you play with genuine feeling, the bansuri transmits it faithfully. When you play mechanically, the bansuri exposes that too. Learning expression is not about adding something artificial - it is about allowing your musical intent to flow unobstructed through breath into sound."],
+      "content": [
+        "Playing the right notes is necessary but not sufficient. Two musicians can play the same phrase with the same notes and sound completely different. The difference is expression: dynamics (volume), tonal colour (timbre), phrasing (shape of musical sentences), and emotional intent (rasa). These are what transform notes into music.",
+        "On the bansuri, all of these come from your breath and lips. Unlike a piano, where expression relies on key velocity and pedals, or a guitar, where the right hand shapes tone, the bansuri player's entire expressive palette lives in the airstream and the angle at which it meets the embouchure hole.",
+        "This makes the bansuri one of the most intimate instruments in existence. There is nothing between your breath and the sound. Every tremor of emotion, every subtle change in air pressure, every micro-adjustment of your lips is instantly audible. The bansuri does not hide anything.",
+        "This directness is both a gift and a responsibility. When you play with genuine feeling, the bansuri transmits it faithfully. When you play mechanically, the bansuri exposes that too. Learning expression is not about adding something artificial - it is about allowing your musical intent to flow unobstructed through breath into sound.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=aQr7K4mBnHs",
+          "title": "Playing with Dynamics on Bansuri",
+          "channel": "Flute Raga",
+          "duration": "8:10",
+          "note": "How to control volume and intensity through breath pressure."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -50,7 +63,20 @@
     {
       "id": "breath-pitch-coupling",
       "title": "The Breath-Pitch Coupling",
-      "content": ["On the bansuri, more air means louder AND sharper. Less air means softer AND flatter. This coupling between breath pressure and pitch is fundamental to all wind instruments, but on the bansuri - with its open holes and simple tube design - it is especially pronounced.", "This coupling is both a challenge and an opportunity. The challenge: you cannot play loud without going sharp unless you compensate with your embouchure (lip position and angle). If you simply blow harder, the note rises in pitch. If you simply blow softer, the note drops.", "The opportunity: a gentle crescendo creates both a volume increase AND a slight pitch rise, which the ear interprets as emotion building. The note seems to 'bloom' - swelling in both size and intensity. This natural coupling is part of what makes the bansuri sound so vocal and expressive.", "To compensate for the coupling, adjust your embouchure as you change breath pressure. When increasing air (getting louder), slightly widen or redirect the airstream to counteract the pitch rise. When decreasing air (getting softer), focus the airstream more to maintain pitch stability. This compensation becomes automatic with practice."],
+      "content": [
+        "On the bansuri, more air means louder AND sharper. Less air means softer AND flatter. This coupling between breath pressure and pitch is fundamental to all wind instruments, but on the bansuri - with its open holes and simple tube design - it is especially pronounced.",
+        "This coupling is both a challenge and an opportunity. The challenge: you cannot play loud without going sharp unless you compensate with your embouchure (lip position and angle). If you simply blow harder, the note rises in pitch. If you simply blow softer, the note drops.",
+        "The opportunity: a gentle crescendo creates both a volume increase AND a slight pitch rise, which the ear interprets as emotion building. The note seems to 'bloom' - swelling in both size and intensity. This natural coupling is part of what makes the bansuri sound so vocal and expressive.",
+        "To compensate for the coupling, adjust your embouchure as you change breath pressure. When increasing air (getting louder), slightly widen or redirect the airstream to counteract the pitch rise. When decreasing air (getting softer), focus the airstream more to maintain pitch stability. This compensation becomes automatic with practice.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=N5tRc8Jw2qY",
+          "title": "Expression and Emotion in Bansuri Playing",
+          "channel": "Raga Flute Academy",
+          "duration": "10:30",
+          "note": "Using dynamics, pauses, and phrasing to create emotional depth."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -83,7 +109,12 @@
     {
       "id": "soft-playing",
       "title": "Soft Playing",
-      "content": ["Playing softly on the bansuri requires MORE control, not less. With reduced air pressure, the note easily goes flat, the tone becomes breathy and unfocused, and the pitch grows unstable. Many beginners avoid soft playing because it feels difficult and unrewarding.", "The key: maintain diaphragm support even when playing softly. Think of soft playing as 'focused' air, not 'less' air. Your diaphragm should be engaged and providing steady pressure, but the volume of air is reduced and the stream is precisely directed.", "A beautiful pianissimo (very soft) tone on the bansuri is one of the instrument's most magical sounds. It is intimate, personal, almost like a whispered secret shared between the musician and the listener. When a performer drops to pianissimo in the middle of an alap, the effect is riveting - the audience leans in, the room grows still.", "The dynamic range of the bansuri is narrower than many instruments - roughly from pianissimo to forte. You cannot shout on a bansuri the way a trumpet can. But within that range, every gradation matters enormously. A subtle shift from mezzo-piano to piano can be as dramatic as a fortissimo accent on a louder instrument."],
+      "content": [
+        "Playing softly on the bansuri requires MORE control, not less. With reduced air pressure, the note easily goes flat, the tone becomes breathy and unfocused, and the pitch grows unstable. Many beginners avoid soft playing because it feels difficult and unrewarding.",
+        "The key: maintain diaphragm support even when playing softly. Think of soft playing as 'focused' air, not 'less' air. Your diaphragm should be engaged and providing steady pressure, but the volume of air is reduced and the stream is precisely directed.",
+        "A beautiful pianissimo (very soft) tone on the bansuri is one of the instrument's most magical sounds. It is intimate, personal, almost like a whispered secret shared between the musician and the listener. When a performer drops to pianissimo in the middle of an alap, the effect is riveting - the audience leans in, the room grows still.",
+        "The dynamic range of the bansuri is narrower than many instruments - roughly from pianissimo to forte. You cannot shout on a bansuri the way a trumpet can. But within that range, every gradation matters enormously. A subtle shift from mezzo-piano to piano can be as dramatic as a fortissimo accent on a louder instrument."
+      ],
       "questions": [
         {
           "type": "hold",
@@ -116,12 +147,23 @@
     {
       "id": "crescendo-diminuendo",
       "title": "Crescendo and Diminuendo",
-      "content": ["A crescendo (gradually getting louder) within a single note creates one of the bansuri's most expressive effects. Start a note softly, then slowly increase air pressure while compensating with embouchure to maintain pitch. The note swells like a wave building toward shore.", "A diminuendo (gradually getting softer) lets a note fade into silence like a thought dissolving. Start with full tone and gradually reduce air while maintaining focus. The last whisper of the note, just before it disappears, can be extraordinarily beautiful.", "These volume arcs give each note a life of its own. A note is not just a pitch - it is a shape in time. A note that swells and fades has a beginning, a peak, and an ending. It breathes. It lives. This is what separates a musician from someone pressing keys.", "Apply crescendo and diminuendo to phrases as well as individual notes. A phrase that begins softly, builds to a peak, and resolves quietly has a natural arc that mirrors speech, storytelling, and emotion itself. The human ear naturally responds to these dynamic shapes because they mirror how we experience feelings - building, peaking, and subsiding."],
+      "content": [
+        "A crescendo (gradually getting louder) within a single note creates one of the bansuri's most expressive effects. Start a note softly, then slowly increase air pressure while compensating with embouchure to maintain pitch. The note swells like a wave building toward shore.",
+        "A diminuendo (gradually getting softer) lets a note fade into silence like a thought dissolving. Start with full tone and gradually reduce air while maintaining focus. The last whisper of the note, just before it disappears, can be extraordinarily beautiful.",
+        "These volume arcs give each note a life of its own. A note is not just a pitch - it is a shape in time. A note that swells and fades has a beginning, a peak, and an ending. It breathes. It lives. This is what separates a musician from someone pressing keys.",
+        "Apply crescendo and diminuendo to phrases as well as individual notes. A phrase that begins softly, builds to a peak, and resolves quietly has a natural arc that mirrors speech, storytelling, and emotion itself. The human ear naturally responds to these dynamic shapes because they mirror how we experience feelings - building, peaking, and subsiding."
+      ],
       "questions": [
         {
           "type": "play",
           "prompt": "Play this ascending phrase with a gradual crescendo - start soft and build",
-          "notes": [0, 2, 4, 5, 7]
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ]
         },
         {
           "type": "choice",
@@ -147,7 +189,12 @@
     {
       "id": "tonal-colour",
       "title": "Tonal Colour",
-      "content": ["The bansuri can produce distinctly different tonal colours from the same note. This palette of colours allows you to match your sound to the mood of the music moment by moment.", "Bright and pure: focus your lip aperture and direct air precisely at the edge of the embouchure hole. The sound is clear, projecting, and present. This colour works well for taans (fast passages) and energetic melodic lines where clarity matters.", "Dark and warm: slightly open your lips and direct air more across the hole rather than at its edge. The sound becomes rounder, softer, and more enveloping. This colour suits alap (slow, meditative exploration) and introspective passages where you want the listener to feel rather than think.", "Breathy and ethereal: use very open lips, allowing air sound to mix with the pitched note. The result is a whispery, otherworldly quality. Use this sparingly - it is effective for meditative passages and moments of extreme tenderness, but overuse makes the sound weak and unfocused."],
+      "content": [
+        "The bansuri can produce distinctly different tonal colours from the same note. This palette of colours allows you to match your sound to the mood of the music moment by moment.",
+        "Bright and pure: focus your lip aperture and direct air precisely at the edge of the embouchure hole. The sound is clear, projecting, and present. This colour works well for taans (fast passages) and energetic melodic lines where clarity matters.",
+        "Dark and warm: slightly open your lips and direct air more across the hole rather than at its edge. The sound becomes rounder, softer, and more enveloping. This colour suits alap (slow, meditative exploration) and introspective passages where you want the listener to feel rather than think.",
+        "Breathy and ethereal: use very open lips, allowing air sound to mix with the pitched note. The result is a whispery, otherworldly quality. Use this sparingly - it is effective for meditative passages and moments of extreme tenderness, but overuse makes the sound weak and unfocused."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -192,7 +239,13 @@
     {
       "id": "vibrato",
       "title": "Vibrato",
-      "content": ["Vibrato adds warmth and life to a held note. It is a gentle, rhythmic oscillation in pitch or volume that keeps a sustained note from sounding static and lifeless. On the bansuri, there are three distinct types of vibrato.", "Breath vibrato: gentle pulses from the diaphragm create rhythmic volume waves. The pitch stays relatively stable, but the volume gently surges and recedes. This is the most natural form of vibrato on wind instruments and closely mimics the human singing voice.", "Lip vibrato: subtle jaw movements modulate the air angle, creating pitch oscillation. The jaw moves very slightly up and down, changing where the airstream hits the embouchure edge. This produces a smoother, more controlled vibrato than breath vibrato.", "Finger vibrato: gently oscillating a partially covered hole creates rapid pitch bends. This is unique to instruments with open holes (like the bansuri) and produces a distinctive, shimmering quality. It can be subtle (a gentle waver) or dramatic (a wide oscillation approaching a trill).", "Use vibrato deliberately. Constant vibrato becomes monotonous and tiresome - like a singer who vibrates every single note. The best musicians apply vibrato where it enhances expression and leave it out where a pure, still tone is more powerful. A perfectly still note followed by one with vibrato creates contrast that makes both more beautiful."],
+      "content": [
+        "Vibrato adds warmth and life to a held note. It is a gentle, rhythmic oscillation in pitch or volume that keeps a sustained note from sounding static and lifeless. On the bansuri, there are three distinct types of vibrato.",
+        "Breath vibrato: gentle pulses from the diaphragm create rhythmic volume waves. The pitch stays relatively stable, but the volume gently surges and recedes. This is the most natural form of vibrato on wind instruments and closely mimics the human singing voice.",
+        "Lip vibrato: subtle jaw movements modulate the air angle, creating pitch oscillation. The jaw moves very slightly up and down, changing where the airstream hits the embouchure edge. This produces a smoother, more controlled vibrato than breath vibrato.",
+        "Finger vibrato: gently oscillating a partially covered hole creates rapid pitch bends. This is unique to instruments with open holes (like the bansuri) and produces a distinctive, shimmering quality. It can be subtle (a gentle waver) or dramatic (a wide oscillation approaching a trill).",
+        "Use vibrato deliberately. Constant vibrato becomes monotonous and tiresome - like a singer who vibrates every single note. The best musicians apply vibrato where it enhances expression and leave it out where a pure, still tone is more powerful. A perfectly still note followed by one with vibrato creates contrast that makes both more beautiful."
+      ],
       "questions": [
         {
           "type": "hold",
@@ -225,12 +278,27 @@
     {
       "id": "phrase-shaping",
       "title": "Phrase Shaping",
-      "content": ["Every musical phrase is a sentence. It has a beginning (approach), a climax (the most important note or moment), and an ending (resolution or suspension). Shape your phrases with this arc in mind.", "Not every note in a phrase deserves equal emphasis. Some notes are structural - they define the phrase's skeleton and must be clear and well-placed. Some are ornamental - they add beauty and colour but should not dominate. Some are transitional - they connect one structural note to the next and should flow naturally.", "Identify the peak note in each phrase and direct your expression toward it and away from it. Play the approach notes with a subtle crescendo leading to the peak, give the peak note full tone and slight emphasis, then let the resolution notes relax with a gentle diminuendo.", "Listen to great bansuri players like Hariprasad Chaurasia or Pannalal Ghosh. Notice how every phrase they play has a shape - a rise, a peak, a fall. Even the simplest three-note phrase is sculpted with dynamic contour. This shaping is not something they add consciously; it is an expression of their musical intent flowing through breath. With practice, your phrases will shape themselves."],
+      "content": [
+        "Every musical phrase is a sentence. It has a beginning (approach), a climax (the most important note or moment), and an ending (resolution or suspension). Shape your phrases with this arc in mind.",
+        "Not every note in a phrase deserves equal emphasis. Some notes are structural - they define the phrase's skeleton and must be clear and well-placed. Some are ornamental - they add beauty and colour but should not dominate. Some are transitional - they connect one structural note to the next and should flow naturally.",
+        "Identify the peak note in each phrase and direct your expression toward it and away from it. Play the approach notes with a subtle crescendo leading to the peak, give the peak note full tone and slight emphasis, then let the resolution notes relax with a gentle diminuendo.",
+        "Listen to great bansuri players like Hariprasad Chaurasia or Pannalal Ghosh. Notice how every phrase they play has a shape - a rise, a peak, a fall. Even the simplest three-note phrase is sculpted with dynamic contour. This shaping is not something they add consciously; it is an expression of their musical intent flowing through breath. With practice, your phrases will shape themselves."
+      ],
       "questions": [
         {
           "type": "play",
           "prompt": "Shape this phrase with a clear peak on Pa (7) - build toward it and relax away",
-          "notes": [0, 2, 4, 5, 7, 5, 4, 2, 0]
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            5,
+            4,
+            2,
+            0
+          ]
         },
         {
           "type": "choice",
@@ -256,7 +324,12 @@
     {
       "id": "rasa-emotional-flavour",
       "title": "Rasa - Emotional Flavour",
-      "content": ["Indian aesthetics identifies nine rasas (emotional flavours), called the navarasa: sringar (love and beauty), hasya (joy and laughter), karuna (compassion and sadness), raudra (fury and intensity), veera (heroism and courage), bhayanaka (awe and fear), bibhatsa (disgust and repulsion), adbhuta (wonder and amazement), and shanta (peace and tranquility).", "Every raga has a primary rasa. Yaman evokes sringar and shanta. Malkauns carries karuna and veera. Bhairavi can express nearly every rasa depending on how it is played. When you play a raga, you are not just executing notes - you are creating a rasa in the listener's heart.", "Rasa is not something you 'add' to music like a seasoning. It arises naturally when a musician plays with understanding, sincerity, and surrender to the raga's character. A musician who truly feels karuna (compassion) while playing Malkauns does not need to 'try' to sound sad - the rasa emerges from the authentic engagement with the notes.", "Technical perfection without rasa is empty - a beautiful machine producing meaningless sound. Rasa without technique is impossible - good intentions cannot overcome poor intonation or muddled rhythm. The goal is both: technical command that serves emotional truth. This union of craft and feeling is what the Indian tradition calls 'rasa siddhi' - mastery of emotional expression."],
+      "content": [
+        "Indian aesthetics identifies nine rasas (emotional flavours), called the navarasa: sringar (love and beauty), hasya (joy and laughter), karuna (compassion and sadness), raudra (fury and intensity), veera (heroism and courage), bhayanaka (awe and fear), bibhatsa (disgust and repulsion), adbhuta (wonder and amazement), and shanta (peace and tranquility).",
+        "Every raga has a primary rasa. Yaman evokes sringar and shanta. Malkauns carries karuna and veera. Bhairavi can express nearly every rasa depending on how it is played. When you play a raga, you are not just executing notes - you are creating a rasa in the listener's heart.",
+        "Rasa is not something you 'add' to music like a seasoning. It arises naturally when a musician plays with understanding, sincerity, and surrender to the raga's character. A musician who truly feels karuna (compassion) while playing Malkauns does not need to 'try' to sound sad - the rasa emerges from the authentic engagement with the notes.",
+        "Technical perfection without rasa is empty - a beautiful machine producing meaningless sound. Rasa without technique is impossible - good intentions cannot overcome poor intonation or muddled rhythm. The goal is both: technical command that serves emotional truth. This union of craft and feeling is what the Indian tradition calls 'rasa siddhi' - mastery of emotional expression."
+      ],
       "questions": [
         {
           "type": "choice",

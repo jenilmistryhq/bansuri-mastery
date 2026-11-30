@@ -8,7 +8,15 @@
       "content": [
         "The bansuri has three registers, each called a saptak. Each saptak has its own character, its own technique, and its own emotional world.",
         "The mandra saptak (lower octave) lives below your standard Sa. It is deep, warm, and intimate - the voice of meditation and introspection. The madhya saptak (middle octave) runs from Sa to Ni. This is the bansuri's natural home - clear, balanced, and comfortable. The taar saptak (upper octave) soars above upper Sa. It is bright, penetrating, and intense - the voice of climax and passion.",
-        "A complete raga presentation moves through all three registers. The alap often begins in the mandra, establishes the raga in the madhya, and reaches its peak in the taar before descending back to rest. Learning to play fluently across all three transforms you from someone who plays notes into someone who tells stories with sound."
+        "A complete raga presentation moves through all three registers. The alap often begins in the mandra, establishes the raga in the madhya, and reaches its peak in the taar before descending back to rest. Learning to play fluently across all three transforms you from someone who plays notes into someone who tells stories with sound.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=bJq7wPzN5Ek",
+          "title": "Navigating Registers on Bansuri",
+          "channel": "Flute Raga",
+          "duration": "9:20",
+          "note": "Moving between mandra, madhya, and taar saptaks smoothly."
+        }
       ],
       "questions": [
         {
@@ -34,7 +42,12 @@
           "type": "type",
           "prompt": "Which saptak is the standard home of most bansuri playing?",
           "answer": "madhya",
-          "accept": ["madhya", "madhya saptak", "middle", "middle octave"],
+          "accept": [
+            "madhya",
+            "madhya saptak",
+            "middle",
+            "middle octave"
+          ],
           "points": 10
         }
       ]
@@ -45,7 +58,15 @@
       "content": [
         "The lower register lives below your standard Sa. On the bansuri, lower notes are produced by reducing air pressure while keeping similar fingerings. You are not blowing harder to go lower - you are blowing softer, slower, and with a wider, more relaxed embouchure.",
         "Lower Ni is the easiest note in the mandra saptak. Use the same fingering as Sa but with gentler, slower air. The sound should be warm and slightly breathy - not forced or strained. If the note cracks or jumps up to the madhya saptak, you are using too much air pressure.",
-        "The mandra saptak is where alap traditionally begins. The musician starts in the depths, playing just Sa and lower Ni, establishing the raga's mood before slowly climbing upward. This deep, meditative foundation sets the tone for everything that follows."
+        "The mandra saptak is where alap traditionally begins. The musician starts in the depths, playing just Sa and lower Ni, establishing the raga's mood before slowly climbing upward. This deep, meditative foundation sets the tone for everything that follows.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Rh5LcFvT8Gw",
+          "title": "Upper Register Techniques",
+          "channel": "Bansuri Guru",
+          "duration": "7:55",
+          "note": "Overblowing and embouchure adjustments for the upper octave."
+        }
       ],
       "questions": [
         {
@@ -88,7 +109,12 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [-5, -3, -1, 0],
+          "phrase": [
+            -5,
+            -3,
+            -1,
+            0
+          ],
           "prompt": "Play lower Pa, lower Dha, lower Ni, then Sa - ascending from the depths",
           "points": 20
         },
@@ -124,7 +150,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play the full madhya saptak ascending: Sa Re Ga Ma Pa Dha Ni Sa'",
           "points": 15
         },
@@ -209,18 +244,36 @@
       "content": [
         "Where one register ends and another begins, there is a 'break' - a point where the timbre shifts noticeably. You can hear it as a change in tone quality, a slight crack, or a sudden shift in character.",
         "The mandra-to-madhya break happens around lower Ni to Sa. As you increase air pressure from the mandra range to the madhya range, the tone brightens and gains body. The madhya-to-taar break happens around Ni to upper Sa. Here the tone shifts from warm and full to bright and penetrating as you begin overblowing.",
-        "Smooth players learn to disguise these breaks so the listener hears a continuous voice rather than a sudden gear change. The technique: make the air pressure transition gradual rather than abrupt. As you approach the break from either side, begin adjusting your air incrementally. Think of it as a dimmer switch, not an on/off toggle. With practice, the break becomes a gentle bend in the road rather than a cliff."
+        "Smooth players learn to disguise these breaks so the listener hears a continuous voice rather than a sudden gear change. The technique: make the air pressure transition gradual rather than abrupt. As you approach the break from either side, begin adjusting your air incrementally. Think of it as a dimmer switch, not an on/off toggle. With practice, the break becomes a gentle bend in the road rather than a cliff.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Lw9pKj3RnYo",
+          "title": "Upper Register Mastery on Bansuri",
+          "channel": "Bansuri Guru",
+          "duration": "12:15",
+          "note": "Focus on the embouchure adjustment - the lip opening narrows for higher notes."
+        }
       ],
       "questions": [
         {
           "type": "play",
-          "phrase": [-1, 0, 2, 4],
+          "phrase": [
+            -1,
+            0,
+            2,
+            4
+          ],
           "prompt": "Cross the lower break smoothly: lower Ni, Sa, Re, Ga - keep the tone even",
           "points": 15
         },
         {
           "type": "play",
-          "phrase": [9, 11, 12, 14],
+          "phrase": [
+            9,
+            11,
+            12,
+            14
+          ],
           "prompt": "Cross the upper break smoothly: Dha, Ni, upper Sa, upper Re - no crack or jump",
           "points": 15
         },
@@ -256,13 +309,30 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [4, 2, 0, -1, 0, 2, 4, 5, 7],
+          "phrase": [
+            4,
+            2,
+            0,
+            -1,
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
           "prompt": "Descend into mandra and climb back: Ga Re Sa .Ni Sa Re Ga Ma Pa",
           "points": 20
         },
         {
           "type": "play",
-          "phrase": [5, 7, 9, 11, 12, 14],
+          "phrase": [
+            5,
+            7,
+            9,
+            11,
+            12,
+            14
+          ],
           "prompt": "Climb from madhya into taar: Ma Pa Dha Ni Sa' Re' - smooth ascent",
           "points": 20
         }
@@ -319,7 +389,12 @@
         },
         {
           "type": "ear",
-          "notes": [0, 5, 7, 12],
+          "notes": [
+            0,
+            5,
+            7,
+            12
+          ],
           "count": 6,
           "pass": 4,
           "prompt": "Identify each note across registers: Sa, Ma, Pa, or upper Sa",
@@ -338,7 +413,27 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [-1, 0, 2, 4, 5, 7, 9, 11, 12, 14, 12, 11, 9, 7, 5, 4, 2, 0, -1],
+          "phrase": [
+            -1,
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            14,
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0,
+            -1
+          ],
           "prompt": "Full range arc: .Ni Sa Re Ga Ma Pa Dha Ni Sa' Re' Sa' Ni Dha Pa Ma Ga Re Sa .Ni",
           "points": 30
         },

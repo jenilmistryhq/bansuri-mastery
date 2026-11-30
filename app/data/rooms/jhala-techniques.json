@@ -8,25 +8,53 @@
       "content": [
         "Jhala is the fast, rhythmic climax section that concludes the alap portion of a raga performance. If the alap is a slow, meditative exploration and jod adds rhythmic pulse, jhala is the exhilarating finale - a burst of rhythmic energy that brings the audience to the edge of their seats.",
         "On stringed instruments like sitar and sarod, jhala involves rapid alternation between the melody string and a drone string (the chikari). On the bansuri, the technique is different - we alternate between the melody note and a reference note (usually upper Sa or Pa), creating a similar pulsating, driving effect.",
-        "Jhala is not random fast playing. It is structured, rhythmic, and builds systematically. The melody notes change while the reference note stays constant, creating a rhythmic pattern that accelerates toward a climax. Think of it as a conversation between melody and pulse."
+        "Jhala is not random fast playing. It is structured, rhythmic, and builds systematically. The melody notes change while the reference note stays constant, creating a rhythmic pattern that accelerates toward a climax. Think of it as a conversation between melody and pulse.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=q4nHb7FRwEs",
+          "title": "Jhala on Bansuri - Rhythmic Climax",
+          "channel": "Flute Raga",
+          "duration": "10:20",
+          "note": "How jhala creates energy and excitement in a raga performance."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "What is the role of jhala in a raga performance?",
           "options": [
-            { "text": "It is the slow opening exploration", "why": "The slow opening is called alap. Jhala is the fast, rhythmic conclusion." },
-            { "text": "It is the fast, rhythmic climax that concludes the alap section", "right": true, "yes": "Correct. Jhala brings the alap to an exhilarating conclusion with driving rhythmic energy." },
-            { "text": "It is a type of composition (bandish)", "why": "Jhala is an improvised section, not a fixed composition. Bandish follows the alap-jod-jhala sequence." }
+            {
+              "text": "It is the slow opening exploration",
+              "why": "The slow opening is called alap. Jhala is the fast, rhythmic conclusion."
+            },
+            {
+              "text": "It is the fast, rhythmic climax that concludes the alap section",
+              "right": true,
+              "yes": "Correct. Jhala brings the alap to an exhilarating conclusion with driving rhythmic energy."
+            },
+            {
+              "text": "It is a type of composition (bandish)",
+              "why": "Jhala is an improvised section, not a fixed composition. Bandish follows the alap-jod-jhala sequence."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "In bansuri jhala, what technique creates the pulsating effect?",
           "options": [
-            { "text": "Playing extremely loud", "why": "Volume is not what creates jhala's character. The technique involves alternating notes." },
-            { "text": "Alternating between the melody note and a reference note (upper Sa or Pa)", "right": true, "yes": "Correct. This alternation between changing melody notes and a constant reference creates jhala's driving pulse." },
-            { "text": "Using only ornaments without playing notes", "why": "Jhala uses actual notes in a rhythmic pattern, not just ornaments." }
+            {
+              "text": "Playing extremely loud",
+              "why": "Volume is not what creates jhala's character. The technique involves alternating notes."
+            },
+            {
+              "text": "Alternating between the melody note and a reference note (upper Sa or Pa)",
+              "right": true,
+              "yes": "Correct. This alternation between changing melody notes and a constant reference creates jhala's driving pulse."
+            },
+            {
+              "text": "Using only ornaments without playing notes",
+              "why": "Jhala uses actual notes in a rhythmic pattern, not just ornaments."
+            }
           ]
         }
       ]
@@ -39,23 +67,45 @@
         "Alap is the slow, contemplative opening. Notes are introduced one by one. There is no rhythmic pulse. The music breathes freely, exploring each note's relationship with the drone. This can last from a few minutes to half an hour in a full concert.",
         "Jod adds rhythmic pulse to the exploration. The pace quickens. A steady beat emerges from the phrasing, though no percussion is involved. The raga's melodic range is now explored with momentum and direction.",
         "Jhala is the culmination. The rhythm intensifies dramatically. The alternation between melody and reference notes creates a driving, almost percussive texture. Speed builds until the section reaches a climactic peak, often ending with a dramatic tihai (a phrase repeated three times) that lands precisely on Sam (beat one).",
-        "On the bansuri, this arc tests every aspect of your playing: breath control, tone, speed, rhythmic accuracy, and stamina."
+        "On the bansuri, this arc tests every aspect of your playing: breath control, tone, speed, rhythmic accuracy, and stamina.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Tk8mQ5sJn2R",
+          "title": "Playing Jhala Patterns",
+          "channel": "Raga Flute Academy",
+          "duration": "8:40",
+          "note": "Basic jhala patterns alternating melody notes with upper Sa."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "What is the correct order of the three unmetered sections?",
           "options": [
-            { "text": "Jhala - Jod - Alap", "why": "This is reversed. The progression moves from slow to fast." },
-            { "text": "Alap - Jod - Jhala", "right": true, "yes": "Correct. The arc moves from slow, free exploration (alap) through rhythmic development (jod) to the driving climax (jhala)." },
-            { "text": "Jod - Alap - Jhala", "why": "Alap always comes first as the initial exploration. Jod follows, then jhala." }
+            {
+              "text": "Jhala - Jod - Alap",
+              "why": "This is reversed. The progression moves from slow to fast."
+            },
+            {
+              "text": "Alap - Jod - Jhala",
+              "right": true,
+              "yes": "Correct. The arc moves from slow, free exploration (alap) through rhythmic development (jod) to the driving climax (jhala)."
+            },
+            {
+              "text": "Jod - Alap - Jhala",
+              "why": "Alap always comes first as the initial exploration. Jod follows, then jhala."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "What is the name of the slow, contemplative opening section of a raga performance?",
           "answer": "alap",
-          "accept": ["alap", "aalap", "alaap"],
+          "accept": [
+            "alap",
+            "aalap",
+            "alaap"
+          ],
           "points": 10
         }
       ]
@@ -72,13 +122,26 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 12, 0, 12, 0],
+          "phrase": [
+            0,
+            12,
+            0,
+            12,
+            0
+          ],
           "prompt": "Play the simplest jhala alternation: Sa - Sa' - Sa - Sa' - Sa",
           "points": 15
         },
         {
           "type": "play",
-          "phrase": [2, 12, 4, 12, 7, 12],
+          "phrase": [
+            2,
+            12,
+            4,
+            12,
+            7,
+            12
+          ],
           "prompt": "Play a melody jhala: R - Sa' - G - Sa' - P - Sa'",
           "points": 20
         },
@@ -86,9 +149,19 @@
           "type": "choice",
           "prompt": "What is more important than speed in jhala?",
           "options": [
-            { "text": "Volume", "why": "Volume has little to do with jhala quality. The key quality is rhythmic." },
-            { "text": "Evenness and rhythmic clarity", "right": true, "yes": "Correct. A slow, perfectly even jhala is always better than a fast, uneven one. Build speed only after achieving clarity." },
-            { "text": "Using many ornaments", "why": "Jhala is about rhythmic drive, not ornamentation. Keep the notes clean and clear." }
+            {
+              "text": "Volume",
+              "why": "Volume has little to do with jhala quality. The key quality is rhythmic."
+            },
+            {
+              "text": "Evenness and rhythmic clarity",
+              "right": true,
+              "yes": "Correct. A slow, perfectly even jhala is always better than a fast, uneven one. Build speed only after achieving clarity."
+            },
+            {
+              "text": "Using many ornaments",
+              "why": "Jhala is about rhythmic drive, not ornamentation. Keep the notes clean and clear."
+            }
           ]
         }
       ]
@@ -116,14 +189,33 @@
           "type": "choice",
           "prompt": "Which breath technique helps sustain long jhala passages?",
           "options": [
-            { "text": "Taking one large breath at the beginning", "why": "One breath cannot sustain an entire jhala passage. You need a strategy for continuous air supply." },
-            { "text": "Quick sips through the nose at phrase boundaries, without breaking the pulse", "right": true, "yes": "Correct. Breath sipping - taking quick, shallow breaths at natural breaks - maintains the rhythmic flow while keeping your air supply steady." },
-            { "text": "Playing only on the exhale", "why": "All bansuri playing is on the exhale. The question is how to refill efficiently during fast playing." }
+            {
+              "text": "Taking one large breath at the beginning",
+              "why": "One breath cannot sustain an entire jhala passage. You need a strategy for continuous air supply."
+            },
+            {
+              "text": "Quick sips through the nose at phrase boundaries, without breaking the pulse",
+              "right": true,
+              "yes": "Correct. Breath sipping - taking quick, shallow breaths at natural breaks - maintains the rhythmic flow while keeping your air supply steady."
+            },
+            {
+              "text": "Playing only on the exhale",
+              "why": "All bansuri playing is on the exhale. The question is how to refill efficiently during fast playing."
+            }
           ]
         },
         {
           "type": "play",
-          "phrase": [4, 12, 4, 12, 7, 12, 7, 12],
+          "phrase": [
+            4,
+            12,
+            4,
+            12,
+            7,
+            12,
+            7,
+            12
+          ],
           "prompt": "Play this jhala phrase, focusing on even airflow: G Sa' G Sa' P Sa' P Sa'",
           "points": 20
         }
@@ -142,13 +234,32 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 12, 2, 12, 4, 12, 5, 12],
+          "phrase": [
+            0,
+            12,
+            2,
+            12,
+            4,
+            12,
+            5,
+            12
+          ],
           "prompt": "Play this ascending jhala: Sa Sa' R Sa' G Sa' m Sa'",
           "points": 20
         },
         {
           "type": "play",
-          "phrase": [7, 12, 5, 12, 4, 12, 2, 12, 0],
+          "phrase": [
+            7,
+            12,
+            5,
+            12,
+            4,
+            12,
+            2,
+            12,
+            0
+          ],
           "prompt": "Play this descending jhala: P Sa' m Sa' G Sa' R Sa' Sa",
           "points": 20
         },
@@ -156,9 +267,19 @@
           "type": "choice",
           "prompt": "What is the golden rule of building jhala speed?",
           "options": [
-            { "text": "Always play as fast as possible", "why": "Playing beyond your clean limit builds bad habits. Speed must follow clarity." },
-            { "text": "If you cannot play it cleanly at the current tempo, do not go faster", "right": true, "yes": "Correct. Cleanness comes first. Speed follows naturally from clean, practiced repetition at comfortable tempos." },
-            { "text": "Skip slow practice and start at performance tempo", "why": "Starting fast guarantees sloppy technique. Slow, clean practice is the foundation of real speed." }
+            {
+              "text": "Always play as fast as possible",
+              "why": "Playing beyond your clean limit builds bad habits. Speed must follow clarity."
+            },
+            {
+              "text": "If you cannot play it cleanly at the current tempo, do not go faster",
+              "right": true,
+              "yes": "Correct. Cleanness comes first. Speed follows naturally from clean, practiced repetition at comfortable tempos."
+            },
+            {
+              "text": "Skip slow practice and start at performance tempo",
+              "why": "Starting fast guarantees sloppy technique. Slow, clean practice is the foundation of real speed."
+            }
           ]
         }
       ]
@@ -177,7 +298,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [4, 4, 12, 12, 7, 7, 12, 12],
+          "phrase": [
+            4,
+            4,
+            12,
+            12,
+            7,
+            7,
+            12,
+            12
+          ],
           "prompt": "Play a double-stroke jhala: G G Sa' Sa' P P Sa' Sa'",
           "points": 20
         },
@@ -185,9 +315,19 @@
           "type": "choice",
           "prompt": "In a jhala section, how do performers typically build excitement?",
           "options": [
-            { "text": "By playing the same pattern louder", "why": "Volume alone does not build structural excitement. The key is rhythmic variety and acceleration." },
-            { "text": "By mixing patterns (single, double, triplet) and gradually accelerating", "right": true, "yes": "Correct. Performers start with simpler patterns and progress to more complex ones while building speed, creating a compelling arc." },
-            { "text": "By adding more ornaments", "why": "Jhala is about rhythmic clarity and drive. Too many ornaments would obscure the pulse." }
+            {
+              "text": "By playing the same pattern louder",
+              "why": "Volume alone does not build structural excitement. The key is rhythmic variety and acceleration."
+            },
+            {
+              "text": "By mixing patterns (single, double, triplet) and gradually accelerating",
+              "right": true,
+              "yes": "Correct. Performers start with simpler patterns and progress to more complex ones while building speed, creating a compelling arc."
+            },
+            {
+              "text": "By adding more ornaments",
+              "why": "Jhala is about rhythmic clarity and drive. Too many ornaments would obscure the pulse."
+            }
           ]
         }
       ]
@@ -205,7 +345,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [4, 12, 6, 12, 7, 12, 9, 12],
+          "phrase": [
+            4,
+            12,
+            6,
+            12,
+            7,
+            12,
+            9,
+            12
+          ],
           "prompt": "Play a Yaman-style jhala: G Sa' M Sa' P Sa' D Sa'",
           "points": 20
         },
@@ -213,14 +362,31 @@
           "type": "choice",
           "prompt": "Besides upper Sa, what other note can serve as the jhala reference?",
           "options": [
-            { "text": "Re", "why": "Re is not stable enough to serve as a reference. It would clash with many melody notes." },
-            { "text": "Pa", "right": true, "yes": "Correct. Pa (the second most consonant note) can serve as a jhala reference, especially in the lower register, creating a darker texture." },
-            { "text": "Komal Ga", "why": "Komal Ga is too dissonant and raga-specific to serve as a universal reference note." }
+            {
+              "text": "Re",
+              "why": "Re is not stable enough to serve as a reference. It would clash with many melody notes."
+            },
+            {
+              "text": "Pa",
+              "right": true,
+              "yes": "Correct. Pa (the second most consonant note) can serve as a jhala reference, especially in the lower register, creating a darker texture."
+            },
+            {
+              "text": "Komal Ga",
+              "why": "Komal Ga is too dissonant and raga-specific to serve as a universal reference note."
+            }
           ]
         },
         {
           "type": "ear",
-          "notes": [0, 2, 4, 7, 9, 12],
+          "notes": [
+            0,
+            2,
+            4,
+            7,
+            9,
+            12
+          ],
           "rounds": 5,
           "prompt": "Identify notes that commonly appear in jhala - Sa, Re, Ga, Pa, Dha, upper Sa",
           "points": 15
@@ -239,7 +405,18 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [7, 9, 11, 12, 9, 12, 11, 12, 7, 12],
+          "phrase": [
+            7,
+            9,
+            11,
+            12,
+            9,
+            12,
+            11,
+            12,
+            7,
+            12
+          ],
           "prompt": "Play this jod-to-jhala transition: P D N Sa' (jod) D Sa' N Sa' P Sa' (jhala begins)",
           "points": 25
         },
@@ -247,9 +424,19 @@
           "type": "choice",
           "prompt": "How should the transition from jod to jhala feel?",
           "options": [
-            { "text": "An abrupt, dramatic shift", "why": "Abrupt shifts feel jarring. The best transitions are seamless and gradual." },
-            { "text": "A natural, gradual acceleration with the reference note appearing more frequently", "right": true, "yes": "Correct. The transition should feel organic - the audience should realize they are in jhala only after it has already begun." },
-            { "text": "A sudden silence before the jhala begins", "why": "Silence would break the momentum. The transition should maintain and build energy." }
+            {
+              "text": "An abrupt, dramatic shift",
+              "why": "Abrupt shifts feel jarring. The best transitions are seamless and gradual."
+            },
+            {
+              "text": "A natural, gradual acceleration with the reference note appearing more frequently",
+              "right": true,
+              "yes": "Correct. The transition should feel organic - the audience should realize they are in jhala only after it has already begun."
+            },
+            {
+              "text": "A sudden silence before the jhala begins",
+              "why": "Silence would break the momentum. The transition should maintain and build energy."
+            }
           ]
         }
       ]
@@ -266,13 +453,32 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [9, 12, 11, 12, 7, 12, 9, 12],
+          "phrase": [
+            9,
+            12,
+            11,
+            12,
+            7,
+            12,
+            9,
+            12
+          ],
           "prompt": "Play this Yaman jhala phrase: D Sa' N Sa' P Sa' D Sa'",
           "points": 20
         },
         {
           "type": "play",
-          "phrase": [4, 2, 0, 4, 2, 0, 4, 2, 0],
+          "phrase": [
+            4,
+            2,
+            0,
+            4,
+            2,
+            0,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play a simple tihai ending: G R Sa - G R Sa - G R Sa (three times to land on Sa)",
           "points": 25
         },

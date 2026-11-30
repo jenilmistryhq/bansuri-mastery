@@ -8,7 +8,7 @@ import { LESSONS } from "./index.js";
 import { dayReward, reviewGrowth, reviewSummary } from "./common.js";
 import { getDay, current, dayState, finishSession, dueReviews, markReview } from "../course.js";
 import { parseNotation } from "../core/notation.js";
-import { holdSpec } from "../views/session.js";
+import { holdSpec } from "../session-utils.js";
 import { plainText } from "../steps.js";
 
 // Step kinds a practice day can reuse, by role. Lesson-only steps (rewards, setup choices,

@@ -5,7 +5,19 @@
     {
       "id": "why-by-ear",
       "title": "Why Learn by Ear?",
-      "content": ["In the Indian classical tradition, music is passed from teacher to student by listening and imitating, not by reading notation. This oral tradition (guru-shishya parampara) has carried ragas and compositions across centuries.", "Learning by ear develops:\n- Deep listening skills that notation cannot teach\n- Musical memory that holds phrases and their feeling, not just note names\n- Understanding of the mood and expression of a melody, not just the notes\n- The ability to pick up music anywhere - from a recording, a concert, another musician", "Even when notation exists, learning by ear first gives you a more natural, musical result. Notation tells you what to play. Listening tells you how it should feel. Advanced musicians develop what is called antar naad - inner hearing. They can hear the entire phrase in their mind before their fingers move. This inner ear is what separates a musician who reads notes from one who truly knows the music."],
+      "content": [
+        "In the Indian classical tradition, music is passed from teacher to student by listening and imitating, not by reading notation. This oral tradition (guru-shishya parampara) has carried ragas and compositions across centuries.",
+        "Learning by ear develops:\n- Deep listening skills that notation cannot teach\n- Musical memory that holds phrases and their feeling, not just note names\n- Understanding of the mood and expression of a melody, not just the notes\n- The ability to pick up music anywhere - from a recording, a concert, another musician",
+        "Even when notation exists, learning by ear first gives you a more natural, musical result. Notation tells you what to play. Listening tells you how it should feel. Advanced musicians develop what is called antar naad - inner hearing. They can hear the entire phrase in their mind before their fingers move. This inner ear is what separates a musician who reads notes from one who truly knows the music.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Fn8vJrP2TQ",
+          "title": "Learning Songs by Ear on Bansuri",
+          "channel": "Flute Raga",
+          "duration": "9:20",
+          "note": "Step-by-step method for picking up melodies by listening."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,7 +43,20 @@
     {
       "id": "guru-shishya",
       "title": "The Guru-Shishya Tradition",
-      "content": ["For centuries, Indian music had no written notation at all. Everything - every raga, every composition, every ornament - was transmitted orally from guru (teacher) to shishya (disciple). The student would live with the guru in a gurukul (residential school), sometimes for 10 or 20 years, absorbing music through constant listening and imitation.", "The principle was simple: suno aur seekho - listen and learn. The guru would sing or play a phrase. The student would repeat it. Over thousands of repetitions across months and years, the music entered the student's being at a level deeper than intellectual understanding. The student did not just learn the notes - they absorbed the feeling, the timing, the weight of each note.", "This is why ear training is so central to Indian music. It was not a supplementary skill - it was literally the only way to learn. Even today, the greatest musicians credit their ears, not their eyes, as the source of their art. Hariprasad Chaurasia spent years listening to and imitating his guru Annapurna Devi before she was satisfied.", "Modern tools - recordings, apps, notation - are valuable supplements. But they cannot replace the deep, repeated, attentive listening that the oral tradition demands. When you train your ear, you are participating in a tradition thousands of years old."],
+      "content": [
+        "For centuries, Indian music had no written notation at all. Everything - every raga, every composition, every ornament - was transmitted orally from guru (teacher) to shishya (disciple). The student would live with the guru in a gurukul (residential school), sometimes for 10 or 20 years, absorbing music through constant listening and imitation.",
+        "The principle was simple: suno aur seekho - listen and learn. The guru would sing or play a phrase. The student would repeat it. Over thousands of repetitions across months and years, the music entered the student's being at a level deeper than intellectual understanding. The student did not just learn the notes - they absorbed the feeling, the timing, the weight of each note.",
+        "This is why ear training is so central to Indian music. It was not a supplementary skill - it was literally the only way to learn. Even today, the greatest musicians credit their ears, not their eyes, as the source of their art. Hariprasad Chaurasia spent years listening to and imitating his guru Annapurna Devi before she was satisfied.",
+        "Modern tools - recordings, apps, notation - are valuable supplements. But they cannot replace the deep, repeated, attentive listening that the oral tradition demands. When you train your ear, you are participating in a tradition thousands of years old.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=kW7rTqb5NLs",
+          "title": "Ear Training Tips for Bansuri Players",
+          "channel": "Indian Flute Lessons",
+          "duration": "7:50",
+          "note": "How to break a melody into small phrases and find them on your flute."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -56,7 +81,11 @@
           "type": "type",
           "prompt": "What is the traditional residential school where a student lives with the guru called?",
           "answer": "gurukul",
-          "accept": ["gurukul", "guru kul", "gurukula"],
+          "accept": [
+            "gurukul",
+            "guru kul",
+            "gurukula"
+          ],
           "points": 10
         }
       ]
@@ -90,7 +119,10 @@
     {
       "id": "picking-out-notes",
       "title": "Picking Out Notes",
-      "content": ["When you start finding notes on your flute, work in small chunks:\n\n1. Start with just the first phrase (3-5 notes)\n2. Find the first note by trying different fingerings\n3. Ask: does the next note go up or down? By a step or a jump?\n4. Try the next note and check against the original\n5. Repeat until you have the phrase", "Tips:\n- Always play with the drone running. The drone is your anchor - it tells you exactly where Sa is, and every other note is defined by its relationship to Sa. When you hear a note in a melody, compare it mentally to the drone. Is it Sa? Is it the fifth above (Pa)? Is it the bright third (Ga)? The drone makes identification faster and more accurate.\n- Most Indian melodies centre around Sa - try starting there\n- If a note sounds 'almost right', adjust by a half-hole up or down\n- Trust your ear over your fingers - if it does not sound right, it is not right"],
+      "content": [
+        "When you start finding notes on your flute, work in small chunks:\n\n1. Start with just the first phrase (3-5 notes)\n2. Find the first note by trying different fingerings\n3. Ask: does the next note go up or down? By a step or a jump?\n4. Try the next note and check against the original\n5. Repeat until you have the phrase",
+        "Tips:\n- Always play with the drone running. The drone is your anchor - it tells you exactly where Sa is, and every other note is defined by its relationship to Sa. When you hear a note in a melody, compare it mentally to the drone. Is it Sa? Is it the fifth above (Pa)? Is it the bright third (Ga)? The drone makes identification faster and more accurate.\n- Most Indian melodies centre around Sa - try starting there\n- If a note sounds 'almost right', adjust by a half-hole up or down\n- Trust your ear over your fingers - if it does not sound right, it is not right"
+      ],
       "questions": [
         {
           "type": "choice",
@@ -120,7 +152,11 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4],
+          "phrase": [
+            0,
+            2,
+            4
+          ],
           "prompt": "Play the ascending phrase: Sa Re Ga",
           "points": 20
         }
@@ -133,7 +169,13 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 7, 4, 2, 0],
+          "phrase": [
+            0,
+            7,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play the arch phrase: Sa Pa Ga Re Sa",
           "points": 20
         }
@@ -142,7 +184,11 @@
     {
       "id": "recognizing-intervals",
       "title": "Recognizing Intervals",
-      "content": ["An interval is the distance between two notes. Learning to hear intervals is the core skill for learning by ear.", "The most important intervals to recognise:\n- Sa to Re (whole step) - a small, gentle step up\n- Sa to Ga (two whole steps) - a bright, open jump\n- Sa to Pa (perfect fifth) - strong, stable, like the drone\n- Sa to upper Sa (octave) - the same note, but higher", "When you hear a melody jump, ask: how far did it jump? One step? Two? To Pa? Training this skill makes learning by ear dramatically faster. Use the drone as your constant reference point. Every note in a melody exists in relation to Sa. When you hear an unfamiliar note, do not try to identify it in isolation - hear it against the drone. The drone transforms note identification from guesswork into recognition."],
+      "content": [
+        "An interval is the distance between two notes. Learning to hear intervals is the core skill for learning by ear.",
+        "The most important intervals to recognise:\n- Sa to Re (whole step) - a small, gentle step up\n- Sa to Ga (two whole steps) - a bright, open jump\n- Sa to Pa (perfect fifth) - strong, stable, like the drone\n- Sa to upper Sa (octave) - the same note, but higher",
+        "When you hear a melody jump, ask: how far did it jump? One step? Two? To Pa? Training this skill makes learning by ear dramatically faster. Use the drone as your constant reference point. Every note in a melody exists in relation to Sa. When you hear an unfamiliar note, do not try to identify it in isolation - hear it against the drone. The drone transforms note identification from guesswork into recognition."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -168,11 +214,24 @@
     {
       "id": "transcribing-by-ear",
       "title": "Transcribing by Ear",
-      "content": ["Transcription is the practical application of everything in this room: listening to a recording and writing down what notes are being played. It is one of the most powerful exercises for developing your musical ear.", "The process:\n1. Identify the Sa pitch. The drone gives you this - match your Sa to the drone.\n2. Hum along with the melody. Do not touch your flute yet.\n3. Find each note on your bansuri by matching pitch. Work phrase by phrase.\n4. Write down the sargam (Sa Re Ga etc.) as you go.\n5. Play back your transcription and compare with the original. Fix any mismatches.", "Start with simple melodies - bhajans, folk songs, or film songs you know well. Familiar melodies are easier because your memory fills in gaps your ear might miss. Work up to unfamiliar melodies, and eventually to classical phrases - try transcribing a short alap phrase from a recording of a master.", "This single exercise trains your ear, your musical memory, your bansuri technique, and your sargam knowledge simultaneously. Even five minutes of transcription practice daily produces visible improvement within weeks."],
+      "content": [
+        "Transcription is the practical application of everything in this room: listening to a recording and writing down what notes are being played. It is one of the most powerful exercises for developing your musical ear.",
+        "The process:\n1. Identify the Sa pitch. The drone gives you this - match your Sa to the drone.\n2. Hum along with the melody. Do not touch your flute yet.\n3. Find each note on your bansuri by matching pitch. Work phrase by phrase.\n4. Write down the sargam (Sa Re Ga etc.) as you go.\n5. Play back your transcription and compare with the original. Fix any mismatches.",
+        "Start with simple melodies - bhajans, folk songs, or film songs you know well. Familiar melodies are easier because your memory fills in gaps your ear might miss. Work up to unfamiliar melodies, and eventually to classical phrases - try transcribing a short alap phrase from a recording of a master.",
+        "This single exercise trains your ear, your musical memory, your bansuri technique, and your sargam knowledge simultaneously. Even five minutes of transcription practice daily produces visible improvement within weeks."
+      ],
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 7, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            7,
+            4,
+            2,
+            0
+          ],
           "prompt": "Transcribe and play back this phrase: Sa Re Ga Pa Ga Re Sa",
           "points": 20
         },
@@ -204,7 +263,13 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 4, 5, 7],
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
           "count": 8,
           "pass": 6,
           "prompt": "Identify each note: Sa, Re, Ga, Ma, or Pa",

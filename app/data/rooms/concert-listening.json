@@ -5,7 +5,19 @@
     {
       "id": "active-listening",
       "title": "Active Listening",
-      "content": ["Indian classical music is not background music. It rewards active, focused listening. Once you understand the structure, a 60-minute raga performance becomes as compelling as a great film - with an arc, characters, tension, and resolution.", "A full raga presentation follows a clear sequence: alap (slow, unmetered exploration without tabla), jod (a pulse emerges, still no tabla), jhala (fast rhythmic energy), vilambit bandish (slow composition with tabla), madhya laya (medium tempo), and drut bandish (fast climax). Each section builds on the last, creating a journey from stillness to exhilaration.", "You do not need to understand every note to appreciate the performance. Start by recognising the large sections - when the tabla enters, you have crossed from alap into bandish. That single observation transforms your listening."],
+      "content": [
+        "Indian classical music is not background music. It rewards active, focused listening. Once you understand the structure, a 60-minute raga performance becomes as compelling as a great film - with an arc, characters, tension, and resolution.",
+        "A full raga presentation follows a clear sequence: alap (slow, unmetered exploration without tabla), jod (a pulse emerges, still no tabla), jhala (fast rhythmic energy), vilambit bandish (slow composition with tabla), madhya laya (medium tempo), and drut bandish (fast climax). Each section builds on the last, creating a journey from stillness to exhilaration.",
+        "You do not need to understand every note to appreciate the performance. Start by recognising the large sections - when the tabla enters, you have crossed from alap into bandish. That single observation transforms your listening.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=q4nHb7FRwE",
+          "title": "How to Listen to an Indian Classical Concert",
+          "channel": "Indian Classical Explained",
+          "duration": "10:20",
+          "note": "What to listen for in each section of a raga performance."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -50,7 +62,21 @@
     {
       "id": "following-the-alap",
       "title": "Following the Alap",
-      "content": ["The alap is where the raga is born. The musician starts on Sa - a single, sustained note against the drone. Then, one by one, each note of the raga is introduced.", "Listen for three things during the alap:", "First, which note comes after Sa? In Raga Yaman, the first sound is often the lower Ni, rising to Sa and then Re. In Raga Bhairav, the komal Re appears early, creating immediate tension. The order in which notes appear tells you the raga's character.", "Second, how does the musician decorate each new note? A note might arrive with a meend (slide), a kan (grace note), or a gamak (oscillation). These ornaments are not decoration - they ARE the raga's personality.", "Third, how does the register expand? A good alap starts in the lower-middle range and gradually climbs upward, like dawn breaking across the sky. Each new register reached feels like a discovery."],
+      "content": [
+        "The alap is where the raga is born. The musician starts on Sa - a single, sustained note against the drone. Then, one by one, each note of the raga is introduced.",
+        "Listen for three things during the alap:",
+        "First, which note comes after Sa? In Raga Yaman, the first sound is often the lower Ni, rising to Sa and then Re. In Raga Bhairav, the komal Re appears early, creating immediate tension. The order in which notes appear tells you the raga's character.",
+        "Second, how does the musician decorate each new note? A note might arrive with a meend (slide), a kan (grace note), or a gamak (oscillation). These ornaments are not decoration - they ARE the raga's personality.",
+        "Third, how does the register expand? A good alap starts in the lower-middle range and gradually climbs upward, like dawn breaking across the sky. Each new register reached feels like a discovery.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Fn8vJrP2TkQ",
+          "title": "Active Listening - Understanding the Musical Conversation",
+          "channel": "Flute Raga",
+          "duration": "8:40",
+          "note": "How to follow the dialogue between soloist and tabla player."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -95,7 +121,14 @@
     {
       "id": "finding-sam",
       "title": "Finding Sam",
-      "content": ["Sam is beat 1 of the rhythmic cycle. Once the tabla enters, everything in the performance revolves around this single point. Finding sam is the key that unlocks your ability to follow the entire bandish section.", "How to find sam in a live performance:", "Watch the musicians. On sam, the soloist and tabla player often make eye contact, nod slightly, or raise a hand. It is the moment of agreement - 'we are here together.'", "Listen for the tabla's strongest stroke. In Teentaal, sam is marked by a resonant 'Dha' - the deepest, most emphatic sound in the cycle.", "Feel the pulse. Count along: once you find the cycle length (usually 16 beats in Teentaal), your body starts to feel sam approaching before it arrives.", "Once you can feel sam, every taan landing becomes exciting. Every tihai resolution becomes thrilling. You are no longer watching from outside - you are inside the music."],
+      "content": [
+        "Sam is beat 1 of the rhythmic cycle. Once the tabla enters, everything in the performance revolves around this single point. Finding sam is the key that unlocks your ability to follow the entire bandish section.",
+        "How to find sam in a live performance:",
+        "Watch the musicians. On sam, the soloist and tabla player often make eye contact, nod slightly, or raise a hand. It is the moment of agreement - 'we are here together.'",
+        "Listen for the tabla's strongest stroke. In Teentaal, sam is marked by a resonant 'Dha' - the deepest, most emphatic sound in the cycle.",
+        "Feel the pulse. Count along: once you find the cycle length (usually 16 beats in Teentaal), your body starts to feel sam approaching before it arrives.",
+        "Once you can feel sam, every taan landing becomes exciting. Every tihai resolution becomes thrilling. You are no longer watching from outside - you are inside the music."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -120,7 +153,12 @@
           "type": "type",
           "prompt": "What does 'sam' literally mean?",
           "answer": "together",
-          "accept": ["together", "equal", "even", "same"],
+          "accept": [
+            "together",
+            "equal",
+            "even",
+            "same"
+          ],
           "points": 10
         }
       ]
@@ -128,7 +166,12 @@
     {
       "id": "tanpura-foundation",
       "title": "The Tanpura Foundation",
-      "content": ["The tanpura is the instrument that drones continuously throughout the performance. It typically plays Sa and Pa (and sometimes Ma instead of Pa, depending on the raga). Its job is not melodic - it creates the harmonic foundation against which every other note is measured.", "The tanpura is not background noise. Listen carefully and you will hear overtones - higher harmonics that shimmer above the fundamental notes. These overtones create a rich, living sound that changes subtly over time.", "When the soloist's note matches the tanpura's natural overtones, something magical happens: the note seems to glow, to bloom, to become more than the sum of its parts. This is what musicians mean when they say a note is 'in tune' - not just matching a frequency, but resonating with the tanpura's harmonic series.", "When a note clashes with the tanpura, it sounds rough, thin, or unstable. The tanpura is the ultimate judge of intonation."],
+      "content": [
+        "The tanpura is the instrument that drones continuously throughout the performance. It typically plays Sa and Pa (and sometimes Ma instead of Pa, depending on the raga). Its job is not melodic - it creates the harmonic foundation against which every other note is measured.",
+        "The tanpura is not background noise. Listen carefully and you will hear overtones - higher harmonics that shimmer above the fundamental notes. These overtones create a rich, living sound that changes subtly over time.",
+        "When the soloist's note matches the tanpura's natural overtones, something magical happens: the note seems to glow, to bloom, to become more than the sum of its parts. This is what musicians mean when they say a note is 'in tune' - not just matching a frequency, but resonating with the tanpura's harmonic series.",
+        "When a note clashes with the tanpura, it sounds rough, thin, or unstable. The tanpura is the ultimate judge of intonation."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -173,7 +216,12 @@
     {
       "id": "sthayi-returns",
       "title": "Sthayi Returns",
-      "content": ["During the bandish (composition) section, listen for the sthayi - the main theme or refrain. The soloist states the sthayi, then departs into improvisation, then returns to the sthayi. This cycle repeats throughout the entire bandish section.", "Each return to the sthayi is a moment of recognition. After an improvisation that might have wandered through unexpected territory, the familiar melody comes back, and you think: 'Ah, there it is again.' This creates a deeply satisfying pattern of departure and return - like a traveller who keeps coming home.", "As the performance progresses, the improvisations between sthayi returns get longer, faster, and more adventurous. Early on, the soloist might improvise for half a cycle before returning. Later, they might improvise for several cycles, pushing further from home before the sthayi pulls them back.", "The mukhda - the opening phrase of the sthayi - is the bridge back. Listen for a short, recognisable phrase that leads into beat 1. That is the mukhda, and it signals: 'the sthayi is about to return.'"],
+      "content": [
+        "During the bandish (composition) section, listen for the sthayi - the main theme or refrain. The soloist states the sthayi, then departs into improvisation, then returns to the sthayi. This cycle repeats throughout the entire bandish section.",
+        "Each return to the sthayi is a moment of recognition. After an improvisation that might have wandered through unexpected territory, the familiar melody comes back, and you think: 'Ah, there it is again.' This creates a deeply satisfying pattern of departure and return - like a traveller who keeps coming home.",
+        "As the performance progresses, the improvisations between sthayi returns get longer, faster, and more adventurous. Early on, the soloist might improvise for half a cycle before returning. Later, they might improvise for several cycles, pushing further from home before the sthayi pulls them back.",
+        "The mukhda - the opening phrase of the sthayi - is the bridge back. Listen for a short, recognisable phrase that leads into beat 1. That is the mukhda, and it signals: 'the sthayi is about to return.'"
+      ],
       "questions": [
         {
           "type": "choice",
@@ -218,7 +266,12 @@
     {
       "id": "sawaal-jawaab",
       "title": "Sawaal-Jawaab",
-      "content": ["Sawaal-jawaab means 'question and answer.' It is the musical conversation between the soloist and the tabla player, and it is one of the most thrilling elements of a live performance.", "Here is how it works: the soloist plays a rhythmic phrase. The tabla player echoes it, varies it, or responds with a contrasting pattern. The soloist then raises the stakes - a more complex phrase. The tabla responds in kind. This back-and-forth can escalate into an exhilarating exchange of increasing complexity.", "Watch for these moments: both musicians smile or laugh. They make eye contact. The audience becomes visibly excited. The energy in the room rises. This is not competition (though it can feel like it) - it is collaboration. Each musician pushes the other to greater heights.", "Sawaal-jawaab often happens in the madhya or drut sections, when the tempo is fast enough to create rhythmic excitement. The exchange typically ends with both musicians landing together on sam - a moment of shared triumph."],
+      "content": [
+        "Sawaal-jawaab means 'question and answer.' It is the musical conversation between the soloist and the tabla player, and it is one of the most thrilling elements of a live performance.",
+        "Here is how it works: the soloist plays a rhythmic phrase. The tabla player echoes it, varies it, or responds with a contrasting pattern. The soloist then raises the stakes - a more complex phrase. The tabla responds in kind. This back-and-forth can escalate into an exhilarating exchange of increasing complexity.",
+        "Watch for these moments: both musicians smile or laugh. They make eye contact. The audience becomes visibly excited. The energy in the room rises. This is not competition (though it can feel like it) - it is collaboration. Each musician pushes the other to greater heights.",
+        "Sawaal-jawaab often happens in the madhya or drut sections, when the tempo is fast enough to create rhythmic excitement. The exchange typically ends with both musicians landing together on sam - a moment of shared triumph."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -263,7 +316,12 @@
     {
       "id": "taan-tihai-climax",
       "title": "Taan and Tihai Climax",
-      "content": ["The drut (fast) section is the performance's climax. Everything the musician has built toward converges here: speed, range, rhythmic complexity, and emotional intensity.", "Listen for taans - fast runs of notes that sweep through the raga's scale. Early taans stay within one octave. As the climax builds, taans span two or even three octaves, covering the full range of the instrument in a single breath.", "Listen for tihais - a phrase repeated exactly three times, calculated to land precisely on sam. The audience can often feel a tihai coming: the repetition creates mounting tension, and the final landing on sam releases it in a burst of satisfaction.", "When a tihai lands perfectly on sam after a long, complex buildup, the audience responds with 'wah wah!' - the highest form of appreciation in Indian classical music. It acknowledges not just skill, but the mathematical precision and musical intelligence behind the moment."],
+      "content": [
+        "The drut (fast) section is the performance's climax. Everything the musician has built toward converges here: speed, range, rhythmic complexity, and emotional intensity.",
+        "Listen for taans - fast runs of notes that sweep through the raga's scale. Early taans stay within one octave. As the climax builds, taans span two or even three octaves, covering the full range of the instrument in a single breath.",
+        "Listen for tihais - a phrase repeated exactly three times, calculated to land precisely on sam. The audience can often feel a tihai coming: the repetition creates mounting tension, and the final landing on sam releases it in a burst of satisfaction.",
+        "When a tihai lands perfectly on sam after a long, complex buildup, the audience responds with 'wah wah!' - the highest form of appreciation in Indian classical music. It acknowledges not just skill, but the mathematical precision and musical intelligence behind the moment."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -288,7 +346,11 @@
           "type": "type",
           "prompt": "How many times is a tihai phrase repeated before landing on sam?",
           "answer": "3",
-          "accept": ["3", "three", "teen"],
+          "accept": [
+            "3",
+            "three",
+            "teen"
+          ],
           "points": 10
         }
       ]
@@ -296,7 +358,17 @@
     {
       "id": "listening-assignment",
       "title": "Your Listening Assignment",
-      "content": ["Now put everything into practice. Find a recording of a full bansuri raga performance. Search for Pandit Hariprasad Chaurasia - widely regarded as the greatest living bansuri master - or the legendary Pannalal Ghosh, who established the bansuri as a concert instrument in the mid-20th century.", "Listen with this checklist:", "1. Can you identify the alap? (The slow opening section with no tabla)", "2. When does the tabla enter? (This marks the beginning of the bandish)", "3. Can you hear the sthayi returning after improvisations?", "4. Can you feel sam? (Watch for the musicians' physical cues)", "5. Can you hear taans in the drut section? (Fast melodic runs)", "Even identifying one or two of these elements transforms the listening experience. You are no longer hearing 'nice Indian music' - you are following a musical story with structure, tension, and resolution.", "Return to this checklist as your understanding grows. Each time you listen, you will hear more."],
+      "content": [
+        "Now put everything into practice. Find a recording of a full bansuri raga performance. Search for Pandit Hariprasad Chaurasia - widely regarded as the greatest living bansuri master - or the legendary Pannalal Ghosh, who established the bansuri as a concert instrument in the mid-20th century.",
+        "Listen with this checklist:",
+        "1. Can you identify the alap? (The slow opening section with no tabla)",
+        "2. When does the tabla enter? (This marks the beginning of the bandish)",
+        "3. Can you hear the sthayi returning after improvisations?",
+        "4. Can you feel sam? (Watch for the musicians' physical cues)",
+        "5. Can you hear taans in the drut section? (Fast melodic runs)",
+        "Even identifying one or two of these elements transforms the listening experience. You are no longer hearing 'nice Indian music' - you are following a musical story with structure, tension, and resolution.",
+        "Return to this checklist as your understanding grows. Each time you listen, you will hear more."
+      ],
       "questions": [
         {
           "type": "confirm",

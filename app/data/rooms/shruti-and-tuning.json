@@ -8,25 +8,53 @@
       "content": [
         "Western music divides the octave into 12 equal semitones. Each semitone is exactly 100 cents wide, giving a clean, symmetrical grid. This system - called equal temperament - works well for keyboards and fretted instruments where every note is fixed.",
         "Indian classical music takes a different approach. The tradition recognizes 22 shrutis (micro-intervals) within the octave. These are not equally spaced. They arise from pure mathematical ratios between frequencies, and their exact positions shift depending on the raga being performed.",
-        "This difference is subtle but essential. It is what gives Indian classical music its emotional depth. A komal Ga in Bhairavi sits at a slightly different pitch than a komal Ga in Kafi. The same note name, two different feelings. On the bansuri, where pitch is controlled by breath and finger position rather than fixed frets, you have the freedom to reach every one of these micro-intervals."
+        "This difference is subtle but essential. It is what gives Indian classical music its emotional depth. A komal Ga in Bhairavi sits at a slightly different pitch than a komal Ga in Kafi. The same note name, two different feelings. On the bansuri, where pitch is controlled by breath and finger position rather than fixed frets, you have the freedom to reach every one of these micro-intervals.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=N5tR8Jw2qYk",
+          "title": "Shruti - Microtones in Indian Music",
+          "channel": "Indian Classical Explained",
+          "duration": "10:50",
+          "note": "Explains the 22 shrutis and how they differ from Western equal temperament."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "How many shrutis does the Indian classical tradition recognize per octave?",
           "options": [
-            { "text": "12", "why": "12 is the number of semitones in Western equal temperament. The Indian system is finer." },
-            { "text": "22", "right": true, "yes": "Correct. The 22 shrutis give Indian music its microtonal richness." },
-            { "text": "7", "why": "7 is the number of swara names (Sa Re Ga Ma Pa Dha Ni), but each swara can occupy multiple shruti positions." }
+            {
+              "text": "12",
+              "why": "12 is the number of semitones in Western equal temperament. The Indian system is finer."
+            },
+            {
+              "text": "22",
+              "right": true,
+              "yes": "Correct. The 22 shrutis give Indian music its microtonal richness."
+            },
+            {
+              "text": "7",
+              "why": "7 is the number of swara names (Sa Re Ga Ma Pa Dha Ni), but each swara can occupy multiple shruti positions."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "How many equal semitones does the Western system divide the octave into?",
           "options": [
-            { "text": "22", "why": "22 is the Indian shruti count. Western equal temperament uses 12." },
-            { "text": "12", "right": true, "yes": "Right. 12 semitones, each exactly 100 cents apart." },
-            { "text": "8", "why": "An octave spans 8 note names (do re mi fa sol la ti do), but there are 12 semitones including sharps and flats." }
+            {
+              "text": "22",
+              "why": "22 is the Indian shruti count. Western equal temperament uses 12."
+            },
+            {
+              "text": "12",
+              "right": true,
+              "yes": "Right. 12 semitones, each exactly 100 cents apart."
+            },
+            {
+              "text": "8",
+              "why": "An octave spans 8 note names (do re mi fa sol la ti do), but there are 12 semitones including sharps and flats."
+            }
           ]
         }
       ]
@@ -38,7 +66,15 @@
         "Sa and Pa are called achal swaras - immovable notes. No matter which raga you play, Sa is always Sa and Pa is always Pa. They never become komal or tivra. They are the two anchors of the entire system.",
         "Sa is your reference pitch - the drone note, the home. Pa sits a pure fifth above Sa, at a frequency ratio of 3:2 (approximately 702 cents). This interval is so consonant that it feels almost like a second home note.",
         "This is why the tanpura drones Sa and Pa together. These two fixed points create a stable harmonic field against which every other note defines itself. The five movable swaras (Re, Ga, Ma, Dha, Ni) shift their positions within this field depending on the raga.",
-        "To develop shruti awareness, start by anchoring yourself perfectly on these two fixed points. Hold each one with absolute precision - no wobble, no drift."
+        "To develop shruti awareness, start by anchoring yourself perfectly on these two fixed points. Hold each one with absolute precision - no wobble, no drift.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=aQr7K4mBqHs",
+          "title": "Tuning Your Bansuri - Finding Perfect Intervals",
+          "channel": "Flute Raga",
+          "duration": "7:40",
+          "note": "How to tune by ear using the natural overtone series."
+        }
       ],
       "questions": [
         {
@@ -61,9 +97,19 @@
           "type": "choice",
           "prompt": "What does 'achal swara' mean?",
           "options": [
-            { "text": "A swara that changes with every raga", "why": "The opposite - achal means immovable. These swaras never change." },
-            { "text": "An immovable swara that never changes position", "right": true, "yes": "Exactly. Sa and Pa are fixed reference points that never become komal or tivra." },
-            { "text": "A swara that is always played softly", "why": "Achal refers to pitch position, not volume. It means the note is fixed." }
+            {
+              "text": "A swara that changes with every raga",
+              "why": "The opposite - achal means immovable. These swaras never change."
+            },
+            {
+              "text": "An immovable swara that never changes position",
+              "right": true,
+              "yes": "Exactly. Sa and Pa are fixed reference points that never become komal or tivra."
+            },
+            {
+              "text": "A swara that is always played softly",
+              "why": "Achal refers to pitch position, not volume. It means the note is fixed."
+            }
           ]
         }
       ]
@@ -81,16 +127,29 @@
           "type": "choice",
           "prompt": "Which tuning system uses pure mathematical ratios between frequencies?",
           "options": [
-            { "text": "Equal temperament", "why": "Equal temperament compromises every ratio to make all keys equal. Just intonation preserves the pure ratios." },
-            { "text": "Just intonation", "right": true, "yes": "Correct. Just intonation tunes each interval to a pure frequency ratio like 3:2 or 5:4." },
-            { "text": "Both are the same", "why": "They are different systems. Just intonation uses pure ratios; equal temperament divides the octave into 12 equal parts." }
+            {
+              "text": "Equal temperament",
+              "why": "Equal temperament compromises every ratio to make all keys equal. Just intonation preserves the pure ratios."
+            },
+            {
+              "text": "Just intonation",
+              "right": true,
+              "yes": "Correct. Just intonation tunes each interval to a pure frequency ratio like 3:2 or 5:4."
+            },
+            {
+              "text": "Both are the same",
+              "why": "They are different systems. Just intonation uses pure ratios; equal temperament divides the octave into 12 equal parts."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "A just-tuned Ga (major third, ratio 5:4) is approximately how many cents?",
           "answer": "386",
-          "accept": ["386", "386 cents"],
+          "accept": [
+            "386",
+            "386 cents"
+          ],
           "points": 10
         }
       ]
@@ -110,16 +169,30 @@
           "type": "choice",
           "prompt": "Which swaras have the most shruti positions (4 each)?",
           "options": [
-            { "text": "Re and Dha", "why": "Re and Dha each have 3 shruti positions, not 4." },
-            { "text": "Ga and Ni", "why": "Ga and Ni each have only 2 shruti positions - the fewest of any swara." },
-            { "text": "Sa, Ma, and Pa", "right": true, "yes": "Right. Sa, Ma, and Pa each occupy 4 shrutis. Sa and Pa are fixed but still span 4 shruti positions in the theoretical framework." }
+            {
+              "text": "Re and Dha",
+              "why": "Re and Dha each have 3 shruti positions, not 4."
+            },
+            {
+              "text": "Ga and Ni",
+              "why": "Ga and Ni each have only 2 shruti positions - the fewest of any swara."
+            },
+            {
+              "text": "Sa, Ma, and Pa",
+              "right": true,
+              "yes": "Right. Sa, Ma, and Pa each occupy 4 shrutis. Sa and Pa are fixed but still span 4 shruti positions in the theoretical framework."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "What is the total number of shrutis in one octave? (4+3+2+4+4+3+2)",
           "answer": "22",
-          "accept": ["22", "twenty two", "twenty-two"],
+          "accept": [
+            "22",
+            "twenty two",
+            "twenty-two"
+          ],
           "points": 10
         }
       ]
@@ -136,7 +209,12 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 4, 7],
+          "notes": [
+            0,
+            2,
+            4,
+            7
+          ],
           "rounds": 5,
           "prompt": "Identify each note - listen carefully to its character against the drone",
           "points": 15
@@ -166,14 +244,30 @@
           "type": "choice",
           "prompt": "What ornament does Darbari Kanada use on komal Ga?",
           "options": [
-            { "text": "Kan (grace note)", "why": "Kan is a quick grace note. Darbari uses a slow oscillation on komal Ga." },
-            { "text": "Andolan (slow oscillation)", "right": true, "yes": "Correct. The andolan on komal Ga is Darbari's signature - a slow, deliberate swing between shruti positions." },
-            { "text": "Murki (turn)", "why": "Murki is a quick ornamental turn. Darbari's treatment of komal Ga is slow and deliberate." }
+            {
+              "text": "Kan (grace note)",
+              "why": "Kan is a quick grace note. Darbari uses a slow oscillation on komal Ga."
+            },
+            {
+              "text": "Andolan (slow oscillation)",
+              "right": true,
+              "yes": "Correct. The andolan on komal Ga is Darbari's signature - a slow, deliberate swing between shruti positions."
+            },
+            {
+              "text": "Murki (turn)",
+              "why": "Murki is a quick ornamental turn. Darbari's treatment of komal Ga is slow and deliberate."
+            }
           ]
         },
         {
           "type": "ear",
-          "notes": [0, 1, 3, 5, 7],
+          "notes": [
+            0,
+            1,
+            3,
+            5,
+            7
+          ],
           "rounds": 5,
           "prompt": "Identify notes from the Bhairavi lower register - including komal Re and komal Ga",
           "points": 15
@@ -187,34 +281,72 @@
         "Rasa is the emotional essence of a raga - the specific feeling it evokes in the listener. Indian aesthetics identifies nine rasas: shringara (love), karuna (compassion), veera (heroism), raudra (fury), hasya (joy), bhayanaka (fear), bibhatsa (disgust), adbhuta (wonder), and shanta (peace).",
         "The connection between shruti and rasa runs deep. A note's exact micro-position shapes the emotion it carries. Consider komal Ga again: in Darbari Kanada, it sits at a lower shruti position, and the andolan pulls it even lower at times. This produces karuna rasa - deep, grave compassion. In Kafi, the same komal Ga sits at a higher shruti position and is approached more briskly. This produces shringara rasa - romantic, playful love.",
         "The same principle applies across every movable swara. A komal Ni placed low and approached with weight creates gravity and introspection (Bhairavi's devotional quality). The same komal Ni placed higher and treated lightly creates warmth and intimacy (Khamaj's evening charm).",
-        "This is why masters spend years refining the placement of individual notes. Moving a swara by just 5-10 cents in a particular raga does not just change its pitch - it changes its emotional meaning. The shruti is not a frequency. It is a feeling."
+        "This is why masters spend years refining the placement of individual notes. Moving a swara by just 5-10 cents in a particular raga does not just change its pitch - it changes its emotional meaning. The shruti is not a frequency. It is a feeling.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Td5nR2eKj8A",
+          "title": "Understanding Shrutis - Microtones in Indian Music",
+          "channel": "Flute Raga",
+          "duration": "16:20",
+          "note": "Listen carefully to the subtle pitch differences between shrutis of the same note."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "How does the shruti position of komal Ga differ between Darbari Kanada and Kafi?",
           "options": [
-            { "text": "They are identical - komal Ga is always at 300 cents", "why": "In practice, komal Ga sits at different shruti positions in different ragas. The 300-cent equal-temperament value is an approximation." },
-            { "text": "Darbari's sits lower, Kafi's sits higher", "right": true, "yes": "Correct. Darbari pulls komal Ga toward a lower, graver shruti position. Kafi places it higher, creating a lighter, more romantic quality." },
-            { "text": "Kafi's sits lower, Darbari's sits higher", "why": "It is the opposite. Darbari's brooding character comes from pulling Ga to a lower position. Kafi's lighter feel comes from a higher placement." },
-            { "text": "The difference is only in ornamentation, not pitch", "why": "While ornamentation differs too, the actual shruti position of the note is different. Darbari's Ga is pitched lower than Kafi's Ga." }
+            {
+              "text": "They are identical - komal Ga is always at 300 cents",
+              "why": "In practice, komal Ga sits at different shruti positions in different ragas. The 300-cent equal-temperament value is an approximation."
+            },
+            {
+              "text": "Darbari's sits lower, Kafi's sits higher",
+              "right": true,
+              "yes": "Correct. Darbari pulls komal Ga toward a lower, graver shruti position. Kafi places it higher, creating a lighter, more romantic quality."
+            },
+            {
+              "text": "Kafi's sits lower, Darbari's sits higher",
+              "why": "It is the opposite. Darbari's brooding character comes from pulling Ga to a lower position. Kafi's lighter feel comes from a higher placement."
+            },
+            {
+              "text": "The difference is only in ornamentation, not pitch",
+              "why": "While ornamentation differs too, the actual shruti position of the note is different. Darbari's Ga is pitched lower than Kafi's Ga."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Which rasa (emotional essence) is most associated with Darbari Kanada's treatment of komal Ga?",
           "options": [
-            { "text": "Shringara (romantic love)", "why": "Shringara is lighter and more playful. Darbari's deep oscillation on komal Ga produces a graver emotion." },
-            { "text": "Karuna (deep compassion)", "right": true, "yes": "Correct. Darbari Kanada's low-placed, slowly oscillating komal Ga creates karuna rasa - a profound, almost sorrowful compassion." },
-            { "text": "Veera (heroism)", "why": "Veera rasa requires bold, assertive phrases. Darbari's andolan on komal Ga is contemplative, not heroic." },
-            { "text": "Hasya (joy)", "why": "Darbari Kanada is one of the most serious, meditative ragas. Its mood is far from joyful." }
+            {
+              "text": "Shringara (romantic love)",
+              "why": "Shringara is lighter and more playful. Darbari's deep oscillation on komal Ga produces a graver emotion."
+            },
+            {
+              "text": "Karuna (deep compassion)",
+              "right": true,
+              "yes": "Correct. Darbari Kanada's low-placed, slowly oscillating komal Ga creates karuna rasa - a profound, almost sorrowful compassion."
+            },
+            {
+              "text": "Veera (heroism)",
+              "why": "Veera rasa requires bold, assertive phrases. Darbari's andolan on komal Ga is contemplative, not heroic."
+            },
+            {
+              "text": "Hasya (joy)",
+              "why": "Darbari Kanada is one of the most serious, meditative ragas. Its mood is far from joyful."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "How many rasas does Indian aesthetics traditionally identify?",
           "answer": "9",
-          "accept": ["9", "nine", "nava rasa"],
+          "accept": [
+            "9",
+            "nine",
+            "nava rasa"
+          ],
           "points": 10
         }
       ]
@@ -250,9 +382,19 @@
           "type": "choice",
           "prompt": "Which notes feel most stable against the Sa-Pa drone?",
           "options": [
-            { "text": "Ga and Ni", "why": "Ga and Ni are warm and expressive, but Sa and Pa are the most stable - they are the achal (fixed) swaras." },
-            { "text": "Sa and Pa", "right": true, "yes": "Correct. As achal swaras, Sa and Pa form the most consonant, stable intervals with the drone." },
-            { "text": "Tivra Ma and komal Re", "why": "These notes have tension and yearning. Sa and Pa are the fixed, stable anchors." }
+            {
+              "text": "Ga and Ni",
+              "why": "Ga and Ni are warm and expressive, but Sa and Pa are the most stable - they are the achal (fixed) swaras."
+            },
+            {
+              "text": "Sa and Pa",
+              "right": true,
+              "yes": "Correct. As achal swaras, Sa and Pa form the most consonant, stable intervals with the drone."
+            },
+            {
+              "text": "Tivra Ma and komal Re",
+              "why": "These notes have tension and yearning. Sa and Pa are the fixed, stable anchors."
+            }
           ]
         }
       ]
@@ -285,7 +427,16 @@
         },
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play the full ascending shuddha saptak with precision: Sa R G m P D N Sa'",
           "points": 25
         },
@@ -308,7 +459,15 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 4, 5, 7, 9, 11],
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
           "rounds": 6,
           "prompt": "Identify all seven shuddha swaras - the full saptak",
           "points": 20

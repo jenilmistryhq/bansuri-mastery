@@ -5,7 +5,17 @@
     {
       "id": "what-is-an-alankar",
       "title": "What Is an Alankar?",
-      "content": "An alankar is a melodic pattern repeated across the scale. The word means 'ornament' or 'decoration', but in practice alankars are the core exercises of Indian music.\n\nThey build:\n- Finger coordination and speed\n- Clean transitions between notes (no sliding, no gaps)\n- Musical patterns that reappear in real ragas and compositions\n- Evenness - each note gets equal time and volume\n\nThe simplest alankar is the ascending scale itself: Sa Re Ga Ma Pa. But alankars can be any repeating pattern: Sa Re, Re Ga, Ga Ma... or Sa Re Ga, Re Ga Ma...\n\nEvery practice session should include alankars, the same way a runner stretches before a race.",
+      "content": [
+        "An alankar is a melodic pattern repeated across the scale. The word means 'ornament' or 'decoration', but in practice alankars are the core exercises of Indian music.\n\nThey build:\n- Finger coordination and speed\n- Clean transitions between notes (no sliding, no gaps)\n- Musical patterns that reappear in real ragas and compositions\n- Evenness - each note gets equal time and volume\n\nThe simplest alankar is the ascending scale itself: Sa Re Ga Ma Pa. But alankars can be any repeating pattern: Sa Re, Re Ga, Ga Ma... or Sa Re Ga, Re Ga Ma...\n\nEvery practice session should include alankars, the same way a runner stretches before a race.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=X7bqMnH9aTk",
+          "title": "What Are Alankars? - Bansuri Exercise Patterns",
+          "channel": "Flute Raga",
+          "duration": "7:45",
+          "note": "Explains what alankars are and why they build finger technique."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,11 +41,27 @@
     {
       "id": "alankar-ascending",
       "title": "Ascending: Sa Re Ga Ma Pa",
-      "content": "Start with the most fundamental pattern: ascending through five notes.\n\nPlay: Sa - Re - Ga - Ma - Pa\n\nKeep each note the same length. The transition between notes should be clean - no sliding, no gaps. Lift and place fingers precisely. Listen for each note to speak clearly before moving to the next.",
+      "content": [
+        "Start with the most fundamental pattern: ascending through five notes.\n\nPlay: Sa - Re - Ga - Ma - Pa\n\nKeep each note the same length. The transition between notes should be clean - no sliding, no gaps. Lift and place fingers precisely. Listen for each note to speak clearly before moving to the next.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=pR6nLm3FsEw",
+          "title": "Basic Alankar Patterns for Bansuri",
+          "channel": "Bansuri Guru",
+          "duration": "9:30",
+          "note": "Watch the first five alankar patterns played slowly, then at speed."
+        }
+      ],
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
           "prompt": "Play Sa Re Ga Ma Pa ascending",
           "points": 20
         }
@@ -48,7 +74,13 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [7, 5, 4, 2, 0],
+          "phrase": [
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play Pa Ma Ga Re Sa descending",
           "points": 20
         }
@@ -61,7 +93,12 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 2, 4],
+          "phrase": [
+            0,
+            2,
+            2,
+            4
+          ],
           "prompt": "Play the pair pattern: Sa Re, Re Ga",
           "points": 20
         }
@@ -74,7 +111,14 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play ascending then descending: Sa Re Ga, Ga Re Sa",
           "points": 20
         }
@@ -87,7 +131,11 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 4, 7],
+          "phrase": [
+            0,
+            4,
+            7
+          ],
           "prompt": "Play the skip pattern: Sa Ga Pa",
           "points": 20
         }
@@ -119,7 +167,13 @@
         },
         {
           "type": "ear",
-          "notes": [0, 2, 4, 5, 7],
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
           "count": 6,
           "pass": 4,
           "prompt": "Identify each note: Sa, Re, Ga, Ma, or Pa",

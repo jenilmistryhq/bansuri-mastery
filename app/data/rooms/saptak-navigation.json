@@ -10,25 +10,53 @@
         "The mandra saptak (lower octave) lies below your home Sa. On a standard bansuri, only a few notes are available here - typically lower Ni, lower Dha, and sometimes lower Pa. These notes require reduced breath pressure and partial hole coverings.",
         "The madhya saptak (middle octave) is your home range - Sa to upper Sa. This is where most music happens. All seven swaras plus their komal and tivra variants are available and comfortable here.",
         "The taar saptak (upper octave) lies above your home range. Notes here require increased breath pressure (overblowing). On most bansuris, you can reach taar Sa, Re, Ga, and sometimes Ma before the pitch becomes difficult to control.",
-        "A complete bansuri performance uses all three saptaks. The alap often begins in the mandra saptak, develops through the madhya saptak, and climaxes in the taar saptak."
+        "A complete bansuri performance uses all three saptaks. The alap often begins in the mandra saptak, develops through the madhya saptak, and climaxes in the taar saptak.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V2tK8nXhP4Q",
+          "title": "Saptak Navigation Exercises",
+          "channel": "Flute Raga",
+          "duration": "8:30",
+          "note": "Exercises for moving across all three octaves fluidly."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "What does 'saptak' literally mean?",
           "options": [
-            { "text": "Octave or scale", "why": "While saptak corresponds to an octave, its literal meaning is more specific." },
-            { "text": "Group of seven", "right": true, "yes": "Correct. Saptak means 'group of seven' - referring to the seven swaras (Sa Re Ga Ma Pa Dha Ni) in each register." },
-            { "text": "Musical key", "why": "A key is determined by the Sa pitch. Saptak refers to the register or octave range." }
+            {
+              "text": "Octave or scale",
+              "why": "While saptak corresponds to an octave, its literal meaning is more specific."
+            },
+            {
+              "text": "Group of seven",
+              "right": true,
+              "yes": "Correct. Saptak means 'group of seven' - referring to the seven swaras (Sa Re Ga Ma Pa Dha Ni) in each register."
+            },
+            {
+              "text": "Musical key",
+              "why": "A key is determined by the Sa pitch. Saptak refers to the register or octave range."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Which saptak is your primary playing range on the bansuri?",
           "options": [
-            { "text": "Mandra saptak (lower)", "why": "The lower octave has limited notes on the bansuri. Your primary range is higher." },
-            { "text": "Madhya saptak (middle)", "right": true, "yes": "Correct. The madhya saptak is your home range where all swaras and their variants are comfortable and accessible." },
-            { "text": "Taar saptak (upper)", "why": "The upper octave requires overblowing and has limited range. Your primary home is the middle." }
+            {
+              "text": "Mandra saptak (lower)",
+              "why": "The lower octave has limited notes on the bansuri. Your primary range is higher."
+            },
+            {
+              "text": "Madhya saptak (middle)",
+              "right": true,
+              "yes": "Correct. The madhya saptak is your home range where all swaras and their variants are comfortable and accessible."
+            },
+            {
+              "text": "Taar saptak (upper)",
+              "why": "The upper octave requires overblowing and has limited range. Your primary home is the middle."
+            }
           ]
         }
       ]
@@ -40,7 +68,15 @@
         "The mandra saptak (lower octave) on the bansuri is limited compared to the madhya saptak. With all holes closed and reduced breath pressure, you can reach lower Ni (semitone -1), lower Dha (semitone -3), and on some larger bansuris, lower Pa (semitone -5).",
         "To play in the mandra saptak, you need to reduce breath pressure significantly while keeping all holes fully sealed. The air stream should be wider, more relaxed, and angled slightly differently than for the madhya saptak. It takes practice to produce a clear, steady tone at these low pressures.",
         "Lower Ni (just below Sa) is the most commonly used mandra note. It appears in many ragas - notably in Yaman, where the characteristic phrase 'N R G' begins from lower Ni. Lower Dha appears in some ragas like Bhairavi and Bhimpalasi.",
-        "The mandra saptak has a deep, resonant quality that adds gravity and depth to your playing. Use it for opening alap phrases and for creating contrast with the brighter madhya and taar saptaks."
+        "The mandra saptak has a deep, resonant quality that adds gravity and depth to your playing. Use it for opening alap phrases and for creating contrast with the brighter madhya and taar saptaks.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=d6nMrKw3qJs",
+          "title": "Three Octave Scales on Bansuri",
+          "channel": "Indian Flute Lessons",
+          "duration": "7:40",
+          "note": "Playing the full range from mandra Sa to taar Sa and back."
+        }
       ],
       "questions": [
         {
@@ -53,7 +89,13 @@
         },
         {
           "type": "play",
-          "phrase": [-1, 2, 4, 6, 7],
+          "phrase": [
+            -1,
+            2,
+            4,
+            6,
+            7
+          ],
           "prompt": "Play this Yaman phrase starting from lower Ni: N R G M P",
           "points": 20
         },
@@ -61,9 +103,19 @@
           "type": "choice",
           "prompt": "What technique produces lower octave notes on the bansuri?",
           "options": [
-            { "text": "Increased breath pressure (overblowing)", "why": "Overblowing produces higher notes, not lower ones. The mandra saptak needs the opposite." },
-            { "text": "Reduced breath pressure with all holes sealed", "right": true, "yes": "Correct. Lower notes require less breath pressure and careful air angle, with all holes fully covered." },
-            { "text": "Faster tonguing", "why": "Tonguing affects articulation, not pitch register. Lower notes need reduced air pressure." }
+            {
+              "text": "Increased breath pressure (overblowing)",
+              "why": "Overblowing produces higher notes, not lower ones. The mandra saptak needs the opposite."
+            },
+            {
+              "text": "Reduced breath pressure with all holes sealed",
+              "right": true,
+              "yes": "Correct. Lower notes require less breath pressure and careful air angle, with all holes fully covered."
+            },
+            {
+              "text": "Faster tonguing",
+              "why": "Tonguing affects articulation, not pitch register. Lower notes need reduced air pressure."
+            }
           ]
         }
       ]
@@ -80,19 +132,43 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
           "prompt": "Play the complete madhya saptak ascending: Sa R G m P D N",
           "points": 15
         },
         {
           "type": "play",
-          "phrase": [11, 9, 7, 5, 4, 2, 0],
+          "phrase": [
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play the complete madhya saptak descending: N D P m G R Sa",
           "points": 15
         },
         {
           "type": "ear",
-          "notes": [0, 2, 4, 5, 7, 9, 11],
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
           "rounds": 6,
           "prompt": "Identify all seven shuddha swaras in the madhya saptak",
           "points": 20
@@ -119,7 +195,16 @@
         },
         {
           "type": "play",
-          "phrase": [12, 11, 9, 7, 5, 4, 2, 0],
+          "phrase": [
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play a full descending phrase from taar Sa: Sa' N D P m G R Sa",
           "points": 20
         },
@@ -127,9 +212,19 @@
           "type": "choice",
           "prompt": "What technique produces taar saptak notes on the bansuri?",
           "options": [
-            { "text": "Covering additional holes", "why": "The bansuri has a fixed number of holes. The taar saptak is reached through breath control, not hole changes." },
-            { "text": "Overblowing - increasing breath pressure to excite higher harmonics", "right": true, "yes": "Correct. Overblowing makes the air column vibrate at a higher harmonic, producing notes an octave higher with the same fingering." },
-            { "text": "Using a smaller bansuri", "why": "While smaller bansuris produce higher pitches, the taar saptak on any bansuri is reached through overblowing." }
+            {
+              "text": "Covering additional holes",
+              "why": "The bansuri has a fixed number of holes. The taar saptak is reached through breath control, not hole changes."
+            },
+            {
+              "text": "Overblowing - increasing breath pressure to excite higher harmonics",
+              "right": true,
+              "yes": "Correct. Overblowing makes the air column vibrate at a higher harmonic, producing notes an octave higher with the same fingering."
+            },
+            {
+              "text": "Using a smaller bansuri",
+              "why": "While smaller bansuris produce higher pitches, the taar saptak on any bansuri is reached through overblowing."
+            }
           ]
         }
       ]
@@ -146,13 +241,33 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [-1, 0, 2, 4, 5, 7, 9, 11, 12],
+          "phrase": [
+            -1,
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play from lower Ni through the full madhya saptak to taar Sa: N Sa R G m P D N Sa'",
           "points": 25
         },
         {
           "type": "play",
-          "phrase": [12, 11, 9, 7, 5, 4, 2, 0, -1],
+          "phrase": [
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0,
+            -1
+          ],
           "prompt": "Now descend from taar Sa back to lower Ni: Sa' N D P m G R Sa N",
           "points": 25
         },
@@ -160,9 +275,19 @@
           "type": "choice",
           "prompt": "What is the key to smooth saptak transitions?",
           "options": [
-            { "text": "Playing faster through the boundary", "why": "Speed does not hide a poor transition. The key is breath control." },
-            { "text": "Gradual breath pressure changes that maintain even tone quality and volume", "right": true, "yes": "Correct. Smooth pressure transitions prevent cracks, gaps, and volume jumps at register boundaries." },
-            { "text": "Pausing between registers", "why": "Pausing highlights the boundary rather than hiding it. The goal is a seamless connection." }
+            {
+              "text": "Playing faster through the boundary",
+              "why": "Speed does not hide a poor transition. The key is breath control."
+            },
+            {
+              "text": "Gradual breath pressure changes that maintain even tone quality and volume",
+              "right": true,
+              "yes": "Correct. Smooth pressure transitions prevent cracks, gaps, and volume jumps at register boundaries."
+            },
+            {
+              "text": "Pausing between registers",
+              "why": "Pausing highlights the boundary rather than hiding it. The goal is a seamless connection."
+            }
           ]
         }
       ]
@@ -179,13 +304,32 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [-1, 2, 4, 6, 7, 9, 11, 12],
+          "phrase": [
+            -1,
+            2,
+            4,
+            6,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play this Yaman phrase spanning mandra to taar: N R G M P D N Sa'",
           "points": 25
         },
         {
           "type": "play",
-          "phrase": [12, 10, 9, 7, 5, 3, 1, 0, -1],
+          "phrase": [
+            12,
+            10,
+            9,
+            7,
+            5,
+            3,
+            1,
+            0,
+            -1
+          ],
           "prompt": "Play this Bhairavi descent across saptaks: Sa' n D P m g r Sa N",
           "points": 25
         },
@@ -230,9 +374,19 @@
           "type": "choice",
           "prompt": "What happens if you use too much breath pressure in the mandra saptak?",
           "options": [
-            { "text": "The note becomes louder but stays in the lower register", "why": "Excessive pressure in the mandra saptak causes a register jump, not just volume increase." },
-            { "text": "The note jumps up to the madhya saptak", "right": true, "yes": "Correct. Too much pressure causes the air column to vibrate at a higher harmonic, jumping the note up an octave." },
-            { "text": "The note goes flat", "why": "Excessive pressure pushes the note sharp and can cause a register jump, not flatness." }
+            {
+              "text": "The note becomes louder but stays in the lower register",
+              "why": "Excessive pressure in the mandra saptak causes a register jump, not just volume increase."
+            },
+            {
+              "text": "The note jumps up to the madhya saptak",
+              "right": true,
+              "yes": "Correct. Too much pressure causes the air column to vibrate at a higher harmonic, jumping the note up an octave."
+            },
+            {
+              "text": "The note goes flat",
+              "why": "Excessive pressure pushes the note sharp and can cause a register jump, not flatness."
+            }
           ]
         }
       ]
@@ -249,13 +403,28 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 12, 0, 12, 0],
+          "phrase": [
+            0,
+            12,
+            0,
+            12,
+            0
+          ],
           "prompt": "Octave leap exercise: Sa - Sa' - Sa - Sa' - Sa (clean jumps, no sliding)",
           "points": 20
         },
         {
           "type": "play",
-          "phrase": [-1, 0, 2, 4, 7, 9, 11, 12],
+          "phrase": [
+            -1,
+            0,
+            2,
+            4,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Full-range ascending phrase: N Sa R G P D N Sa' (from mandra to taar)",
           "points": 25
         },

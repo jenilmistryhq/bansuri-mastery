@@ -43,7 +43,8 @@
       "content": [
         "Raga Yaman uses all seven notes, but with one crucial difference from the natural (shuddh) scale: Ma is raised to tivra Ma. Shuddh Ma (natural fourth) sits at semitone 5. Tivra Ma (raised fourth) sits at semitone 6. In Western terms, shuddh Ma is like a perfect fourth, while tivra Ma is like an augmented fourth.",
         "Yaman's notes: Sa Re Ga Ma(tivra) Pa Dha Ni Sa'. This single change - raising Ma by one semitone - completely transforms the mood. Where shuddh Ma feels grounded and restful, tivra Ma creates a sense of yearning and elevation.",
-        "On the bansuri, tivra Ma is played by half-covering the third finger hole from the bottom. Practice finding this half-hole position - it takes some experimentation. The transition from Ga (semitone 4) to tivra Ma (semitone 6) is a whole tone, which pushes upward more strongly than the Ga-to-shuddh-Ma half step you are used to."
+        "On the bansuri, tivra Ma is played by half-covering the third finger hole from the bottom. Practice finding this half-hole position - it takes some experimentation. The transition from Ga (semitone 4) to tivra Ma (semitone 6) is a whole tone, which pushes upward more strongly than the Ga-to-shuddh-Ma half step you are used to.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=Rk3gTNoA2jM", "title": "Raga Yaman - Scale and Basic Phrases", "channel": "Flute Raga", "duration": "12:35", "note": "Demonstrates the Yaman scale on bansuri with tivra Ma fingering." }
       ],
       "questions": [
         {
@@ -73,7 +74,9 @@
       "content": [
         "Every raga defines how you ascend (aroha) and descend (avaroha). These paths may skip notes or use zigzag patterns.",
         "Yaman's aroha: Sa Re Ga Ma(t) Pa Dha Ni Sa'. Yaman's avaroha: Sa' Ni Dha Pa Ma(t) Ga Re Sa. Yaman is a sampoorna raga, meaning it uses all seven notes in both directions.",
-        "In practice, many musicians begin Yaman's aroha from Ni of the lower octave: Ni Re Ga Ma(t) Pa Dha Ni Sa'. This avoidance of a direct landing on Sa in the ascending line is one of Yaman's most distinctive traits. The opening always reaches upward from below, touching the lower Ni before rising through Re and Ga."
+        "In practice, many musicians begin Yaman's aroha from Ni of the lower octave: Ni Re Ga Ma(t) Pa Dha Ni Sa'. This avoidance of a direct landing on Sa in the ascending line is one of Yaman's most distinctive traits. The opening always reaches upward from below, touching the lower Ni before rising through Re and Ga.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=kT3nP8vWx2a", "title": "Raga Yaman on Bansuri - Aroha and Avaroha", "channel": "Indian Flute Lessons", "duration": "9:42", "note": "Watch how the aroha begins from Ni of the lower octave and how tivra Ma is fingered in both directions." },
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "HOO OOO" }, "caption": "Tivra Ma - half-cover the top hole" }
       ],
       "questions": [
         {
@@ -140,7 +143,8 @@
       "content": [
         "The pakad is the raga's fingerprint - a short phrase or set of phrases that immediately identifies it. If you hear these movements, you know it is Yaman.",
         "Ni Re Ga Re - the characteristic opening, rising from below Sa to Ga. Ga Ma(t) Pa - the upward push through tivra Ma. Ga Ma(t) Dha Ni - a wide ascending leap that is pure Yaman. Ni Dha Pa Ma(t) Ga Re Sa - the graceful descending line. These phrases are not rigid rules but guiding patterns. A skilled musician weaves them naturally into improvisation.",
-        "When you hear Ni Re Ga Re followed by Ga Ma Pa with a sharp Ma, your ear knows immediately: this is Yaman. The pakad literally means 'grip' - it is what 'catches' your ear and tells you which raga is playing."
+        "When you hear Ni Re Ga Re followed by Ga Ma Pa with a sharp Ma, your ear knows immediately: this is Yaman. The pakad literally means 'grip' - it is what 'catches' your ear and tells you which raga is playing.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=hJ9mR2bLk5w", "title": "Yaman Pakad Phrases on Bansuri", "channel": "Bansuri Guru", "duration": "8:15", "note": "Demonstrates each signature phrase slowly, then at performance speed." }
       ],
       "questions": [
         {
@@ -168,7 +172,8 @@
       "content": [
         "In the Indian tradition, every raga belongs to a specific time of day. This is not arbitrary - the association comes from centuries of observation about when each raga's mood resonates most deeply.",
         "Yaman is an evening raga, traditionally performed in the first prahar of the night (roughly 6 PM to 9 PM). Its mood (rasa) is devotional, serene, romantic, and uplifting. The tivra Ma gives it a sense of aspiration and gentle longing. It is associated with the early monsoon and cool evenings.",
-        "Imagine a quiet evening, the day's work done, the sky turning orange and purple. That feeling of peaceful reflection mixed with gentle hope - that is Yaman's heart. While concert schedules mean ragas are not always performed at their prescribed time, understanding the time association helps you feel the raga's intended mood."
+        "Imagine a quiet evening, the day's work done, the sky turning orange and purple. That feeling of peaceful reflection mixed with gentle hope - that is Yaman's heart. While concert schedules mean ragas are not always performed at their prescribed time, understanding the time association helps you feel the raga's intended mood.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=5SBz3cGS7OE", "title": "Raga Yaman - Pt. Hariprasad Chaurasia", "channel": "Hariprasad Chaurasia", "duration": "28:14", "note": "A master performance capturing Yaman's serene evening mood." }
       ],
       "questions": [
         {

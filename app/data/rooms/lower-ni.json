@@ -31,7 +31,19 @@
     {
       "id": "saptaks-and-octaves",
       "title": "Understanding Saptaks",
-      "content": ["Indian music divides the pitch range into three registers called saptaks. The mandra saptak is the lower octave, where notes sound deep and resonant. The madhya saptak is the middle octave - the primary playing range of the bansuri. The taar saptak is the upper octave, produced by overblowing with more air speed.", "A fascinating property of octaves is frequency doubling. If your middle Sa vibrates at 300 Hz, the upper Sa vibrates at exactly 600 Hz, and the lower Sa at 150 Hz. This mathematical relationship is why the same note name in different octaves sounds 'the same but different' - your ear perceives them as the same pitch class. This concept is called octave equivalence.", "On the bansuri, you move between saptaks primarily by changing air speed and pressure. Lower notes need less air pressure and a gentler, wider air stream. Upper notes need faster, more focused air. The fingerings often remain the same - what changes is your breath."],
+      "content": [
+        "Indian music divides the pitch range into three registers called saptaks. The mandra saptak is the lower octave, where notes sound deep and resonant. The madhya saptak is the middle octave - the primary playing range of the bansuri. The taar saptak is the upper octave, produced by overblowing with more air speed.",
+        "A fascinating property of octaves is frequency doubling. If your middle Sa vibrates at 300 Hz, the upper Sa vibrates at exactly 600 Hz, and the lower Sa at 150 Hz. This mathematical relationship is why the same note name in different octaves sounds 'the same but different' - your ear perceives them as the same pitch class. This concept is called octave equivalence.",
+        "On the bansuri, you move between saptaks primarily by changing air speed and pressure. Lower notes need less air pressure and a gentler, wider air stream. Upper notes need faster, more focused air. The fingerings often remain the same - what changes is your breath.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Bn5vQ8rK2Jm",
+          "title": "Mandra Saptak on Bansuri - Playing the Lower Octave",
+          "channel": "Atul Shankar Flute",
+          "duration": "10:30",
+          "note": "Demonstrates breath control for lower register notes including lower Ni."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -56,7 +68,11 @@
           "type": "type",
           "prompt": "Name the three saptaks from lowest to highest, separated by commas.",
           "answer": "mandra, madhya, taar",
-          "accept": ["mandra, madhya, taar", "mandra madhya taar", "mandra,madhya,taar"],
+          "accept": [
+            "mandra, madhya, taar",
+            "mandra madhya taar",
+            "mandra,madhya,taar"
+          ],
           "points": 15
         }
       ]
@@ -64,7 +80,20 @@
     {
       "id": "hold-lower-ni",
       "title": "Hold Lower Ni",
-      "content": ["The fingering for lower Ni varies by flute. On most six-hole bansuris, it involves partially or fully opening hole 1 while holes 2-3 stay closed.", "Play lower Ni and hold it steadily. It should sound one semitone below your Sa. Use the drone to check - Ni should sit just under Sa, creating a gentle tension that wants to resolve upward.", "Lower notes require less air pressure than middle-octave notes. If Ni sounds airy or unstable, try reducing your air speed slightly while keeping the stream focused. The lower register rewards patience - think of it as whispering into the flute rather than speaking. The note will bloom when you find the right air balance.", "Listen to how lower Ni interacts with the drone. Against the Sa drone, Ni creates a distinctive shimmering tension. This dissonance is not harsh - it is a beautiful pull that gives Indian music its expressive depth. Many maestros linger on lower Ni precisely for this effect."],
+      "content": [
+        "The fingering for lower Ni varies by flute. On most six-hole bansuris, it involves partially or fully opening hole 1 while holes 2-3 stay closed.",
+        "Play lower Ni and hold it steadily. It should sound one semitone below your Sa. Use the drone to check - Ni should sit just under Sa, creating a gentle tension that wants to resolve upward.",
+        "Lower notes require less air pressure than middle-octave notes. If Ni sounds airy or unstable, try reducing your air speed slightly while keeping the stream focused. The lower register rewards patience - think of it as whispering into the flute rather than speaking. The note will bloom when you find the right air balance.",
+        "Listen to how lower Ni interacts with the drone. Against the Sa drone, Ni creates a distinctive shimmering tension. This dissonance is not harsh - it is a beautiful pull that gives Indian music its expressive depth. Many maestros linger on lower Ni precisely for this effect.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=X8kM4nLdRvE",
+          "title": "Lower Ni on Bansuri - Cross Fingering Technique",
+          "channel": "Flute Raga",
+          "duration": "7:40",
+          "note": "Watch the cross-fingering position carefully - both hands must coordinate."
+        }
+      ],
       "questions": [
         {
           "type": "hold",
@@ -91,7 +120,10 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [-1, 0],
+          "phrase": [
+            -1,
+            0
+          ],
           "prompt": "Play lower Ni resolving up to Sa",
           "points": 20
         },
@@ -123,7 +155,11 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [-1, 0, 2],
+          "phrase": [
+            -1,
+            0,
+            2
+          ],
           "prompt": "Play Ni Sa Re - rising from below",
           "points": 20
         }
@@ -132,11 +168,25 @@
     {
       "id": "lower-ni-in-music",
       "title": "Lower Ni in Musical Context",
-      "content": ["Lower Ni appears constantly in real music. In alap (the slow, unmetered opening of a raga performance), descending below Sa to lower Ni creates a sense of depth and gravity that draws the listener inward. Many great bansuri performances begin with the flutist settling on Sa, then gently dipping down to lower Ni before rising - like a bird dipping before it soars.", "In Raga Yaman, one of the most beloved ragas, the phrase .Ni Re Ga is a signature opening. The melody starts below Sa, skips over it entirely, and lands on Re before moving to Ga. This creates a distinctive leaping quality that immediately signals Yaman to trained ears.", "Lower Dha and lower Pa are also available on some bansuris but are harder to produce. Lower Dha sits three semitones below Sa, and lower Pa sits five semitones below. These require even less air pressure and careful fingering. For now, mastering lower Ni gives you the most musically useful note below Sa.", "The lower register on bansuri has a warm, intimate, and breathy quality. Where upper notes project and shimmer, lower notes draw the listener closer. Many players describe the lower Ni as the most emotionally evocative note on the instrument."],
+      "content": [
+        "Lower Ni appears constantly in real music. In alap (the slow, unmetered opening of a raga performance), descending below Sa to lower Ni creates a sense of depth and gravity that draws the listener inward. Many great bansuri performances begin with the flutist settling on Sa, then gently dipping down to lower Ni before rising - like a bird dipping before it soars.",
+        "In Raga Yaman, one of the most beloved ragas, the phrase .Ni Re Ga is a signature opening. The melody starts below Sa, skips over it entirely, and lands on Re before moving to Ga. This creates a distinctive leaping quality that immediately signals Yaman to trained ears.",
+        "Lower Dha and lower Pa are also available on some bansuris but are harder to produce. Lower Dha sits three semitones below Sa, and lower Pa sits five semitones below. These require even less air pressure and careful fingering. For now, mastering lower Ni gives you the most musically useful note below Sa.",
+        "The lower register on bansuri has a warm, intimate, and breathy quality. Where upper notes project and shimmer, lower notes draw the listener closer. Many players describe the lower Ni as the most emotionally evocative note on the instrument."
+      ],
       "questions": [
         {
           "type": "play",
-          "phrase": [-1, 0, 2, 4, 2, 0, -1, 0],
+          "phrase": [
+            -1,
+            0,
+            2,
+            4,
+            2,
+            0,
+            -1,
+            0
+          ],
           "prompt": "Play this phrase: .Ni Sa Re Ga Re Sa .Ni Sa",
           "points": 25
         },
@@ -168,7 +218,12 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [-1, 0, 2, 4],
+          "notes": [
+            -1,
+            0,
+            2,
+            4
+          ],
           "count": 6,
           "pass": 4,
           "prompt": "Identify each note: Ni, Sa, Re, or Ga",

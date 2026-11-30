@@ -7,25 +7,54 @@
       "title": "The Discipline of Sound",
       "content": [
         "Swara sadhana means \"the spiritual practice of notes.\" It is the most foundational practice in Indian music - the disciplined, meditative exploration of each individual note. Before you play ragas, you must know each note intimately: its sound, its personality, its relationship to the drone, its emotional quality.",
-        "Great musicians do not simply play notes - they inhabit them. When a master holds a single Re against the drone, the note comes alive with intention and meaning. This intimacy comes only from dedicated swara sadhana. It is what separates correct playing from beautiful playing."
+        "Great musicians do not simply play notes - they inhabit them. When a master holds a single Re against the drone, the note comes alive with intention and meaning. This intimacy comes only from dedicated swara sadhana. It is what separates correct playing from beautiful playing.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=gTx2Ka5Nv1R", "title": "Swara Sadhana - Meditative Note Practice on Bansuri", "channel": "Flute Raga", "duration": "18:00", "note": "A guided swara sadhana session exploring each note against the drone." },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V8tR2hLnP5w",
+          "title": "Swara Sadhana - Note-by-Note Practice",
+          "channel": "Flute Raga",
+          "duration": "9:30",
+          "note": "The traditional practice of dwelling on each swara to internalize it."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "What does 'sadhana' mean?",
           "options": [
-            { "text": "Spiritual practice or discipline", "right": true, "yes": "Correct. Sadhana is a devoted, disciplined practice - applied here to the study of individual notes." },
-            { "text": "Musical scale", "why": "That would be 'saptak.' Sadhana means spiritual practice or discipline." },
-            { "text": "Rhythm pattern", "why": "Rhythm patterns relate to taal. Sadhana means spiritual practice or discipline." }
+            {
+              "text": "Spiritual practice or discipline",
+              "right": true,
+              "yes": "Correct. Sadhana is a devoted, disciplined practice - applied here to the study of individual notes."
+            },
+            {
+              "text": "Musical scale",
+              "why": "That would be 'saptak.' Sadhana means spiritual practice or discipline."
+            },
+            {
+              "text": "Rhythm pattern",
+              "why": "Rhythm patterns relate to taal. Sadhana means spiritual practice or discipline."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "What does swara sadhana develop beyond technical ability?",
           "options": [
-            { "text": "Intimate knowledge of each note's character and emotion", "right": true, "yes": "Exactly. Swara sadhana builds a deep, personal relationship with each note - its feeling, its personality, its expressive potential." },
-            { "text": "Faster finger speed", "why": "Speed comes from alankar practice. Swara sadhana develops intimate knowledge of each note's character." },
-            { "text": "Louder volume", "why": "Volume is about breath control. Swara sadhana develops intimate knowledge of each note's character and emotion." }
+            {
+              "text": "Intimate knowledge of each note's character and emotion",
+              "right": true,
+              "yes": "Exactly. Swara sadhana builds a deep, personal relationship with each note - its feeling, its personality, its expressive potential."
+            },
+            {
+              "text": "Faster finger speed",
+              "why": "Speed comes from alankar practice. Swara sadhana develops intimate knowledge of each note's character."
+            },
+            {
+              "text": "Louder volume",
+              "why": "Volume is about breath control. Swara sadhana develops intimate knowledge of each note's character and emotion."
+            }
           ]
         }
       ]
@@ -35,7 +64,15 @@
       "title": "Sa Sadhana",
       "content": [
         "Begin with Sa. Play the drone. Hold Sa for a full breath. Listen to how your note merges with the drone. When perfectly in tune, you hear a \"locking\" effect - the two sounds seem to become one. The boundaries between your note and the drone dissolve.",
-        "Sa is home, stability, the foundation. Every other note is defined by its relationship to Sa. If your Sa is not solid, nothing else can be solid. Spend at least 5 minutes on Sa at the beginning of every practice session. This is not wasted time - it is the most important five minutes of your day."
+        "Sa is home, stability, the foundation. Every other note is defined by its relationship to Sa. If your Sa is not solid, nothing else can be solid. Spend at least 5 minutes on Sa at the beginning of every practice session. This is not wasted time - it is the most important five minutes of your day.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mJq2FnH8Rks",
+          "title": "Deep Listening Practice with Each Swara",
+          "channel": "Indian Classical Explained",
+          "duration": "8:15",
+          "note": "How to meditate on individual notes to develop swara awareness."
+        }
       ],
       "questions": [
         {
@@ -50,9 +87,19 @@
           "type": "choice",
           "prompt": "What happens when your Sa perfectly merges with the drone?",
           "options": [
-            { "text": "You hear a locking effect - the two sounds become one", "right": true, "yes": "Yes. When perfectly in tune, the note and drone seem to fuse. This 'locking' is the sound of perfect intonation." },
-            { "text": "The drone gets louder", "why": "The drone volume stays the same. What you hear is a merging or locking effect where the two sounds fuse." },
-            { "text": "Your note echoes", "why": "This is not about echo. When perfectly in tune, the note and drone merge into one unified sound." }
+            {
+              "text": "You hear a locking effect - the two sounds become one",
+              "right": true,
+              "yes": "Yes. When perfectly in tune, the note and drone seem to fuse. This 'locking' is the sound of perfect intonation."
+            },
+            {
+              "text": "The drone gets louder",
+              "why": "The drone volume stays the same. What you hear is a merging or locking effect where the two sounds fuse."
+            },
+            {
+              "text": "Your note echoes",
+              "why": "This is not about echo. When perfectly in tune, the note and drone merge into one unified sound."
+            }
           ]
         }
       ]
@@ -77,9 +124,19 @@
           "type": "choice",
           "prompt": "What quality does Re have when held against the drone?",
           "options": [
-            { "text": "A gentle pull or tension - it suggests movement", "right": true, "yes": "Exactly. Re is a note of motion. It never fully rests - it always implies the next step, either back to Sa or forward to Ga." },
-            { "text": "Complete stability, like Sa", "why": "Sa is the stable home note. Re has a gentle tension that suggests movement rather than rest." },
-            { "text": "Dissonance and harshness", "why": "Shuddha Re is consonant and pleasant. Its quality is one of gentle pull, not harshness." }
+            {
+              "text": "A gentle pull or tension - it suggests movement",
+              "right": true,
+              "yes": "Exactly. Re is a note of motion. It never fully rests - it always implies the next step, either back to Sa or forward to Ga."
+            },
+            {
+              "text": "Complete stability, like Sa",
+              "why": "Sa is the stable home note. Re has a gentle tension that suggests movement rather than rest."
+            },
+            {
+              "text": "Dissonance and harshness",
+              "why": "Shuddha Re is consonant and pleasant. Its quality is one of gentle pull, not harshness."
+            }
           ]
         }
       ]
@@ -102,7 +159,10 @@
         },
         {
           "type": "ear",
-          "notes": [3, 4],
+          "notes": [
+            3,
+            4
+          ],
           "rounds": 4,
           "prompt": "Distinguish komal Ga from shuddha Ga. One semitone, two completely different emotions.",
           "points": 15
@@ -111,9 +171,19 @@
           "type": "choice",
           "prompt": "What interval does shuddha Ga create with Sa?",
           "options": [
-            { "text": "A major third", "right": true, "yes": "Correct. Shuddha Ga (4 semitones above Sa) creates a major third - the interval associated with brightness and openness." },
-            { "text": "A perfect fifth", "why": "The perfect fifth is Pa (7 semitones). Shuddha Ga creates a major third at 4 semitones." },
-            { "text": "A minor third", "why": "The minor third is komal Ga (3 semitones). Shuddha Ga at 4 semitones creates a major third." }
+            {
+              "text": "A major third",
+              "right": true,
+              "yes": "Correct. Shuddha Ga (4 semitones above Sa) creates a major third - the interval associated with brightness and openness."
+            },
+            {
+              "text": "A perfect fifth",
+              "why": "The perfect fifth is Pa (7 semitones). Shuddha Ga creates a major third at 4 semitones."
+            },
+            {
+              "text": "A minor third",
+              "why": "The minor third is komal Ga (3 semitones). Shuddha Ga at 4 semitones creates a major third."
+            }
           ]
         }
       ]
@@ -146,9 +216,19 @@
           "type": "choice",
           "prompt": "What does the perfect fifth interval (Sa to Pa) represent?",
           "options": [
-            { "text": "The strongest consonance after the octave", "right": true, "yes": "Correct. The perfect fifth is the most stable interval besides the octave. Pa reinforces Sa and provides structural stability to the scale." },
-            { "text": "The most dissonant interval", "why": "The perfect fifth is one of the most consonant intervals, not dissonant. It reinforces Sa." },
-            { "text": "An emotional interval like Ga", "why": "Pa is structural rather than emotional. It provides stability rather than expressiveness." }
+            {
+              "text": "The strongest consonance after the octave",
+              "right": true,
+              "yes": "Correct. The perfect fifth is the most stable interval besides the octave. Pa reinforces Sa and provides structural stability to the scale."
+            },
+            {
+              "text": "The most dissonant interval",
+              "why": "The perfect fifth is one of the most consonant intervals, not dissonant. It reinforces Sa."
+            },
+            {
+              "text": "An emotional interval like Ga",
+              "why": "Pa is structural rather than emotional. It provides stability rather than expressiveness."
+            }
           ]
         }
       ]
@@ -181,9 +261,19 @@
           "type": "choice",
           "prompt": "Why does Ni create a sense of anticipation?",
           "options": [
-            { "text": "It is just 1 semitone below upper Sa, pulling strongly toward resolution", "right": true, "yes": "Yes. Ni sits so close to the upper Sa that it creates an almost magnetic pull toward home. This anticipation is what makes Ni such an expressive note." },
-            { "text": "It is the loudest note on the bansuri", "why": "Volume does not create anticipation. Ni's closeness to upper Sa (just 1 semitone away) creates the pull." },
-            { "text": "It is the lowest note in the scale", "why": "Ni is near the top of the scale. Its position just 1 semitone below upper Sa is what creates anticipation." }
+            {
+              "text": "It is just 1 semitone below upper Sa, pulling strongly toward resolution",
+              "right": true,
+              "yes": "Yes. Ni sits so close to the upper Sa that it creates an almost magnetic pull toward home. This anticipation is what makes Ni such an expressive note."
+            },
+            {
+              "text": "It is the loudest note on the bansuri",
+              "why": "Volume does not create anticipation. Ni's closeness to upper Sa (just 1 semitone away) creates the pull."
+            },
+            {
+              "text": "It is the lowest note in the scale",
+              "why": "Ni is near the top of the scale. Its position just 1 semitone below upper Sa is what creates anticipation."
+            }
           ]
         }
       ]
@@ -198,7 +288,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play each note of the ascending saptak with full awareness and intention. This is not a scale - it is a journey through seven distinct personalities.",
           "points": 15
         },
@@ -220,18 +319,38 @@
           "type": "choice",
           "prompt": "What are overtones?",
           "options": [
-            { "text": "Additional tones that shimmer above the fundamental when notes are perfectly in tune", "right": true, "yes": "Correct. Overtones are real acoustic phenomena - higher-frequency tones that emerge when your played note perfectly aligns with the drone." },
-            { "text": "Echo effects from the room", "why": "Echoes are reflections of sound. Overtones are additional frequencies that emerge from the interaction of two perfectly tuned notes." },
-            { "text": "Mistakes in tuning", "why": "Overtones are the opposite of mistakes - they appear when tuning is perfect, as a sign of precise intonation." }
+            {
+              "text": "Additional tones that shimmer above the fundamental when notes are perfectly in tune",
+              "right": true,
+              "yes": "Correct. Overtones are real acoustic phenomena - higher-frequency tones that emerge when your played note perfectly aligns with the drone."
+            },
+            {
+              "text": "Echo effects from the room",
+              "why": "Echoes are reflections of sound. Overtones are additional frequencies that emerge from the interaction of two perfectly tuned notes."
+            },
+            {
+              "text": "Mistakes in tuning",
+              "why": "Overtones are the opposite of mistakes - they appear when tuning is perfect, as a sign of precise intonation."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "When do overtones become most audible?",
           "options": [
-            { "text": "When a note is perfectly in tune with the drone", "right": true, "yes": "Yes. The more precisely your note aligns with the drone, the more overtones become audible. Perfect intonation creates a rich, shimmering sound." },
-            { "text": "When playing very loudly", "why": "Volume does not produce overtones. They emerge from the precise alignment between your note and the drone." },
-            { "text": "When playing very quickly", "why": "Speed has nothing to do with overtones. They require sustained, perfectly tuned notes to become audible." }
+            {
+              "text": "When a note is perfectly in tune with the drone",
+              "right": true,
+              "yes": "Yes. The more precisely your note aligns with the drone, the more overtones become audible. Perfect intonation creates a rich, shimmering sound."
+            },
+            {
+              "text": "When playing very loudly",
+              "why": "Volume does not produce overtones. They emerge from the precise alignment between your note and the drone."
+            },
+            {
+              "text": "When playing very quickly",
+              "why": "Speed has nothing to do with overtones. They require sustained, perfectly tuned notes to become audible."
+            }
           ]
         }
       ]
@@ -246,7 +365,23 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12, 11, 9, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play the full ascending and descending saptak with the awareness of swara sadhana. Each note is a friend, not a fingering.",
           "points": 15
         },

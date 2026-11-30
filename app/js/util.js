@@ -27,6 +27,41 @@ function append(el, children) {
 
 export function clear(el) { while (el.firstChild) el.removeChild(el.firstChild); return el; }
 
+export function richText(str) {
+  const frag = document.createDocumentFragment();
+  const blocks = String(str).split(/\n{2,}/);
+  for (const block of blocks) {
+    const trimmed = block.trim();
+    if (!trimmed) continue;
+    const lines = trimmed.split("\n");
+    const isList = lines.every(l => /^[-*]\s|^\d+\.\s/.test(l.trim()));
+    if (isList) {
+      const ordered = /^\d+\.\s/.test(lines[0].trim());
+      const tag = ordered ? "ol" : "ul";
+      const items = lines.map(l => h("li", null, ...inlineNodes(l.replace(/^[-*]\s+|^\d+\.\s+/, ""))));
+      frag.appendChild(h(tag, null, items));
+    } else {
+      frag.appendChild(h("p", null, ...inlineNodes(trimmed.replace(/\n/g, " "))));
+    }
+  }
+  return frag;
+}
+
+export function inlineNodes(text) {
+  const out = [];
+  const re = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+  let last = 0, m;
+  while ((m = re.exec(text)) !== null) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    if (m[1] !== undefined) out.push(h("strong", null, m[1]));
+    else if (m[2] !== undefined) out.push(h("code", null, m[2]));
+    else out.push(h("a", { href: m[4], target: "_blank", rel: "noopener noreferrer" }, m[3]));
+    last = re.lastIndex;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
+
 const SVG_NS = "http://www.w3.org/2000/svg";
 const ICONS = {
   today: "M3 10h18M7 3v4M17 3v4M5 6h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z",
@@ -60,6 +95,9 @@ const ICONS = {
   read: "M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z",
   lock: "M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4",
   x: "M6 6l12 12M18 6L6 18",
+  video: "M23 7l-7 5 7 5zM3 5h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z",
+  image: "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM21 15l-5-5L5 21",
+  external: "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3",
 };
 export const ICON_PATHS = ICONS;
 export function icon(name, label) {

@@ -1,4 +1,5 @@
-import { h, icon } from "../util.js";
+import { h, icon, richText, inlineNodes } from "../util.js";
+import { renderMedia } from "./media.js";
 import { startRoom, markTaskDone, saveAnswer, addTime, finishRoom, roomProgress, scheduleRoomReviews } from "./state.js";
 import { renderQuestion } from "./questions.js";
 import { renderHints } from "./hints.js";
@@ -120,10 +121,10 @@ export function roomPlayer(room, opts) {
     if (task.content) {
       const paragraphs = (Array.isArray(task.content) ? task.content : [task.content]);
       paragraphs.forEach(p => {
-        if (typeof p === "string") taskContent.appendChild(h("p", null, p));
-        else if (p.type === "note") taskContent.appendChild(h("div", { class: "room-note" }, p.text));
-        else if (p.type === "list") taskContent.appendChild(h("ul", null, p.items.map(li => h("li", null, li))));
-        else if (p.type === "image") taskContent.appendChild(h("img", { src: p.src, alt: p.alt || "", class: "room-img" }));
+        if (typeof p === "string") taskContent.appendChild(richText(p));
+        else if (p.type === "note") taskContent.appendChild(h("div", { class: "room-note" }, richText(p.text)));
+        else if (p.type === "list") taskContent.appendChild(h("ul", null, p.items.map(li => h("li", null, ...inlineNodes(li)))));
+        else if (p.type === "video" || p.type === "image" || p.type === "diagram") taskContent.appendChild(renderMedia(p));
       });
     }
 

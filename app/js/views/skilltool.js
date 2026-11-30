@@ -69,7 +69,7 @@ const MAKE = {
     return typeof ret === "function" ? ret : null;
   },
   async quiz(host) {
-    const [{ mountBench }, { recordEar }] = await Promise.all([import("../bench/bench.js"), import("./session.js")]);
+    const [{ mountBench }, { recordEar }] = await Promise.all([import("../bench/bench.js"), import("../session-utils.js")]);
     const box = h("div");
     host.append(box);
     const bench = mountBench(box, { compact: true, heading: false, flute: false, tabs: ["ear"], tab: "ear", onEar: recordEar });

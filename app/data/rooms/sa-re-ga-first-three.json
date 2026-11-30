@@ -3,23 +3,43 @@
   "title": "Sa Re Ga - Your First Three Notes",
   "description": "Open your first finger holes, hear the intervals, and play a short phrase with three notes.",
   "difficulty": "easy",
-  "skills": ["notes", "ear", "melody"],
+  "skills": [
+    "notes",
+    "ear",
+    "melody"
+  ],
   "minutes": 40,
   "order": 2,
-  "prerequisites": ["sa-the-home-note"],
+  "prerequisites": [
+    "sa-the-home-note"
+  ],
   "tasks": [
     {
       "id": "t1-intervals",
       "title": "Meet Re and Ga",
       "content": [
         "Re (Rishabh) is the second note - lift your bottom finger to play it. Ga (Gandhar) is the third - lift two bottom fingers.",
-        { "type": "list", "items": [
-          "Sa (all holes closed) - the home note",
-          "Re (lift bottom finger) - a calm, gentle step up",
-          "Ga (lift two bottom fingers) - bright and cheerful"
-        ] },
-        { "type": "note", "text": "Lift fingers cleanly and completely. A half-lifted finger makes a fuzzy, unclear note." },
-        "These three notes - Sa, Re, Ga - are the foundation of countless melodies in Indian music. Master them and everything else builds on top."
+        {
+          "type": "list",
+          "items": [
+            "Sa (all holes closed) - the home note",
+            "Re (lift bottom finger) - a calm, gentle step up",
+            "Ga (lift two bottom fingers) - bright and cheerful"
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Lift fingers cleanly and completely. A half-lifted finger makes a fuzzy, unclear note."
+        },
+        "These three notes - Sa, Re, Ga - are the foundation of countless melodies in Indian music. Master them and everything else builds on top.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mH7pLn4R0Wk",
+          "title": "Sa Re Ga - First Three Notes on Bansuri",
+          "channel": "Indian Flute Lessons",
+          "duration": "9:40",
+          "note": "Demonstrates clean finger lifting for Sa, Re, and Ga."
+        }
       ],
       "questions": [
         {
@@ -27,9 +47,21 @@
           "type": "choice",
           "prompt": "Which finger do you lift first to go from Sa to Re?",
           "options": [
-            { "text": "The top finger (closest to the blowing hole)", "right": false, "why": "Notes go from bottom to top on a bansuri." },
-            { "text": "The bottom finger (farthest from the blowing hole)", "right": true, "yes": "Right! Bansuri notes go bottom-up." },
-            { "text": "Both bottom fingers at once", "right": false, "why": "That would give you Ga, not Re." }
+            {
+              "text": "The top finger (closest to the blowing hole)",
+              "right": false,
+              "why": "Notes go from bottom to top on a bansuri."
+            },
+            {
+              "text": "The bottom finger (farthest from the blowing hole)",
+              "right": true,
+              "yes": "Right! Bansuri notes go bottom-up."
+            },
+            {
+              "text": "Both bottom fingers at once",
+              "right": false,
+              "why": "That would give you Ga, not Re."
+            }
           ],
           "points": 10
         },
@@ -40,14 +72,24 @@
           "points": 0
         }
       ],
-      "hints": ["On the bansuri, notes ascend by lifting fingers from the bottom of the flute upward."]
+      "hints": [
+        "On the bansuri, notes ascend by lifting fingers from the bottom of the flute upward."
+      ]
     },
     {
       "id": "t2-fingering-quiz",
       "title": "Fingering quiz",
       "content": [
         "Before you pick up the flute, let's make sure you know exactly which holes to open for each note.",
-        "On a six-hole bansuri, the holes are numbered 1 (closest to the blowing hole) through 6 (farthest)."
+        "On a six-hole bansuri, the holes are numbered 1 (closest to the blowing hole) through 6 (farthest).",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mQ8pLa4vFNs",
+          "title": "Sa Re Ga - First Three Notes on Bansuri",
+          "channel": "Indian Flute Lessons",
+          "duration": "9:18",
+          "note": "Watch the finger lifts for Re and Ga - smooth, not jerky."
+        }
       ],
       "questions": [
         {
@@ -55,9 +97,21 @@
           "type": "choice",
           "prompt": "To play Sa, how many finger holes should be closed?",
           "options": [
-            { "text": "All six holes closed", "right": true, "yes": "Correct! Sa is all holes closed - the lowest note in the middle octave." },
-            { "text": "Five holes closed, one open", "right": false, "why": "Opening one hole gives you Re, not Sa." },
-            { "text": "No holes closed", "right": false, "why": "All holes open gives you a much higher note." }
+            {
+              "text": "All six holes closed",
+              "right": true,
+              "yes": "Correct! Sa is all holes closed - the lowest note in the middle octave."
+            },
+            {
+              "text": "Five holes closed, one open",
+              "right": false,
+              "why": "Opening one hole gives you Re, not Sa."
+            },
+            {
+              "text": "No holes closed",
+              "right": false,
+              "why": "All holes open gives you a much higher note."
+            }
           ],
           "points": 10
         },
@@ -66,9 +120,21 @@
           "type": "choice",
           "prompt": "To play Re, which hole do you open?",
           "options": [
-            { "text": "Hole 1 (closest to blowing hole)", "right": false, "why": "Opening hole 1 would give you a higher note, not Re." },
-            { "text": "Hole 6 (farthest from blowing hole)", "right": true, "yes": "Right! Open the bottom hole for Re." },
-            { "text": "Holes 5 and 6", "right": false, "why": "Opening two bottom holes gives you Ga." }
+            {
+              "text": "Hole 1 (closest to blowing hole)",
+              "right": false,
+              "why": "Opening hole 1 would give you a higher note, not Re."
+            },
+            {
+              "text": "Hole 6 (farthest from blowing hole)",
+              "right": true,
+              "yes": "Right! Open the bottom hole for Re."
+            },
+            {
+              "text": "Holes 5 and 6",
+              "right": false,
+              "why": "Opening two bottom holes gives you Ga."
+            }
           ],
           "points": 10
         },
@@ -77,7 +143,11 @@
           "type": "type",
           "prompt": "How many finger holes do you open to play Ga? Type the number.",
           "answer": "2",
-          "accept": ["2", "two", "do"],
+          "accept": [
+            "2",
+            "two",
+            "do"
+          ],
           "points": 10,
           "yes": "Correct! Open holes 5 and 6 (the two bottom holes) for Ga.",
           "no": "Open the two bottom holes (5 and 6) for Ga."
@@ -100,7 +170,11 @@
           "id": "q1",
           "type": "ear",
           "prompt": "Identify the note you hear.",
-          "notes": [0, 2, 4],
+          "notes": [
+            0,
+            2,
+            4
+          ],
           "count": 7,
           "pass": 5,
           "points": 20
@@ -172,7 +246,11 @@
           "id": "q1",
           "type": "play",
           "prompt": "Play Sa Re Ga in order.",
-          "phrase": [0, 2, 4],
+          "phrase": [
+            0,
+            2,
+            4
+          ],
           "points": 20
         }
       ],
@@ -194,7 +272,11 @@
           "id": "q1",
           "type": "play",
           "prompt": "Play Ga Re Sa (descending).",
-          "phrase": [4, 2, 0],
+          "phrase": [
+            4,
+            2,
+            0
+          ],
           "points": 20
         }
       ],
@@ -210,14 +292,23 @@
       "content": [
         "Now combine both directions in one phrase: Sa Re Ga Re Sa.",
         "This is called an alankar - a melodic exercise pattern. Alankars build fluency the same way scales do in Western music.",
-        { "type": "note", "text": "Take your time at the top (Ga) before descending. Rushing the turn is the most common beginner mistake." }
+        {
+          "type": "note",
+          "text": "Take your time at the top (Ga) before descending. Rushing the turn is the most common beginner mistake."
+        }
       ],
       "questions": [
         {
           "id": "q1",
           "type": "play",
           "prompt": "Play Sa Re Ga Re Sa.",
-          "phrase": [0, 2, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            2,
+            0
+          ],
           "points": 20
         },
         {
@@ -225,7 +316,12 @@
           "type": "type",
           "prompt": "What is the name for a melodic exercise pattern in Indian music?",
           "answer": "alankar",
-          "accept": ["alankar", "alankaar", "alankaara", "alankara"],
+          "accept": [
+            "alankar",
+            "alankaar",
+            "alankaara",
+            "alankara"
+          ],
           "points": 10,
           "yes": "Correct! Alankars are the backbone of Indian music practice.",
           "no": "It's called an alankar - a melodic exercise pattern."
@@ -249,7 +345,14 @@
           "id": "q1",
           "type": "play",
           "prompt": "Play Sa Re Ga Ga Re Sa.",
-          "phrase": [0, 2, 4, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            4,
+            2,
+            0
+          ],
           "points": 20
         },
         {
@@ -257,10 +360,26 @@
           "type": "choice",
           "prompt": "Why does repeating Ga make the melody more musical?",
           "options": [
-            { "text": "It makes the phrase longer", "right": false, "why": "Length alone does not make something musical." },
-            { "text": "It creates emphasis and shape - the melody dwells on the high point", "right": true, "yes": "Exactly! Lingering on a note gives the phrase direction and emotion." },
-            { "text": "It is a rule you must always follow", "right": false, "why": "There are no such rules - it is a musical choice." },
-            { "text": "It is easier to play than other patterns", "right": false, "why": "Difficulty is not the reason - it is about musical expression." }
+            {
+              "text": "It makes the phrase longer",
+              "right": false,
+              "why": "Length alone does not make something musical."
+            },
+            {
+              "text": "It creates emphasis and shape - the melody dwells on the high point",
+              "right": true,
+              "yes": "Exactly! Lingering on a note gives the phrase direction and emotion."
+            },
+            {
+              "text": "It is a rule you must always follow",
+              "right": false,
+              "why": "There are no such rules - it is a musical choice."
+            },
+            {
+              "text": "It is easier to play than other patterns",
+              "right": false,
+              "why": "Difficulty is not the reason - it is about musical expression."
+            }
           ],
           "points": 10
         }
@@ -277,21 +396,34 @@
       "content": [
         "One last test. Play this five-note phrase from memory: Ga Re Sa Re Ga.",
         "This phrase starts and ends on Ga, with Sa as the low point in the middle. It is a common shape in Indian melodies - descending to the home note and rising back up.",
-        { "type": "note", "text": "If you can play this cleanly, you have solid command of your first three notes. Well done!" }
+        {
+          "type": "note",
+          "text": "If you can play this cleanly, you have solid command of your first three notes. Well done!"
+        }
       ],
       "questions": [
         {
           "id": "q1",
           "type": "play",
           "prompt": "Play Ga Re Sa Re Ga.",
-          "phrase": [4, 2, 0, 2, 4],
+          "phrase": [
+            4,
+            2,
+            0,
+            2,
+            4
+          ],
           "points": 20
         },
         {
           "id": "q2",
           "type": "ear",
           "prompt": "Final ear check: identify these notes.",
-          "notes": [0, 2, 4],
+          "notes": [
+            0,
+            2,
+            4
+          ],
           "count": 7,
           "pass": 5,
           "points": 20

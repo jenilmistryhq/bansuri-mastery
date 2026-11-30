@@ -5,7 +5,17 @@
     {
       "id": "bansuri-sizes",
       "title": "Bansuri Sizes and Keys",
-      "content": "The bansuri comes in many sizes. Each size has a different Sa:\n\n- A small flute (around 13-14 inches) has Sa near E or F\n- A medium flute (around 18-20 inches) has Sa near C or D\n- A large bass flute (around 24+ inches) has Sa near A or Bb\n\nWhen musicians say 'E-scale bansuri', they mean a flute whose Sa sounds at the pitch E. The fingering is always the same across every size - only the sounding pitch changes.",
+      "content": [
+        "The bansuri comes in many sizes. Each size has a different Sa:\n\n- A small flute (around 13-14 inches) has Sa near E or F\n- A medium flute (around 18-20 inches) has Sa near C or D\n- A large bass flute (around 24+ inches) has Sa near A or Bb\n\nWhen musicians say 'E-scale bansuri', they mean a flute whose Sa sounds at the pitch E. The fingering is always the same across every size - only the sounding pitch changes.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=q4nHb7FwREs",
+          "title": "Understanding Keys and Transposition for Bansuri",
+          "channel": "Flute Raga",
+          "duration": "8:30",
+          "note": "How different flute sizes correspond to different keys."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,7 +41,20 @@
     {
       "id": "length-and-pitch",
       "title": "How Length Determines Pitch",
-      "content": ["The physics is simple: a longer tube holds a longer column of vibrating air. Longer columns vibrate more slowly, producing a lower pitch.", "Doubling the length drops the pitch by one octave. That is why a bass bansuri in A (about 27 inches) is roughly twice the length of a small flute in A (about 13 inches).", "The hole positions also scale with the length. That is why the finger stretch on a large bansuri can be demanding - the holes are farther apart. A bass C flute may require spreading your fingers 2-3 centimetres wider than a G flute, which is why hand size matters when choosing your instrument.", "Most students start on a medium flute (C or D scale, 18-20 inches) because the stretch is comfortable and the pitch sits in a singing range."],
+      "content": [
+        "The physics is simple: a longer tube holds a longer column of vibrating air. Longer columns vibrate more slowly, producing a lower pitch.",
+        "Doubling the length drops the pitch by one octave. That is why a bass bansuri in A (about 27 inches) is roughly twice the length of a small flute in A (about 13 inches).",
+        "The hole positions also scale with the length. That is why the finger stretch on a large bansuri can be demanding - the holes are farther apart. A bass C flute may require spreading your fingers 2-3 centimetres wider than a G flute, which is why hand size matters when choosing your instrument.",
+        "Most students start on a medium flute (C or D scale, 18-20 inches) because the stretch is comfortable and the pitch sits in a singing range.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Fn8vJrP2kTQ",
+          "title": "Playing with Other Instruments - Matching Sa",
+          "channel": "Indian Flute Lessons",
+          "duration": "7:15",
+          "note": "How to find and match your Sa when playing with accompanists."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -76,7 +99,12 @@
     {
       "id": "sargam-advantage",
       "title": "The Sargam Advantage",
-      "content": ["The sargam system is pitch-relative: Sa is always Sa, whether it sounds at C, D, E, or any other pitch.", "This means: the same fingering produces Sa Re Ga on every flute. A raga learned on one flute works on every other flute. You do not need to 'transpose' in your head the way a Western musician does.", "A Western flutist switching from C to Bb must rethink every note name. A bansuri player just picks up the other flute and plays - Sa is still Sa.", "This is why Indian musicians rarely think in terms of C, D, E. They think Sa, Re, Ga - and the flute handles the rest. It is one of the great advantages of the relative pitch system."],
+      "content": [
+        "The sargam system is pitch-relative: Sa is always Sa, whether it sounds at C, D, E, or any other pitch.",
+        "This means: the same fingering produces Sa Re Ga on every flute. A raga learned on one flute works on every other flute. You do not need to 'transpose' in your head the way a Western musician does.",
+        "A Western flutist switching from C to Bb must rethink every note name. A bansuri player just picks up the other flute and plays - Sa is still Sa.",
+        "This is why Indian musicians rarely think in terms of C, D, E. They think Sa, Re, Ga - and the flute handles the rest. It is one of the great advantages of the relative pitch system."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -102,7 +130,12 @@
     {
       "id": "match-sa-drone",
       "title": "Match Your Sa",
-      "content": ["Whatever flute you play, the first step is always the same: match your Sa to the drone.", "Play Sa and listen to how it blends with the drone. When the two are perfectly in tune, you hear a smooth, steady tone with no wavering. When they are slightly off, you hear a pulsing or beating effect.", "This beating is caused by the two frequencies being close but not identical. The closer they are, the slower the beating - when it disappears, you are locked in.", "Adjust your embouchure (lip position) and air angle until Sa locks in with the drone. This skill of matching pitch to a reference is fundamental to playing in any key."],
+      "content": [
+        "Whatever flute you play, the first step is always the same: match your Sa to the drone.",
+        "Play Sa and listen to how it blends with the drone. When the two are perfectly in tune, you hear a smooth, steady tone with no wavering. When they are slightly off, you hear a pulsing or beating effect.",
+        "This beating is caused by the two frequencies being close but not identical. The closer they are, the slower the beating - when it disappears, you are locked in.",
+        "Adjust your embouchure (lip position) and air angle until Sa locks in with the drone. This skill of matching pitch to a reference is fundamental to playing in any key."
+      ],
       "questions": [
         {
           "type": "hold",
@@ -132,7 +165,12 @@
     {
       "id": "building-a-collection",
       "title": "Building a Bansuri Collection",
-      "content": ["Serious bansuri players typically own multiple flutes in different keys. Each key brings a different character and suits different musical situations.", "The essential collection: E natural (medium size, the most common concert pitch - good all-round flute), G natural (smaller, brighter, good for sweet ragas like Bhupali), D natural (longer, deeper, more resonant, good for meditative ragas), and C natural (bass - very long, deep and powerful, requires strong breath and wide finger stretch).", "When choosing which flute to play a raga on, consider: the raga's mood (dark ragas suit lower-pitched flutes, bright ragas suit higher ones), the audience and venue size (larger venues need the projection of longer flutes), the tanpura pitch (your Sa must match the tanpura), and your personal voice (some players gravitate toward specific keys).", "You do not need every key at once. Start with one good medium flute, then add others as your interests and abilities grow. Many players eventually settle on 2-3 favourites that become their primary instruments."],
+      "content": [
+        "Serious bansuri players typically own multiple flutes in different keys. Each key brings a different character and suits different musical situations.",
+        "The essential collection: E natural (medium size, the most common concert pitch - good all-round flute), G natural (smaller, brighter, good for sweet ragas like Bhupali), D natural (longer, deeper, more resonant, good for meditative ragas), and C natural (bass - very long, deep and powerful, requires strong breath and wide finger stretch).",
+        "When choosing which flute to play a raga on, consider: the raga's mood (dark ragas suit lower-pitched flutes, bright ragas suit higher ones), the audience and venue size (larger venues need the projection of longer flutes), the tanpura pitch (your Sa must match the tanpura), and your personal voice (some players gravitate toward specific keys).",
+        "You do not need every key at once. Start with one good medium flute, then add others as your interests and abilities grow. Many players eventually settle on 2-3 favourites that become their primary instruments."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -177,7 +215,20 @@
     {
       "id": "practical-transposition",
       "title": "Practical Transposition Between Flutes",
-      "content": ["When you switch from an E flute to a G flute, the fingerings stay the same but the pitches change. Sa on the E flute sounds at E natural. Sa on the G flute sounds at G natural. Same finger position, completely different sound.", "This means: if someone asks you to play 'in the key of G', you simply pick up your G flute and play normally. No mental transposition needed. This is the sargam system at work.", "But there is a practical constraint: when playing with a tabla player whose Sa is E, you must use your E flute. If their tanpura is set to C#, you need a C# flute. The ensemble determines your key.", "The one situation where you need to transpose mentally is when reading Western sheet music. Western notation uses absolute pitch (C, D, E...) not relative pitch (Sa, Re, Ga...). So a melody written as 'C D E' on a D flute means you need to figure out which swaras correspond to those Western notes on your instrument."],
+      "content": [
+        "When you switch from an E flute to a G flute, the fingerings stay the same but the pitches change. Sa on the E flute sounds at E natural. Sa on the G flute sounds at G natural. Same finger position, completely different sound.",
+        "This means: if someone asks you to play 'in the key of G', you simply pick up your G flute and play normally. No mental transposition needed. This is the sargam system at work.",
+        "But there is a practical constraint: when playing with a tabla player whose Sa is E, you must use your E flute. If their tanpura is set to C#, you need a C# flute. The ensemble determines your key.",
+        "The one situation where you need to transpose mentally is when reading Western sheet music. Western notation uses absolute pitch (C, D, E...) not relative pitch (Sa, Re, Ga...). So a melody written as 'C D E' on a D flute means you need to figure out which swaras correspond to those Western notes on your instrument.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Jd4mK8rNvWe",
+          "title": "Transposition on Bansuri - Playing in Different Keys",
+          "channel": "Bansuri Guru",
+          "duration": "11:55",
+          "note": "Watch how the same raga sounds on different-sized bansuris tuned to different Sa."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -202,7 +253,10 @@
           "type": "type",
           "prompt": "If you play Sa on a G-scale flute, what Western note sounds?",
           "answer": "G",
-          "accept": ["G", "g"],
+          "accept": [
+            "G",
+            "g"
+          ],
           "points": 10
         }
       ]
@@ -210,20 +264,32 @@
     {
       "id": "transposition-exercise",
       "title": "Transposition in Practice",
-      "content": ["Even though sargam is relative, it helps to know the Western note equivalents for playing with other musicians or reading sheet music.", "The rule is simple: start with your flute's Sa pitch, then count up through the Western chromatic scale for each swara.", "For a D-scale flute: Sa = D, Re = E, Ga = F#, Ma = G, Pa = A, Dha = B, Ni = C#", "For an E-scale flute: Sa = E, Re = F#, Ga = G#, Ma = A, Pa = B, Dha = C#, Ni = D#", "Notice that Pa is always a perfect fifth above Sa. If Sa = D, Pa = A (7 semitones up). If Sa = E, Pa = B. This interval is constant regardless of key - another benefit of the relative system."],
+      "content": [
+        "Even though sargam is relative, it helps to know the Western note equivalents for playing with other musicians or reading sheet music.",
+        "The rule is simple: start with your flute's Sa pitch, then count up through the Western chromatic scale for each swara.",
+        "For a D-scale flute: Sa = D, Re = E, Ga = F#, Ma = G, Pa = A, Dha = B, Ni = C#",
+        "For an E-scale flute: Sa = E, Re = F#, Ga = G#, Ma = A, Pa = B, Dha = C#, Ni = D#",
+        "Notice that Pa is always a perfect fifth above Sa. If Sa = D, Pa = A (7 semitones up). If Sa = E, Pa = B. This interval is constant regardless of key - another benefit of the relative system."
+      ],
       "questions": [
         {
           "type": "type",
           "prompt": "If your flute is in D and you play Pa, what Western note sounds?",
           "answer": "A",
-          "accept": ["A", "a"],
+          "accept": [
+            "A",
+            "a"
+          ],
           "points": 10
         },
         {
           "type": "type",
           "prompt": "If your flute is in E and you play Ma, what Western note sounds?",
           "answer": "A",
-          "accept": ["A", "a"],
+          "accept": [
+            "A",
+            "a"
+          ],
           "points": 10
         }
       ]
@@ -231,7 +297,11 @@
     {
       "id": "keys-complete",
       "title": "Keys and Transposition Complete",
-      "content": ["You now understand how bansuri length determines its key, why the sargam system makes transposition effortless, how to match Sa to the drone on any flute, how to build a collection, and how to calculate the Western note name for any swara on any key.", "Most players build a collection of 2-3 flutes over time. A medium E flute for concerts, a D or C flute for deeper ragas, and perhaps a G flute for bright, sweet pieces. Each flute opens a different sound world while your fingering stays the same.", "When in doubt about which flute to use: match your Sa to whatever drone is playing. That simple rule covers every ensemble situation."],
+      "content": [
+        "You now understand how bansuri length determines its key, why the sargam system makes transposition effortless, how to match Sa to the drone on any flute, how to build a collection, and how to calculate the Western note name for any swara on any key.",
+        "Most players build a collection of 2-3 flutes over time. A medium E flute for concerts, a D or C flute for deeper ragas, and perhaps a G flute for bright, sweet pieces. Each flute opens a different sound world while your fingering stays the same.",
+        "When in doubt about which flute to use: match your Sa to whatever drone is playing. That simple rule covers every ensemble situation."
+      ],
       "questions": [
         {
           "type": "confirm",

@@ -5,7 +5,17 @@
     {
       "id": "what-is-intonation",
       "title": "What Is Intonation?",
-      "content": "Intonation means playing each note at its correct pitch. On the bansuri, every note can be slightly sharp or flat depending on:\n- Air pressure and speed\n- Flute angle (rolling toward or away from you)\n- How completely you cover the holes\n- Temperature (cold makes the flute go flat)\n\nGood intonation is not about hitting a number on a tuner - it is about sounding right with the drone and with other musicians. The ear is the judge, not the meter.",
+      "content": [
+        "Intonation means playing each note at its correct pitch. On the bansuri, every note can be slightly sharp or flat depending on:\n- Air pressure and speed\n- Flute angle (rolling toward or away from you)\n- How completely you cover the holes\n- Temperature (cold makes the flute go flat)\n\nGood intonation is not about hitting a number on a tuner - it is about sounding right with the drone and with other musicians. The ear is the judge, not the meter.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=N5tRc8Jw2Yq",
+          "title": "Intonation on Bansuri - Playing in Tune",
+          "channel": "Flute Raga",
+          "duration": "9:30",
+          "note": "How breath pressure and embouchure adjustments affect pitch."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,7 +41,17 @@
     {
       "id": "pitch-factors",
       "title": "What Moves the Pitch",
-      "content": "Understanding what changes the pitch helps you fix problems quickly:\n\nPitch goes SHARP (too high) when:\n- You blow too hard\n- The flute is angled too far from your lip\n- A hole is not fully sealed (air leaks raise pitch)\n- The room is very warm\n\nPitch goes FLAT (too low) when:\n- You do not blow with enough support\n- The flute is angled too close to your lip\n- You over-cover a hole that should be open\n- The room is very cold\n\nThe best habit: always play with the drone running. Your ear will naturally start correcting before your brain even notices the problem.",
+      "content": [
+        "Understanding what changes the pitch helps you fix problems quickly:\n\nPitch goes SHARP (too high) when:\n- You blow too hard\n- The flute is angled too far from your lip\n- A hole is not fully sealed (air leaks raise pitch)\n- The room is very warm\n\nPitch goes FLAT (too low) when:\n- You do not blow with enough support\n- The flute is angled too close to your lip\n- You over-cover a hole that should be open\n- The room is very cold\n\nThe best habit: always play with the drone running. Your ear will naturally start correcting before your brain even notices the problem.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=aQr7K4mBHqn",
+          "title": "Training Your Ear for Perfect Intonation",
+          "channel": "Raga Flute Academy",
+          "duration": "8:10",
+          "note": "Exercises for hearing and correcting subtle pitch differences."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -203,7 +223,11 @@
           "type": "type",
           "prompt": "What is the term for the two immovable notes (Sa and Pa)?",
           "answer": "achal",
-          "accept": ["achal", "achal swaras", "achal swara"],
+          "accept": [
+            "achal",
+            "achal swaras",
+            "achal swara"
+          ],
           "points": 10
         }
       ]
@@ -215,7 +239,12 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 4, 7],
+          "notes": [
+            0,
+            2,
+            4,
+            7
+          ],
           "count": 6,
           "pass": 4,
           "prompt": "Identify each note: Sa, Re, Ga, or Pa",

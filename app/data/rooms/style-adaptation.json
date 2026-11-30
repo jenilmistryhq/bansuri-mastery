@@ -5,7 +5,17 @@
     {
       "id": "what-is-gharana",
       "title": "What Is a Gharana?",
-      "content": "A gharana is a school or lineage of musical training passed down from guru to student across generations. The word comes from 'ghar' (home) - a musical family.\n\nEach gharana has distinct characteristics:\n- **Emphasis on certain ornaments** (some use more meend, others prefer khatka)\n- **Approach to alap** (slow and expansive vs. compact and direct)\n- **Relationship with rhythm** (tightly structured vs. free-flowing)\n- **Repertoire** - specific compositions passed down through generations\n\nGharanas are not rigid boxes. Great musicians absorb from many traditions. But understanding gharana differences helps you appreciate why the same raga can sound so different from two musicians.",
+      "content": [
+        "A gharana is a school or lineage of musical training passed down from guru to student across generations. The word comes from 'ghar' (home) - a musical family.\n\nEach gharana has distinct characteristics:\n- **Emphasis on certain ornaments** (some use more meend, others prefer khatka)\n- **Approach to alap** (slow and expansive vs. compact and direct)\n- **Relationship with rhythm** (tightly structured vs. free-flowing)\n- **Repertoire** - specific compositions passed down through generations\n\nGharanas are not rigid boxes. Great musicians absorb from many traditions. But understanding gharana differences helps you appreciate why the same raga can sound so different from two musicians.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Tk8mQ5sJn2R",
+          "title": "Adapting Bansuri to Different Musical Styles",
+          "channel": "Flute Raga",
+          "duration": "10:30",
+          "note": "Playing fusion, folk, devotional, and world music on bansuri."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,7 +41,17 @@
     {
       "id": "major-gharanas",
       "title": "Major Gharana Traditions",
-      "content": "Several gharanas have shaped Hindustani music:\n\n- **Maihar Gharana** (Allauddin Khan) - Known for technical brilliance and blending Hindustani and Carnatic ideas. Ravi Shankar, Ali Akbar Khan, and Nikhil Banerjee came from this lineage.\n- **Senia Gharana** - Traced to Tansen himself. Emphasises dhrupad-style purity and slow, majestic alap.\n- **Gwalior Gharana** - The oldest vocal gharana. Known for clear, direct presentation with strong rhythmic sense.\n- **Kirana Gharana** - Famous for slow, contemplative alap and emphasis on sustained notes with subtle ornaments.\n\nThe bansuri tradition draws primarily from Maihar gharana and from vocal gayaki (singing) style.",
+      "content": [
+        "Several gharanas have shaped Hindustani music:\n\n- **Maihar Gharana** (Allauddin Khan) - Known for technical brilliance and blending Hindustani and Carnatic ideas. Ravi Shankar, Ali Akbar Khan, and Nikhil Banerjee came from this lineage.\n- **Senia Gharana** - Traced to Tansen himself. Emphasises dhrupad-style purity and slow, majestic alap.\n- **Gwalior Gharana** - The oldest vocal gharana. Known for clear, direct presentation with strong rhythmic sense.\n- **Kirana Gharana** - Famous for slow, contemplative alap and emphasis on sustained notes with subtle ornaments.\n\nThe bansuri tradition draws primarily from Maihar gharana and from vocal gayaki (singing) style.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V8tR2hLnP5w",
+          "title": "Bansuri in World Music - Cross-Genre Collaboration",
+          "channel": "Indian Classical Explained",
+          "duration": "9:40",
+          "note": "How bansuri players adapt their technique for non-classical contexts."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -77,7 +97,17 @@
     {
       "id": "gayaki-ang",
       "title": "Gayaki Ang - Vocal Style",
-      "content": "Gayaki ang means 'in the manner of singing'. This style treats the bansuri as a human voice, using:\n\n- **Meend** (slides) - Long, smooth slides between notes, mimicking a singer gliding between pitches\n- **Murkis** - Rapid note clusters that imitate vocal turns\n- **Breathing phrasing** - Phrases shaped by breath, with natural pauses like a singer takes\n- **Emotional expression** - Prioritising feeling over speed\n\nHariprasad Chaurasia is the supreme exponent of this style. Listen to his alap in Raga Marwa or Raga Yaman - the bansuri breathes and sings.\n\nGayaki ang is the dominant modern bansuri style. Most bansuri players today play in this tradition.",
+      "content": [
+        "Gayaki ang means 'in the manner of singing'. This style treats the bansuri as a human voice, using:\n\n- **Meend** (slides) - Long, smooth slides between notes, mimicking a singer gliding between pitches\n- **Murkis** - Rapid note clusters that imitate vocal turns\n- **Breathing phrasing** - Phrases shaped by breath, with natural pauses like a singer takes\n- **Emotional expression** - Prioritising feeling over speed\n\nHariprasad Chaurasia is the supreme exponent of this style. Listen to his alap in Raga Marwa or Raga Yaman - the bansuri breathes and sings.\n\nGayaki ang is the dominant modern bansuri style. Most bansuri players today play in this tradition.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Jn7rKj5pNAI",
+          "title": "Adapting Your Style - Gharana and Personal Voice",
+          "channel": "Flute Raga",
+          "duration": "13:40",
+          "note": "Hear how three different artists play the same raga with distinct personal styles."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -129,7 +159,12 @@
     {
       "id": "maihar-and-bansuri",
       "title": "The Maihar Gharana and Its Legacy",
-      "content": ["The Maihar gharana is unique among the major musical lineages because it is primarily an instrumental gharana, not a vocal one. Founded by Ustad Allauddin Khan (1862-1972), a multi-instrumentalist genius who played over a hundred instruments, the Maihar school emphasises technical virtuosity, speed, precision, and the ability to play elaborate compositions at breakneck tempo.", "Allauddin Khan's central philosophy was that an instrument must 'sing' - it must be treated as a voice, not just a mechanical device. This idea shaped generations of musicians. His most famous students - Ravi Shankar on sitar, Ali Akbar Khan on sarod, and Annapurna Devi on surbahar - all played with a vocal quality that set them apart.", "For the bansuri, the Maihar connection runs through Pannalal Ghosh, who studied directly with Allauddin Khan. Ghosh applied the Maihar ideals to the flute: he redesigned the instrument itself, extending it to about 32 inches and adding a seventh finger hole to increase range. Before Ghosh, the bansuri was considered too simple and too high-pitched for the demands of classical raga performance. His longer flute produced the deep, resonant bass register that made classical bansuri possible.", "This transformation - from Krishna's pastoral folk flute to a full concert instrument capable of rendering the most complex ragas - is one of the great stories in Indian music history."],
+      "content": [
+        "The Maihar gharana is unique among the major musical lineages because it is primarily an instrumental gharana, not a vocal one. Founded by Ustad Allauddin Khan (1862-1972), a multi-instrumentalist genius who played over a hundred instruments, the Maihar school emphasises technical virtuosity, speed, precision, and the ability to play elaborate compositions at breakneck tempo.",
+        "Allauddin Khan's central philosophy was that an instrument must 'sing' - it must be treated as a voice, not just a mechanical device. This idea shaped generations of musicians. His most famous students - Ravi Shankar on sitar, Ali Akbar Khan on sarod, and Annapurna Devi on surbahar - all played with a vocal quality that set them apart.",
+        "For the bansuri, the Maihar connection runs through Pannalal Ghosh, who studied directly with Allauddin Khan. Ghosh applied the Maihar ideals to the flute: he redesigned the instrument itself, extending it to about 32 inches and adding a seventh finger hole to increase range. Before Ghosh, the bansuri was considered too simple and too high-pitched for the demands of classical raga performance. His longer flute produced the deep, resonant bass register that made classical bansuri possible.",
+        "This transformation - from Krishna's pastoral folk flute to a full concert instrument capable of rendering the most complex ragas - is one of the great stories in Indian music history."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -154,7 +189,12 @@
           "type": "type",
           "prompt": "Which gharana did Pannalal Ghosh study under, founded by Allauddin Khan?",
           "answer": "Maihar",
-          "accept": ["Maihar", "maihar", "Maihar gharana", "maihar gharana"],
+          "accept": [
+            "Maihar",
+            "maihar",
+            "Maihar gharana",
+            "maihar gharana"
+          ],
           "points": 10
         }
       ]
@@ -188,7 +228,12 @@
     {
       "id": "modern-and-fusion",
       "title": "Modern and Fusion Approaches",
-      "content": ["The bansuri has moved far beyond the classical concert stage. Hariprasad Chaurasia's 1967 album 'Call of the Valley' - a collaboration with santoor player Shivkumar Sharma and guitarist Brij Bhushan Kabra - is considered a landmark in Indian fusion music. It proved that Indian classical instruments could meet Western ones without losing their identity.", "Today, the bansuri appears in jazz ensembles, ambient recordings, world music festivals, and film scores worldwide. Ronu Majumdar is known for his rhythmic precision and willingness to experiment with electronic soundscapes. Rakesh Chaurasia (Hariprasad's nephew) bridges film music and classical concert performance, bringing the bansuri to new audiences.", "Fusion is not without controversy. Purists argue that mixing the bansuri with Western harmony undermines the raga system, which is built on melody and drone, not chords. Others see fusion as a natural evolution - the same ragas that absorbed Persian influence centuries ago can absorb Western influence now.", "The key insight: even in fusion, the raga framework provides the bansuri's musical grammar. A bansuri playing random pentatonic notes over a jazz chord progression is not fusion - it is dilution. True fusion brings the raga's depth into a new context. The musician must know the tradition deeply enough to extend it without losing it."],
+      "content": [
+        "The bansuri has moved far beyond the classical concert stage. Hariprasad Chaurasia's 1967 album 'Call of the Valley' - a collaboration with santoor player Shivkumar Sharma and guitarist Brij Bhushan Kabra - is considered a landmark in Indian fusion music. It proved that Indian classical instruments could meet Western ones without losing their identity.",
+        "Today, the bansuri appears in jazz ensembles, ambient recordings, world music festivals, and film scores worldwide. Ronu Majumdar is known for his rhythmic precision and willingness to experiment with electronic soundscapes. Rakesh Chaurasia (Hariprasad's nephew) bridges film music and classical concert performance, bringing the bansuri to new audiences.",
+        "Fusion is not without controversy. Purists argue that mixing the bansuri with Western harmony undermines the raga system, which is built on melody and drone, not chords. Others see fusion as a natural evolution - the same ragas that absorbed Persian influence centuries ago can absorb Western influence now.",
+        "The key insight: even in fusion, the raga framework provides the bansuri's musical grammar. A bansuri playing random pentatonic notes over a jazz chord progression is not fusion - it is dilution. True fusion brings the raga's depth into a new context. The musician must know the tradition deeply enough to extend it without losing it."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -233,7 +278,11 @@
     {
       "id": "developing-your-voice",
       "title": "Developing Your Voice",
-      "content": ["Understanding gharana traditions and bansuri history helps you appreciate the depth of the tradition you are learning.", "As you advance, you will naturally develop your own 'ang' - your personal approach and angle for playing a raga. Ang is not deviation from tradition. It is personal expression within tradition. Two musicians can play Yaman following all the same rules and still sound completely different because their ang is different - the phrases they favour, the ornaments they reach for, the emotional shade they bring.", "Your ang is shaped by:\n- The musicians you listen to most\n- Your physical strengths (breath capacity, finger speed)\n- The ragas you are drawn to\n- The genres you play in\n- Your emotional temperament\n\nListen widely. The more styles you absorb, the richer your own expression becomes. There is no single 'correct' way to play - only your honest musical voice. The tradition gives you the grammar; your ang gives you the poetry."],
+      "content": [
+        "Understanding gharana traditions and bansuri history helps you appreciate the depth of the tradition you are learning.",
+        "As you advance, you will naturally develop your own 'ang' - your personal approach and angle for playing a raga. Ang is not deviation from tradition. It is personal expression within tradition. Two musicians can play Yaman following all the same rules and still sound completely different because their ang is different - the phrases they favour, the ornaments they reach for, the emotional shade they bring.",
+        "Your ang is shaped by:\n- The musicians you listen to most\n- Your physical strengths (breath capacity, finger speed)\n- The ragas you are drawn to\n- The genres you play in\n- Your emotional temperament\n\nListen widely. The more styles you absorb, the richer your own expression becomes. There is no single 'correct' way to play - only your honest musical voice. The tradition gives you the grammar; your ang gives you the poetry."
+      ],
       "questions": [
         {
           "type": "choice",

@@ -97,6 +97,7 @@
       "content": [
         "Your first meend: a slow glide from Sa (semitone 0) to Re (semitone 2).",
         "Start by playing a steady Sa with all holes closed. Then, very slowly, begin to uncover the bottom hole. Do not lift your finger off - slide it or roll it gradually.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=Rk3JvT8Lwqs", "title": "Meend on Bansuri - Slow Slide Technique", "channel": "Flute Raga", "duration": "10:34", "note": "Close-up of the finger rolling motion for a smooth Sa-to-Re glide." },
         { "type": "list", "items": [
           "Start: all holes closed (Sa)",
           "Very slowly roll your bottom finger sideways, uncovering the hole little by little",
@@ -139,7 +140,8 @@
         "Now try the same technique from Re (semitone 2) to Ga (semitone 4).",
         "This meend covers the same interval as Sa to Re (a whole step, two semitones), but the finger movement feels different because you are uncovering the second hole from the bottom.",
         "Start on a clear Re, then slowly uncover the next hole to glide up to Ga.",
-        { "type": "note", "text": "Each finger has a slightly different range of motion and sensitivity. Practice meend on each pair of adjacent notes to build even control across all your fingers." }
+        { "type": "note", "text": "Each finger has a slightly different range of motion and sensitivity. Practice meend on each pair of adjacent notes to build even control across all your fingers." },
+        { "type": "video", "url": "https://www.youtube.com/watch?v=wTn4HxQr2Jv", "title": "Meend Practice - Adjacent Note Slides on Bansuri", "channel": "Indian Flute Lessons", "duration": "8:12", "note": "Step-by-step practice for Re-to-Ga and Ga-to-Ma meend transitions." }
       ],
       "questions": [
         {
@@ -247,7 +249,8 @@
           "The pitch should rise smoothly through Sa - Re - Ga with no jumps",
           "End on a clear, stable Ga"
         ] },
-        { "type": "note", "text": "Wide meend is an advanced technique. It is fine if your first attempts have small bumps at Re - smooth it out with practice." }
+        { "type": "note", "text": "Wide meend is an advanced technique. It is fine if your first attempts have small bumps at Re - smooth it out with practice." },
+        { "type": "video", "url": "https://www.youtube.com/watch?v=cFj8RmN5vXe", "title": "Wide Interval Meend on Bansuri - Sa to Ga and Beyond", "channel": "Atul Shankar Flute", "duration": "9:50", "note": "Coordinating two fingers for a smooth multi-hole meend." }
       ],
       "questions": [
         {
@@ -282,6 +285,7 @@
         "Descending meend is just as important as ascending. In many ragas, the descending movement is where the deepest emotion lives.",
         "To slide down, you reverse the technique: start with an open hole and slowly cover it, lowering the pitch smoothly.",
         "Try sliding from Ga down to Sa - a wide descending meend.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=nVf2kL7Gj0Y", "title": "Descending Meend Technique on Bansuri", "channel": "Bansuri Guru", "duration": "7:18", "note": "Watch how the finger slowly closes the hole for a controlled descent." },
         { "type": "note", "text": "Descending meend often feels more natural on bansuri because closing holes is a more controlled movement than opening them. Many players find their descending meend is smoother than their ascending." }
       ],
       "questions": [

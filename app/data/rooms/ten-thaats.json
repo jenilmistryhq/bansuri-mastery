@@ -9,27 +9,61 @@
         "In the early twentieth century, Pandit Vishnu Narayan Bhatkhande faced a monumental problem: hundreds of ragas existed across the Hindustani tradition, taught orally, with no unifying classification. His solution was the thaat system - ten parent scales that account for every standard raga in North Indian classical music.",
         "A thaat is a seven-note scale. Every thaat uses all seven swara names - Sa, Re, Ga, Ma, Pa, Dha, Ni - but each swara takes either its shuddha (natural) or vikrit (altered) form. The vikrit forms are komal (flat) for Re, Ga, Dha, and Ni, and tivra (sharp) for Ma. Sa and Pa are achal swaras - immovable notes that never change.",
         "Since there are four swaras with a komal option and one with a tivra option, the total possible combinations are 2 x 2 x 2 x 2 x 2 = 32 scales. But Bhatkhande selected the ten that cover the vast majority of real ragas. A raga belongs to whichever thaat contains its notes (with some exceptions for ragas that borrow notes).",
-        "Think of a thaat as a family name. Raga Yaman, Raga Bhupali, and Raga Hindol all belong to the Kalyan thaat because their notes are drawn from the Kalyan scale. The thaat tells you the raw material; the raga tells you how to use it."
+        "Think of a thaat as a family name. Raga Yaman, Raga Bhupali, and Raga Hindol all belong to the Kalyan thaat because their notes are drawn from the Kalyan scale. The thaat tells you the raw material; the raga tells you how to use it.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Rk4nJw2bFcQ",
+          "title": "The 10 Thaats of Hindustani Music",
+          "channel": "Indian Classical Explained",
+          "duration": "11:30",
+          "note": "Overview of Bhatkhande's ten parent scales with audio examples."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "How many thaats did Bhatkhande define?",
           "options": [
-            { "text": "7", "why": "There are 7 swaras, but 10 thaats. The number of thaats comes from the most common scale combinations, not the note count." },
-            { "text": "10", "right": true, "yes": "Correct. Bhatkhande selected 10 parent scales that cover virtually all Hindustani ragas." },
-            { "text": "12", "why": "12 is the number of semitones in an octave. The thaat count is 10." },
-            { "text": "22", "why": "22 is the traditional number of shrutis (microtones). There are 10 thaats." }
+            {
+              "text": "7",
+              "why": "There are 7 swaras, but 10 thaats. The number of thaats comes from the most common scale combinations, not the note count."
+            },
+            {
+              "text": "10",
+              "right": true,
+              "yes": "Correct. Bhatkhande selected 10 parent scales that cover virtually all Hindustani ragas."
+            },
+            {
+              "text": "12",
+              "why": "12 is the number of semitones in an octave. The thaat count is 10."
+            },
+            {
+              "text": "22",
+              "why": "22 is the traditional number of shrutis (microtones). There are 10 thaats."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Which two swaras are 'achal' - they never change across any thaat?",
           "options": [
-            { "text": "Sa and Re", "why": "Re has komal and shuddha forms. Sa is achal, but the second achal swara is Pa." },
-            { "text": "Sa and Pa", "right": true, "yes": "Right. Sa (the tonic) and Pa (the perfect fifth) are fixed in every thaat and every raga." },
-            { "text": "Sa and Ma", "why": "Ma actually has two forms: shuddha and tivra. Sa and Pa are the two immovable swaras." },
-            { "text": "Ga and Dha", "why": "Both Ga and Dha have komal and shuddha variants. The achal swaras are Sa and Pa." }
+            {
+              "text": "Sa and Re",
+              "why": "Re has komal and shuddha forms. Sa is achal, but the second achal swara is Pa."
+            },
+            {
+              "text": "Sa and Pa",
+              "right": true,
+              "yes": "Right. Sa (the tonic) and Pa (the perfect fifth) are fixed in every thaat and every raga."
+            },
+            {
+              "text": "Sa and Ma",
+              "why": "Ma actually has two forms: shuddha and tivra. Sa and Pa are the two immovable swaras."
+            },
+            {
+              "text": "Ga and Dha",
+              "why": "Both Ga and Dha have komal and shuddha variants. The achal swaras are Sa and Pa."
+            }
           ]
         }
       ]
@@ -46,7 +80,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play the Bilawal scale ascending: Sa R G m P D N Sa'",
           "points": 15
         },
@@ -54,10 +97,23 @@
           "type": "choice",
           "prompt": "Which Western scale is equivalent to the Bilawal thaat?",
           "options": [
-            { "text": "Minor scale", "why": "The minor scale has komal Ga, komal Dha, and komal Ni. Bilawal uses all shuddha swaras." },
-            { "text": "Major scale", "right": true, "yes": "Correct. Bilawal with all shuddha swaras matches the intervals of the Western major scale." },
-            { "text": "Pentatonic scale", "why": "The pentatonic scale uses only five notes. Bilawal, like all thaats, uses all seven." },
-            { "text": "Chromatic scale", "why": "The chromatic scale uses all 12 semitones. Bilawal uses only 7 of the 12." }
+            {
+              "text": "Minor scale",
+              "why": "The minor scale has komal Ga, komal Dha, and komal Ni. Bilawal uses all shuddha swaras."
+            },
+            {
+              "text": "Major scale",
+              "right": true,
+              "yes": "Correct. Bilawal with all shuddha swaras matches the intervals of the Western major scale."
+            },
+            {
+              "text": "Pentatonic scale",
+              "why": "The pentatonic scale uses only five notes. Bilawal, like all thaats, uses all seven."
+            },
+            {
+              "text": "Chromatic scale",
+              "why": "The chromatic scale uses all 12 semitones. Bilawal uses only 7 of the 12."
+            }
           ]
         }
       ]
@@ -69,18 +125,38 @@
         "Take the Bilawal scale and change exactly one note: raise shuddha Ma(5) to tivra Ma(6). That single semitone shift creates the Kalyan thaat - and an entirely different emotional world. Where Bilawal is bright and daytime, Kalyan is luminous and nocturnal.",
         "The Kalyan scale is: Sa R G M P D N (semitones 0 2 4 6 7 9 11). The tivra Ma creates a tritone interval with Sa (6 semitones apart), which gives the scale a distinctive floating, expansive quality. Western musicians will recognize this as the Lydian mode.",
         "Kalyan is arguably the most important thaat for bansuri students. It is home to Raga Yaman - the first raga every Hindustani music student learns. Other Kalyan ragas include Bhupali (a pentatonic subset: Sa R G P D), Hindol (another pentatonic raga: Sa G M D N), and Kedar (which mixes Kalyan and Bilawal elements).",
-        "The critical ear training point: learn to hear the difference between shuddha Ma(5) and tivra Ma(6). This one interval separates Bilawal ragas from Kalyan ragas. When you hear tivra Ma in a raga, your first instinct should be to check whether it belongs to the Kalyan family."
+        "The critical ear training point: learn to hear the difference between shuddha Ma(5) and tivra Ma(6). This one interval separates Bilawal ragas from Kalyan ragas. When you hear tivra Ma in a raga, your first instinct should be to check whether it belongs to the Kalyan family.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=V3hLn8qPT5w",
+          "title": "Kalyan Thaat - How One Note Changes Everything",
+          "channel": "Flute Raga",
+          "duration": "8:20",
+          "note": "Hear the dramatic difference tivra Ma makes compared to Bilawal."
+        }
       ],
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 6, 7, 9, 11, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            6,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play the Kalyan scale ascending: Sa R G M P D N Sa'",
           "points": 15
         },
         {
           "type": "ear",
-          "notes": [5, 6],
+          "notes": [
+            5,
+            6
+          ],
           "rounds": 5,
           "prompt": "Distinguish shuddha Ma from tivra Ma - listen and identify",
           "points": 15
@@ -99,7 +175,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 10, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            10,
+            12
+          ],
           "prompt": "Play the Khamaj scale ascending: Sa R G m P D n Sa'",
           "points": 15
         },
@@ -107,10 +192,23 @@
           "type": "choice",
           "prompt": "Which single note distinguishes Khamaj from Bilawal?",
           "options": [
-            { "text": "Komal Re instead of shuddha Re", "why": "Re stays shuddha in Khamaj. It is Ni that changes." },
-            { "text": "Tivra Ma instead of shuddha Ma", "why": "That change creates Kalyan, not Khamaj. Khamaj changes Ni." },
-            { "text": "Komal Ni instead of shuddha Ni", "right": true, "yes": "Exactly. Khamaj lowers Ni from shuddha(11) to komal(10), creating its warm, romantic character." },
-            { "text": "Komal Ga instead of shuddha Ga", "why": "Komal Ga appears in Kafi, Asavari, Bhairavi, and Todi - but not Khamaj." }
+            {
+              "text": "Komal Re instead of shuddha Re",
+              "why": "Re stays shuddha in Khamaj. It is Ni that changes."
+            },
+            {
+              "text": "Tivra Ma instead of shuddha Ma",
+              "why": "That change creates Kalyan, not Khamaj. Khamaj changes Ni."
+            },
+            {
+              "text": "Komal Ni instead of shuddha Ni",
+              "right": true,
+              "yes": "Exactly. Khamaj lowers Ni from shuddha(11) to komal(10), creating its warm, romantic character."
+            },
+            {
+              "text": "Komal Ga instead of shuddha Ga",
+              "why": "Komal Ga appears in Kafi, Asavari, Bhairavi, and Todi - but not Khamaj."
+            }
           ]
         }
       ]
@@ -122,18 +220,43 @@
         "Bhairav thaat introduces a sound that is immediately recognizable: the combination of komal Re(1) and komal Dha(8), both sitting just one semitone above Sa and Pa respectively. The scale is Sa r G m P d N (semitones 0 1 4 5 7 8 11).",
         "These two semitone intervals (Sa to komal Re, and Pa to komal Dha) create a profound tension - a pulling, yearning quality that Indian classical music associates with the early morning hours. When the first light breaks and the world is suspended between night and day, Bhairav ragas capture that threshold feeling.",
         "The gap between komal Re(1) and shuddha Ga(4) is three semitones - an unusually wide interval that gives Bhairav its dramatic character. Similarly, the gap between komal Dha(8) and shuddha Ni(11) mirrors this width in the upper tetrachord. These wide intervals are what make Bhairav ragas sound so distinctive.",
-        "Famous Bhairav ragas include Bhairav itself (a majestic morning raga named after Lord Shiva), Ahir Bhairav (which mixes Bhairav and Kafi elements for a gentler morning feel), and Nat Bhairav. The Bhairav family is one of the richest in Hindustani music, with dozens of derivative ragas exploring different facets of its dramatic intervals."
+        "Famous Bhairav ragas include Bhairav itself (a majestic morning raga named after Lord Shiva), Ahir Bhairav (which mixes Bhairav and Kafi elements for a gentler morning feel), and Nat Bhairav. The Bhairav family is one of the richest in Hindustani music, with dozens of derivative ragas exploring different facets of its dramatic intervals.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=jQn5Tr8Kb4s",
+          "title": "Bhairav Thaat - The Sound of Morning",
+          "channel": "Bansuri Guru",
+          "duration": "9:10",
+          "note": "Experience the tension of komal Re and komal Dha in the morning scale."
+        }
       ],
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 1, 4, 5, 7, 8, 11, 12],
+          "phrase": [
+            0,
+            1,
+            4,
+            5,
+            7,
+            8,
+            11,
+            12
+          ],
           "prompt": "Play the Bhairav scale ascending: Sa r G m P d N Sa'",
           "points": 15
         },
         {
           "type": "ear",
-          "notes": [0, 1, 4, 5, 7, 8, 11],
+          "notes": [
+            0,
+            1,
+            4,
+            5,
+            7,
+            8,
+            11
+          ],
           "rounds": 5,
           "prompt": "Identify the notes of the Bhairav thaat by ear",
           "points": 15
@@ -154,17 +277,34 @@
           "type": "choice",
           "prompt": "What distinguishes Asavari from Kafi thaat?",
           "options": [
-            { "text": "Asavari uses shuddha Ga instead of komal Ga", "why": "Both Kafi and Asavari use komal Ga. The difference is in Dha." },
-            { "text": "Asavari uses komal Dha, while Kafi uses shuddha Dha", "right": true, "yes": "Correct. Kafi has shuddha Dha(9), giving it a lighter feel. Asavari has komal Dha(8), making it darker and more serious." },
-            { "text": "Asavari uses tivra Ma instead of shuddha Ma", "why": "Both Kafi and Asavari use shuddha Ma. Tivra Ma appears in Kalyan, Poorvi, Marwa, and Todi." },
-            { "text": "They use completely different notes", "why": "They share five notes and differ only in Dha: shuddha Dha in Kafi vs komal Dha in Asavari." }
+            {
+              "text": "Asavari uses shuddha Ga instead of komal Ga",
+              "why": "Both Kafi and Asavari use komal Ga. The difference is in Dha."
+            },
+            {
+              "text": "Asavari uses komal Dha, while Kafi uses shuddha Dha",
+              "right": true,
+              "yes": "Correct. Kafi has shuddha Dha(9), giving it a lighter feel. Asavari has komal Dha(8), making it darker and more serious."
+            },
+            {
+              "text": "Asavari uses tivra Ma instead of shuddha Ma",
+              "why": "Both Kafi and Asavari use shuddha Ma. Tivra Ma appears in Kalyan, Poorvi, Marwa, and Todi."
+            },
+            {
+              "text": "They use completely different notes",
+              "why": "They share five notes and differ only in Dha: shuddha Dha in Kafi vs komal Dha in Asavari."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "Which thaat uses komal Ga and komal Ni but shuddha Dha?",
           "answer": "Kafi",
-          "accept": ["kafi", "KAFI", "Kaafi"],
+          "accept": [
+            "kafi",
+            "KAFI",
+            "Kaafi"
+          ],
           "points": 10
         }
       ]
@@ -183,15 +323,36 @@
           "type": "choice",
           "prompt": "Which thaat uses komal Ga, komal Re, tivra Ma, and komal Dha?",
           "options": [
-            { "text": "Poorvi", "why": "Poorvi has shuddha Ga, not komal Ga. Poorvi is Sa r G M P d N." },
-            { "text": "Marwa", "why": "Marwa has shuddha Ga and shuddha Dha. Marwa is Sa r G M P D N." },
-            { "text": "Todi", "right": true, "yes": "Correct. Todi has the most alterations of the three: komal Re, komal Ga, tivra Ma, and komal Dha." },
-            { "text": "Bhairavi", "why": "Bhairavi has shuddha Ma, not tivra Ma. Bhairavi is Sa r g m P d n." }
+            {
+              "text": "Poorvi",
+              "why": "Poorvi has shuddha Ga, not komal Ga. Poorvi is Sa r G M P d N."
+            },
+            {
+              "text": "Marwa",
+              "why": "Marwa has shuddha Ga and shuddha Dha. Marwa is Sa r G M P D N."
+            },
+            {
+              "text": "Todi",
+              "right": true,
+              "yes": "Correct. Todi has the most alterations of the three: komal Re, komal Ga, tivra Ma, and komal Dha."
+            },
+            {
+              "text": "Bhairavi",
+              "why": "Bhairavi has shuddha Ma, not tivra Ma. Bhairavi is Sa r g m P d n."
+            }
           ]
         },
         {
           "type": "ear",
-          "notes": [0, 1, 3, 6, 7, 8, 11],
+          "notes": [
+            0,
+            1,
+            3,
+            6,
+            7,
+            8,
+            11
+          ],
           "rounds": 5,
           "prompt": "Identify notes from the Todi thaat - listen carefully for komal Re, komal Ga, and tivra Ma",
           "points": 15
@@ -210,7 +371,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 1, 3, 5, 7, 8, 10, 12],
+          "phrase": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            8,
+            10,
+            12
+          ],
           "prompt": "Play the Bhairavi scale ascending: Sa r g m P d n Sa'",
           "points": 15
         },
@@ -218,10 +388,23 @@
           "type": "choice",
           "prompt": "How many komal swaras does the Bhairavi thaat use?",
           "options": [
-            { "text": "Two", "why": "Two komal swaras would describe Bhairav (komal Re and komal Dha) or Kafi (komal Ga and komal Ni)." },
-            { "text": "Three", "why": "Three komal swaras describes Asavari (komal Ga, Dha, Ni) or Todi (komal Re, Ga, Dha). Bhairavi has four." },
-            { "text": "Four", "right": true, "yes": "Correct. Bhairavi uses komal Re, komal Ga, komal Dha, and komal Ni - the maximum number of komal swaras." },
-            { "text": "Five", "why": "Only four swaras can be komal (Re, Ga, Dha, Ni). Ma can be tivra but not komal. So four is the maximum." }
+            {
+              "text": "Two",
+              "why": "Two komal swaras would describe Bhairav (komal Re and komal Dha) or Kafi (komal Ga and komal Ni)."
+            },
+            {
+              "text": "Three",
+              "why": "Three komal swaras describes Asavari (komal Ga, Dha, Ni) or Todi (komal Re, Ga, Dha). Bhairavi has four."
+            },
+            {
+              "text": "Four",
+              "right": true,
+              "yes": "Correct. Bhairavi uses komal Re, komal Ga, komal Dha, and komal Ni - the maximum number of komal swaras."
+            },
+            {
+              "text": "Five",
+              "why": "Only four swaras can be komal (Re, Ga, Dha, Ni). Ma can be tivra but not komal. So four is the maximum."
+            }
           ]
         }
       ]
@@ -240,27 +423,57 @@
           "type": "choice",
           "prompt": "A scale uses Sa, shuddha Re, komal Ga, shuddha Ma, Pa, komal Dha, and komal Ni. Which thaat is it?",
           "options": [
-            { "text": "Kafi", "why": "Kafi has komal Ga and komal Ni, but shuddha Dha - not komal Dha." },
-            { "text": "Bhairavi", "why": "Bhairavi also uses komal Re, which this scale does not have." },
-            { "text": "Asavari", "right": true, "yes": "Correct. Komal Ga + shuddha Re + komal Dha + komal Ni = Asavari." },
-            { "text": "Todi", "why": "Todi uses komal Re and tivra Ma, neither of which appears in this scale." }
+            {
+              "text": "Kafi",
+              "why": "Kafi has komal Ga and komal Ni, but shuddha Dha - not komal Dha."
+            },
+            {
+              "text": "Bhairavi",
+              "why": "Bhairavi also uses komal Re, which this scale does not have."
+            },
+            {
+              "text": "Asavari",
+              "right": true,
+              "yes": "Correct. Komal Ga + shuddha Re + komal Dha + komal Ni = Asavari."
+            },
+            {
+              "text": "Todi",
+              "why": "Todi uses komal Re and tivra Ma, neither of which appears in this scale."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "A scale uses komal Re, shuddha Ga, tivra Ma, Pa, shuddha Dha, and shuddha Ni. Which thaat is it?",
           "options": [
-            { "text": "Poorvi", "why": "Poorvi uses komal Dha, but this scale has shuddha Dha." },
-            { "text": "Kalyan", "why": "Kalyan uses shuddha Re, not komal Re." },
-            { "text": "Todi", "why": "Todi uses komal Ga and komal Dha, but this scale has shuddha Ga and shuddha Dha." },
-            { "text": "Marwa", "right": true, "yes": "Correct. Komal Re + shuddha Ga + tivra Ma + shuddha Dha = Marwa." }
+            {
+              "text": "Poorvi",
+              "why": "Poorvi uses komal Dha, but this scale has shuddha Dha."
+            },
+            {
+              "text": "Kalyan",
+              "why": "Kalyan uses shuddha Re, not komal Re."
+            },
+            {
+              "text": "Todi",
+              "why": "Todi uses komal Ga and komal Dha, but this scale has shuddha Ga and shuddha Dha."
+            },
+            {
+              "text": "Marwa",
+              "right": true,
+              "yes": "Correct. Komal Re + shuddha Ga + tivra Ma + shuddha Dha = Marwa."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "Which thaat changes only tivra Ma from the Bilawal baseline, with all other swaras remaining shuddha?",
           "answer": "Kalyan",
-          "accept": ["kalyan", "KALYAN", "Kalyaan"],
+          "accept": [
+            "kalyan",
+            "KALYAN",
+            "Kalyaan"
+          ],
           "points": 10
         }
       ]
@@ -277,13 +490,39 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12, 11, 9, 7, 6, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            11,
+            9,
+            7,
+            6,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play Bilawal ascending then Kalyan descending - hear how tivra Ma transforms the descent",
           "points": 20
         },
         {
           "type": "ear",
-          "notes": [0, 2, 4, 5, 6, 7, 9, 10, 11],
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
           "rounds": 6,
           "prompt": "Mixed ear training - identify swaras from across multiple thaats, including both forms of Ma and Ni",
           "points": 20

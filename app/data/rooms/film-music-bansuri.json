@@ -8,7 +8,15 @@
       "content": [
         "The bansuri has been a star of Indian cinema since the 1950s. Its breathy, sighing tone is perfect for romantic scenes, nostalgia, and emotional depth. When a director wants a sound that is both intimate and timeless, they reach for the bansuri.",
         "No other instrument so naturally combines the human quality of breath with the sweetness of melody. A violin can sing, but it does not breathe. A singer breathes, but cannot sustain a note with the same ethereal quality. The bansuri does both - it breathes AND sings, creating a sound that feels deeply personal even when heard by millions in a cinema hall.",
-        "The bansuri evokes nature - pastoral scenes, rivers, mountains, open fields - because of its pastoral origins. It is the instrument of the shepherd, the village, the open sky. And it is the instrument of Krishna - carrying associations of love, longing, and the divine. These layers of meaning make it uniquely powerful in film."
+        "The bansuri evokes nature - pastoral scenes, rivers, mountains, open fields - because of its pastoral origins. It is the instrument of the shepherd, the village, the open sky. And it is the instrument of Krishna - carrying associations of love, longing, and the divine. These layers of meaning make it uniquely powerful in film.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mXpK2n5RTqk",
+          "title": "Bansuri in Bollywood - Iconic Film Melodies",
+          "channel": "Flute Raga",
+          "duration": "11:40",
+          "note": "Famous bansuri moments in Hindi film music and the players behind them."
+        }
       ],
       "questions": [
         {
@@ -58,7 +66,15 @@
         "In 1967, three musicians recorded an album that changed how the world heard Indian classical instruments. Hariprasad Chaurasia played bansuri, Shivkumar Sharma played santoor, and Brijbushan Kabra played guitar. The album was called 'Call of the Valley.'",
         "It was not a film soundtrack, but it became one of the best-selling Indian classical albums ever. The concept was simple and beautiful: a day in the life of a Kashmiri shepherd, from dawn prayer to nightfall. Each section used a raga appropriate to its time of day - morning ragas for dawn, evening ragas for sunset.",
         "The album proved that Indian classical instruments could reach a global audience without compromising their depth. The bansuri's pastoral quality was perfect for the album's nature imagery - its airy, open sound painting pictures of mountain valleys, flowing streams, and wide skies.",
-        "Chaurasia's playing on this album introduced millions of listeners worldwide to the bansuri as a serious classical instrument, not just a folk flute. It opened doors for the bansuri in studios, concert halls, and eventually film scoring sessions around the world."
+        "Chaurasia's playing on this album introduced millions of listeners worldwide to the bansuri as a serious classical instrument, not just a folk flute. It opened doors for the bansuri in studios, concert halls, and eventually film scoring sessions around the world.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=cP8kN3qm2Lw",
+          "title": "Playing Film Tunes on Bansuri",
+          "channel": "Indian Flute Lessons",
+          "duration": "9:50",
+          "note": "Learn to play popular film melodies and understand the technique required."
+        }
       ],
       "questions": [
         {
@@ -84,7 +100,12 @@
           "type": "type",
           "prompt": "Who was the bansuri player on 'Call of the Valley'? (last name only)",
           "answer": "Chaurasia",
-          "accept": ["Chaurasia", "chaurasia", "Hariprasad Chaurasia", "hariprasad chaurasia"],
+          "accept": [
+            "Chaurasia",
+            "chaurasia",
+            "Hariprasad Chaurasia",
+            "hariprasad chaurasia"
+          ],
           "points": 10
         }
       ]
@@ -146,7 +167,15 @@
         "Film playing and classical playing require different skills and different mindsets. Understanding the difference helps you appreciate both traditions.",
         "In film: you play short, precise phrases that must be exactly repeatable. The director may need 10 takes of the same scene, and the bansuri must sound identical each time. The music serves the picture - it must enhance the scene without overpowering dialogue or drawing attention away from the actors. Film bansuri phrases are typically 4 to 8 seconds long.",
         "In classical: you improvise extended passages that can last 20 minutes or more. No two performances are alike. The music IS the experience - there is no picture to serve, no dialogue to defer to. The musician follows the raga's internal logic wherever it leads.",
-        "Many great players do both, but the mindset is different. Film requires discipline, precision, and the ability to serve a larger vision. Classical requires freedom, spontaneity, and the ability to build a complete musical world from a single raga. Both require mastery of the instrument."
+        "Many great players do both, but the mindset is different. Film requires discipline, precision, and the ability to serve a larger vision. Classical requires freedom, spontaneity, and the ability to build a complete musical world from a single raga. Both require mastery of the instrument.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Gn4rKj9pKxD",
+          "title": "Bansuri in Bollywood - Iconic Film Music Moments",
+          "channel": "Flute Raga",
+          "duration": "15:30",
+          "note": "Hear how the bansuri creates mood in film scenes - from romance to devotion."
+        }
       ],
       "questions": [
         {
@@ -251,7 +280,17 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play this simple film-style phrase in Bilawal: Sa Re Ga Ma Pa Ma Ga Re Sa. Keep it smooth and singing.",
           "points": 20
         },
@@ -338,7 +377,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play this ascending scale as your personal musical statement: Sa Re Ga Ma Pa Dha Ni Sa'. Make each note yours.",
           "points": 20
         },

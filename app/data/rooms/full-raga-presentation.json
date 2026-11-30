@@ -5,7 +5,17 @@
     {
       "id": "the-structure",
       "title": "Full Raga Structure",
-      "content": "A complete raga presentation follows this structure:\n\n1. **Alap** - Slow, unmetered exploration. No tabla. Introduce the raga note by note.\n2. **Jod** - Medium tempo with a pulse but still no tabla. Build energy with longer phrases.\n3. **Jhala** - Fast, rhythmic strumming. Maximum energy before the composition begins.\n4. **Vilambit bandish** - Slow composition with tabla in a slow taal like Ektaal (12 beats) or Vilambit Teentaal.\n5. **Madhya laya** - Medium tempo compositions and improvisation. The music breathes and builds.\n6. **Drut bandish** - Fast composition. Taans, tihais, and climactic improvisation.\n\nNot every performance includes all sections. A short recital might be just alap and one bandish. A concert-length performance unfolds all six over 45 minutes to an hour.",
+      "content": [
+        "A complete raga presentation follows this structure:\n\n1. **Alap** - Slow, unmetered exploration. No tabla. Introduce the raga note by note.\n2. **Jod** - Medium tempo with a pulse but still no tabla. Build energy with longer phrases.\n3. **Jhala** - Fast, rhythmic strumming. Maximum energy before the composition begins.\n4. **Vilambit bandish** - Slow composition with tabla in a slow taal like Ektaal (12 beats) or Vilambit Teentaal.\n5. **Madhya laya** - Medium tempo compositions and improvisation. The music breathes and builds.\n6. **Drut bandish** - Fast composition. Taans, tihais, and climactic improvisation.\n\nNot every performance includes all sections. A short recital might be just alap and one bandish. A concert-length performance unfolds all six over 45 minutes to an hour.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mXpK2v6wRE",
+          "title": "Structure of a Full Raga Performance",
+          "channel": "Indian Classical Explained",
+          "duration": "12:40",
+          "note": "Alap, jod, jhala, gat - the complete arc of a classical performance."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -34,14 +44,29 @@
       "content": [
         "Think of a full raga presentation as a story with eight chapters, each flowing into the next:",
         "1. Tuning - Check your Sa against the tanpura. Settle in. This is not performance - it is preparation. The audience hears you tune and knows the journey is about to begin.\n2. Alap - Slow, unmetered. Introduce the raga note by note. Build from the lower register upward. This can last 5 to 20 minutes depending on the occasion.\n3. Jod - A pulse emerges from the alap. Rhythmic patterns develop without the tabla. The energy increases.\n4. Jhala - Fast rhythmic playing. The climax of the unaccompanied section. Quick repeated notes build intensity.\n5. Vilambit bandish - The tabla enters. Slow composition. Improvise between sthayi statements. This is where the raga truly opens up.\n6. Madhya laya - Medium tempo section. Taans begin. The conversation between bansuri and tabla deepens.\n7. Drut bandish - Fast composition. Elaborate taans. Tihais. The grand climax.\n8. Resolution - Final tihai lands on sam. The last statement of the sthayi. Silence.",
-        "The whole arc follows the shape of a story: introduction (alap), development (jod, jhala), rising action (bandish, madhya laya), climax (drut), and resolution (the final landing on sam). Every great performance follows this arc, whether it lasts 15 minutes or 90."
+        "The whole arc follows the shape of a story: introduction (alap), development (jod, jhala), rising action (bandish, madhya laya), climax (drut), and resolution (the final landing on sam). Every great performance follows this arc, whether it lasts 15 minutes or 90.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=q4Hb7nFRwEs",
+          "title": "Full Raga Presentation on Bansuri - Yaman",
+          "channel": "Pandit Flute",
+          "duration": "14:30",
+          "note": "A complete performance demonstrating all sections of raga presentation."
+        }
       ],
       "questions": [
         {
           "type": "type",
           "prompt": "What is the name of the first section where the tabla joins the performance?",
           "answer": "Vilambit bandish",
-          "accept": ["Vilambit bandish", "vilambit bandish", "vilambit", "Vilambit", "vilambit gat", "Vilambit gat"],
+          "accept": [
+            "Vilambit bandish",
+            "vilambit bandish",
+            "vilambit",
+            "Vilambit",
+            "vilambit gat",
+            "Vilambit gat"
+          ],
           "points": 10
         },
         {

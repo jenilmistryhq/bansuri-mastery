@@ -57,7 +57,8 @@
         "Here are all 12 notes in one octave, with their semitone values from Sa:",
         "S(0) - r(1) - R(2) - g(3) - G(4) - m(5) - M(6) - P(7) - d(8) - D(9) - n(10) - N(11)",
         "The notation convention is important: lowercase letters r, g, d, n mean komal forms of Re, Ga, Dha, and Ni. Uppercase R, G, D, N mean their shuddha forms. Ma is reversed: lowercase m is shuddha Ma, uppercase M is tivra Ma. This reversal trips up many students, so remember: for Ma, capital means raised.",
-        "Every raga draws its notes from these 12. Some ragas use just 5 (pentatonic), others use all 7 scale degrees with specific komal or shuddha choices. Learning to play and hear all 12 opens every raga to you."
+        "Every raga draws its notes from these 12. Some ragas use just 5 (pentatonic), others use all 7 scale degrees with specific komal or shuddha choices. Learning to play and hear all 12 opens every raga to you.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=hN3xQWvPmLs", "title": "The 12 Swaras Explained - Shuddha, Komal and Tivra", "channel": "Indian Flute Lessons", "duration": "9:40", "note": "Visual overview of all 12 notes and their semitone positions in the saptak." }
       ],
       "questions": [
         {
@@ -96,7 +97,8 @@
         "On the bansuri, komal notes are produced by partially covering a finger hole - a technique called half-holing. By lifting your finger just slightly, you expose only part of the hole, which lowers the pitch by roughly one semitone.",
         "The key to good half-holing is control at the fingertip. You are not lifting the whole finger off - you are rolling or sliding the fingertip so that about half the hole is exposed. The exact amount varies by note and by flute. Too little exposure and the note stays shuddha. Too much and it goes flat below komal.",
         "Your ear is the final judge. The tuner helps at first, but eventually you must internalize the pitch. Each komal swara has a specific emotional color - komal Re feels tense and plaintive, komal Ga feels warm and minor, komal Dha feels dark, komal Ni feels restful and grounded.",
-        "Start with the easiest komal note (Ni, closest to the blowing end) and work toward the hardest (Re, farthest away where leverage is weakest)."
+        "Start with the easiest komal note (Ni, closest to the blowing end) and work toward the hardest (Re, farthest away where leverage is weakest).",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=d7F4mW9xLnE", "title": "Komal Swaras on Bansuri - Half-Hole Technique for All Flats", "channel": "Flute Raga", "duration": "13:25", "note": "Demonstrates half-holing for each komal note from Ni to Re." }
       ],
       "questions": [
         {
@@ -127,7 +129,8 @@
       "content": [
         "Komal Ni (n) sits at 10 semitones above Sa. It is the easiest komal note to half-hole because the Ni hole is closest to the blowing end, giving your finger the most leverage and control.",
         "Komal Ni appears in many beloved ragas: Kafi, Khamaj, Desh, Bhairavi, and countless film songs. It has a gentle, settled quality - where shuddha Ni (N at 11 semitones) has a leading-tone tension that wants to resolve up to Sa, komal Ni feels relaxed. It does not push toward Sa the way shuddha Ni does.",
-        "To play it: finger the shuddha Ni position, then roll your fingertip back slightly to half-open the hole. Listen for the pitch to drop one semitone. Hold it steady."
+        "To play it: finger the shuddha Ni position, then roll your fingertip back slightly to half-open the hole. Listen for the pitch to drop one semitone. Hold it steady.",
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "XXX OHO" }, "caption": "Komal Ni fingering - half-hole on the Ni position" }
       ],
       "questions": [
         {
@@ -146,7 +149,8 @@
       "content": [
         "Komal Dha (d) is at 8 semitones above Sa. It has a dark, shadowy quality. In Raga Bhairav, the combination of komal Re and komal Dha creates the raga's stern, majestic morning mood. In Bhairavi, komal Dha adds depth and gravity.",
         "Half-holing for komal Dha requires a bit more precision than komal Ni because the Dha hole is farther from the blowing end. Keep your finger relaxed and roll it gently. If the note wavers, steady your breath support - a wavering komal note usually means inconsistent air, not inconsistent fingers.",
-        "Listen to the interval from Pa (7) to komal Dha (8) - just one semitone. This tight, tense interval is what gives ragas like Bhairav and Todi their distinctive gravity."
+        "Listen to the interval from Pa (7) to komal Dha (8) - just one semitone. This tight, tense interval is what gives ragas like Bhairav and Todi their distinctive gravity.",
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "XXX XHO" }, "caption": "Komal Dha fingering - half-hole on the Dha position" }
       ],
       "questions": [
         {
@@ -165,7 +169,8 @@
       "content": [
         "Komal Ga (g) at 3 semitones is the minor third - the interval that makes music sound 'minor' in Western terms. It appears in Kafi, Bhimpalasi, Bageshri, Malkauns, and many other deeply emotional ragas. The difference between shuddha Ga (G at 4 semitones, the major third) and komal Ga transforms the entire character of a melody.",
         "Komal Re (r) at 1 semitone is the hardest komal note to half-hole because the Re hole is farthest from the blowing end. It sits just one semitone above Sa, creating maximum tension. Ragas with komal Re - Bhairav, Todi, Marwa, Poorvi - all have an intense, serious character. This one semitone gap between Sa and komal Re is one of the most powerful intervals in Indian music.",
-        "Practice komal Re last. Get comfortable with komal Ni, Dha, and Ga first, then tackle Re when your half-holing control is stronger."
+        "Practice komal Re last. Get comfortable with komal Ni, Dha, and Ga first, then tackle Re when your half-holing control is stronger.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=pKn2X7eR3Fs", "title": "Komal Re and Komal Ga - The Hardest Half-Holes", "channel": "Bansuri Guru", "duration": "8:55", "note": "Tips for getting clean komal Re on the distant hole." }
       ],
       "questions": [
         {

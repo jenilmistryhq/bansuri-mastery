@@ -5,7 +5,17 @@
     {
       "id": "the-ensemble",
       "title": "The Indian Classical Ensemble",
-      "content": "A typical Indian classical ensemble:\n\n- **Soloist** (you, the bansuri player) - presents the raga\n- **Tabla** - provides the rhythmic cycle (taal)\n- **Tanpura** - holds the drone (Sa and Pa)\n- **Harmonium** (sometimes) - supports the melody\n\nThe soloist leads. The tabla player follows, supports, and challenges. The tanpura holds everything together. It is a conversation, not a battle - each musician listens and responds to the others.\n\nThe deepest principle of ensemble playing is taalim - the mutual understanding between musicians. Good accompaniment is not about playing loudly or showing off. The best tabla players are those who make the soloist sound better. The best soloists are those who leave room for the tabla to breathe.",
+      "content": [
+        "A typical Indian classical ensemble:\n\n- **Soloist** (you, the bansuri player) - presents the raga\n- **Tabla** - provides the rhythmic cycle (taal)\n- **Tanpura** - holds the drone (Sa and Pa)\n- **Harmonium** (sometimes) - supports the melody\n\nThe soloist leads. The tabla player follows, supports, and challenges. The tanpura holds everything together. It is a conversation, not a battle - each musician listens and responds to the others.\n\nThe deepest principle of ensemble playing is taalim - the mutual understanding between musicians. Good accompaniment is not about playing loudly or showing off. The best tabla players are those who make the soloist sound better. The best soloists are those who leave room for the tabla to breathe.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=N2rJk5HqP7",
+          "title": "Playing with Tabla - Bansuri Accompaniment",
+          "channel": "Flute Raga",
+          "duration": "10:15",
+          "note": "How bansuri and tabla interact and communicate during a performance."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -31,7 +41,17 @@
     {
       "id": "role-of-tanpura",
       "title": "The Role of Tanpura",
-      "content": "The tanpura is the foundation of the ensemble. It plays a continuous drone - typically Sa and Pa (and sometimes Ma) - throughout the entire performance.\n\nThe tanpura does three things:\n1. **Provides pitch reference** - Every note you play is heard against the drone. If you drift from the correct pitch, the drone makes it obvious.\n2. **Creates harmonic richness** - The tanpura's overtones fill the sonic space with a shimmering bed of sound.\n3. **Defines the tonal centre** - Sa is always present, so the listener always knows where 'home' is.\n\nIn modern practice, electronic tanpuras or apps often replace the physical instrument, but the function is the same: a constant, unwavering Sa.",
+      "content": [
+        "The tanpura is the foundation of the ensemble. It plays a continuous drone - typically Sa and Pa (and sometimes Ma) - throughout the entire performance.\n\nThe tanpura does three things:\n1. **Provides pitch reference** - Every note you play is heard against the drone. If you drift from the correct pitch, the drone makes it obvious.\n2. **Creates harmonic richness** - The tanpura's overtones fill the sonic space with a shimmering bed of sound.\n3. **Defines the tonal centre** - Sa is always present, so the listener always knows where 'home' is.\n\nIn modern practice, electronic tanpuras or apps often replace the physical instrument, but the function is the same: a constant, unwavering Sa.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=jQr8Lm5TKvs",
+          "title": "Playing with a Harmonium Drone",
+          "channel": "Indian Flute Lessons",
+          "duration": "7:40",
+          "note": "How to match and blend with a harmonium accompanist."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -57,7 +77,12 @@
     {
       "id": "tanpura-tuning-function",
       "title": "Tanpura Tuning and Overtones",
-      "content": ["A tanpura typically has four strings, tuned in a specific pattern:", "The standard tuning is Pa (low octave) - Sa - Sa - Sa. For ragas that do not use Pa (like Malkauns), the first string is tuned to Ma instead: Ma - Sa - Sa - Sa. Some tanpuras add a fifth string for a lower Sa.", "The strings are plucked in a slow, continuous cycle - one after another, with no pause. This cycling creates a wash of overtones that is the tanpura's real contribution.", "The key to the tanpura's sound is the jawari - a carefully shaped curve on the bridge that causes each string to buzz slightly against it. This controlled buzz is what produces the rich overtone series. A well-set jawari makes the tanpura seem to 'sing' all the swaras faintly within its drone. When your bansuri note matches one of these overtones, the note seems to blossom and glow. That blossoming is your true pitch reference - more reliable than any electronic tuner."],
+      "content": [
+        "A tanpura typically has four strings, tuned in a specific pattern:",
+        "The standard tuning is Pa (low octave) - Sa - Sa - Sa. For ragas that do not use Pa (like Malkauns), the first string is tuned to Ma instead: Ma - Sa - Sa - Sa. Some tanpuras add a fifth string for a lower Sa.",
+        "The strings are plucked in a slow, continuous cycle - one after another, with no pause. This cycling creates a wash of overtones that is the tanpura's real contribution.",
+        "The key to the tanpura's sound is the jawari - a carefully shaped curve on the bridge that causes each string to buzz slightly against it. This controlled buzz is what produces the rich overtone series. A well-set jawari makes the tanpura seem to 'sing' all the swaras faintly within its drone. When your bansuri note matches one of these overtones, the note seems to blossom and glow. That blossoming is your true pitch reference - more reliable than any electronic tuner."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -82,7 +107,12 @@
           "type": "type",
           "prompt": "What is the name of the bridge curve that gives the tanpura its characteristic buzzing overtones?",
           "answer": "jawari",
-          "accept": ["jawari", "javari", "jivari", "javhari"],
+          "accept": [
+            "jawari",
+            "javari",
+            "jivari",
+            "javhari"
+          ],
           "points": 10
         }
       ]
@@ -90,7 +120,17 @@
     {
       "id": "understanding-tabla",
       "title": "Understanding the Tabla",
-      "content": "The tabla provides the rhythmic framework (taal). A tabla player does much more than keep time:\n\n- **Thekedaar** - The basic rhythmic pattern of the taal (like a groove)\n- **Accompaniment** - Echoing and complementing the soloist's rhythmic ideas\n- **Laykari** - Playing with tempo, doubling or tripling the speed within the taal cycle\n- **Solo passages** - Taking brief solos during the soloist's rest\n- **Tihais** - Ending sections with triple-repeat cadences that land on sam\n\nA great tabla player makes you sound better. They anticipate where your phrases will go and support them with the right rhythmic texture.",
+      "content": [
+        "The tabla provides the rhythmic framework (taal). A tabla player does much more than keep time:\n\n- **Thekedaar** - The basic rhythmic pattern of the taal (like a groove)\n- **Accompaniment** - Echoing and complementing the soloist's rhythmic ideas\n- **Laykari** - Playing with tempo, doubling or tripling the speed within the taal cycle\n- **Solo passages** - Taking brief solos during the soloist's rest\n- **Tihais** - Ending sections with triple-repeat cadences that land on sam\n\nA great tabla player makes you sound better. They anticipate where your phrases will go and support them with the right rhythmic texture.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Yn3rKj8pCpD",
+          "title": "Playing with Tabla Accompaniment",
+          "channel": "Flute Raga",
+          "duration": "14:20",
+          "note": "Notice the communication between bansuri and tabla - especially at the tihai."
+        }
+      ],
       "questions": [
         {
           "type": "choice",
@@ -116,7 +156,14 @@
     {
       "id": "tabla-interaction",
       "title": "Tabla Interaction Patterns",
-      "content": ["Playing with a tabla player is a conversation with specific patterns of exchange:", "**Sawaal-jawaab (question-answer):** The soloist plays a rhythmic melodic pattern. The tabla player echoes its rhythm or responds with a complementary pattern. The phrases get shorter and faster as intensity builds. Both musicians aim to land on sam together at the end.", "**Tihai exchange:** The soloist plays a tihai (a phrase repeated three times landing on sam). The tabla player may join in, playing the same rhythmic pattern simultaneously. When both instruments lock into the same tihai and land on sam together, the audience feels it viscerally.", "**Upaj (spontaneous creation):** During free improvisation, the tabla adapts in real time. If the soloist plays a syncopated phrase, the tabla fills the gaps. If the soloist plays long notes, the tabla adds rhythmic texture underneath. This requires deep listening from both musicians.", "**Laggi:** A section where the tabla plays rapid, driving patterns and the soloist joins in rhythmically, almost like a duet of pure energy. Common in lighter forms like thumri and dhun.", "**Communication signals:** The soloist returns to the mukhda (the composition's opening phrase) to signal 'I am coming back to the composition.' The tabla player watches for this and immediately shifts from accompaniment mode back to the theka."],
+      "content": [
+        "Playing with a tabla player is a conversation with specific patterns of exchange:",
+        "**Sawaal-jawaab (question-answer):** The soloist plays a rhythmic melodic pattern. The tabla player echoes its rhythm or responds with a complementary pattern. The phrases get shorter and faster as intensity builds. Both musicians aim to land on sam together at the end.",
+        "**Tihai exchange:** The soloist plays a tihai (a phrase repeated three times landing on sam). The tabla player may join in, playing the same rhythmic pattern simultaneously. When both instruments lock into the same tihai and land on sam together, the audience feels it viscerally.",
+        "**Upaj (spontaneous creation):** During free improvisation, the tabla adapts in real time. If the soloist plays a syncopated phrase, the tabla fills the gaps. If the soloist plays long notes, the tabla adds rhythmic texture underneath. This requires deep listening from both musicians.",
+        "**Laggi:** A section where the tabla plays rapid, driving patterns and the soloist joins in rhythmically, almost like a duet of pure energy. Common in lighter forms like thumri and dhun.",
+        "**Communication signals:** The soloist returns to the mukhda (the composition's opening phrase) to signal 'I am coming back to the composition.' The tabla player watches for this and immediately shifts from accompaniment mode back to the theka."
+      ],
       "questions": [
         {
           "type": "choice",
@@ -258,7 +305,15 @@
       "questions": [
         {
           "type": "ear",
-          "notes": [0, 2, 4, 5, 7, 9, 11],
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
           "count": 6,
           "pass": 4,
           "prompt": "Name each note of the saptak - quick and confident",

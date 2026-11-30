@@ -9,7 +9,15 @@
         "In the First Alankars room you learned the foundational patterns: straight ascending and descending scales, paired notes, three-note groups, and four-note groups. Those are levels 1 through 4 of the alankar system - the foundation every player needs.",
         "But real musical fluency requires more. When you play a raga, your fingers do not just walk up and down the scale in order. They skip notes, reverse direction mid-phrase, leap across wide intervals, and change speed. Advanced alankars train exactly these movements.",
         "This room covers levels 5 through 9: skip patterns, zigzag patterns, combined ascending-descending groups, wide intervals, and speed variation. Each pattern builds a specific skill that you will use in raga improvisation.",
-        "The golden rule of alankar practice: never increase speed until the slow version is perfectly clean. Every note must sound with equal weight and clarity before you push the tempo."
+        "The golden rule of alankar practice: never increase speed until the slow version is perfectly clean. Every note must sound with equal weight and clarity before you push the tempo.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=LRw2Q8nFb4E",
+          "title": "Advanced Alankar Patterns for Bansuri",
+          "channel": "Flute Raga",
+          "duration": "10:30",
+          "note": "Complex patterns using all seven notes with speed variations."
+        }
       ],
       "questions": [
         {
@@ -40,12 +48,34 @@
         "Skip patterns jump over one note in the scale: Sa Ga, Re Ma, Ga Pa, Ma Dha, Pa Ni, Dha Sa'. Instead of stepping through adjacent swaras, you leap across one.",
         "This is harder than it sounds. On the bansuri, adjacent notes differ by one or two finger holes. Skipping a note means lifting or closing two or three holes at once, which demands coordinated finger movement.",
         "The skip pattern also trains your ear to hear intervals larger than a step. In raga playing, phrases constantly leap across notes - the skip alankar is where you build that comfort.",
-        "Start slowly. Play each pair clearly: Sa then Ga, pause, Re then Ma, pause. Once clean, connect them into a flowing line without pauses."
+        "Start slowly. Play each pair clearly: Sa then Ga, pause, Re then Ma, pause. Once clean, connect them into a flowing line without pauses.",
+        { "type": "video", "url": "https://www.youtube.com/watch?v=eK7Rj2nFm4D", "title": "Advanced Alankar Patterns - Skips, Zigzags, and Speed", "channel": "Atul Shankar Flute", "duration": "15:10", "note": "Demonstrates skip and zigzag patterns at increasing tempos." },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=cP8kJ3qNm2w",
+          "title": "Speed Building with Alankars",
+          "channel": "Raga Flute Academy",
+          "duration": "8:45",
+          "note": "Gradually increasing speed while maintaining clarity and accuracy."
+        }
       ],
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 4, 2, 5, 4, 7, 5, 9, 7, 11, 9, 12],
+          "phrase": [
+            0,
+            4,
+            2,
+            5,
+            4,
+            7,
+            5,
+            9,
+            7,
+            11,
+            9,
+            12
+          ],
           "prompt": "Play the ascending skip pattern: Sa Ga, Re Ma, Ga Pa, Ma Dha, Pa Ni, Dha Sa'",
           "points": 20
         },
@@ -82,7 +112,20 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 0, 2, 4, 2, 4, 5, 4, 5, 7, 5],
+          "phrase": [
+            0,
+            2,
+            0,
+            2,
+            4,
+            2,
+            4,
+            5,
+            4,
+            5,
+            7,
+            5
+          ],
           "prompt": "Play the first four zigzag groups: Sa Re Sa, Re Ga Re, Ga Ma Ga, Ma Pa Ma",
           "points": 20
         },
@@ -119,7 +162,20 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [12, 11, 12, 11, 9, 11, 9, 7, 9, 7, 5, 7],
+          "phrase": [
+            12,
+            11,
+            12,
+            11,
+            9,
+            11,
+            9,
+            7,
+            9,
+            7,
+            5,
+            7
+          ],
           "prompt": "Play the descending zigzag: Sa' Ni Sa', Ni Dha Ni, Dha Pa Dha, Pa Ma Pa",
           "points": 20
         },
@@ -156,7 +212,20 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 2, 2, 4, 5, 4, 4, 5, 7, 5],
+          "phrase": [
+            0,
+            2,
+            4,
+            2,
+            2,
+            4,
+            5,
+            4,
+            4,
+            5,
+            7,
+            5
+          ],
           "prompt": "Play the combined ascending: Sa Re Ga Re, Re Ga Ma Ga, Ga Ma Pa Ma",
           "points": 20
         },
@@ -193,13 +262,29 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 5, 2, 7, 4, 9, 5, 11, 7, 12],
+          "phrase": [
+            0,
+            5,
+            2,
+            7,
+            4,
+            9,
+            5,
+            11,
+            7,
+            12
+          ],
           "prompt": "Play the wide interval pattern: Sa Ma, Re Pa, Ga Dha, Ma Ni, Pa Sa'",
           "points": 20
         },
         {
           "type": "ear",
-          "notes": [0, 5, 7, 12],
+          "notes": [
+            0,
+            5,
+            7,
+            12
+          ],
           "rounds": 5,
           "prompt": "Identify wide interval target notes: Sa, Ma, Pa, or upper Sa",
           "points": 15
@@ -218,7 +303,13 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
           "prompt": "Play Sa Re Ga Ma Pa slowly and smoothly - focus on even transitions",
           "points": 15
         },
@@ -244,7 +335,16 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 2, 4, 5, 7, 9, 11, 12],
+          "phrase": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ],
           "prompt": "Play the full ascending saptak at a steady, even pace",
           "points": 15
         },
@@ -271,7 +371,13 @@
           "type": "type",
           "prompt": "What is the name for triple speed (three notes per beat)?",
           "answer": "tigun",
-          "accept": ["tigun", "tigun laya", "teen gun", "teengun", "trigun"],
+          "accept": [
+            "tigun",
+            "tigun laya",
+            "teen gun",
+            "teengun",
+            "trigun"
+          ],
           "points": 10
         }
       ]
@@ -288,13 +394,41 @@
       "questions": [
         {
           "type": "play",
-          "phrase": [0, 4, 2, 5, 4, 7, 5, 9, 7, 11, 9, 12, 11, 9, 7, 5, 4, 2, 0],
+          "phrase": [
+            0,
+            4,
+            2,
+            5,
+            4,
+            7,
+            5,
+            9,
+            7,
+            11,
+            9,
+            12,
+            11,
+            9,
+            7,
+            5,
+            4,
+            2,
+            0
+          ],
           "prompt": "Play the full marathon: ascending skips then straight descent back to Sa",
           "points": 30
         },
         {
           "type": "ear",
-          "notes": [0, 2, 4, 5, 7, 9, 11],
+          "notes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
           "rounds": 5,
           "prompt": "Identify notes from the full saptak - all seven shuddha swaras",
           "points": 15

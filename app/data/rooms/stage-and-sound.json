@@ -8,27 +8,61 @@
       "content": [
         "The jump from practicing alone to performing for others is one of the biggest transitions in a musician's journey. Beyond musical preparation, live performance requires understanding amplification, stage setup, and sound management.",
         "The bansuri presents unique challenges: it is a quiet instrument with multiple sound sources (the embouchure hole and the open finger holes), and its breathy, airy quality demands careful microphone technique. A standard vocal mic pointed at your mouth will miss half the instrument's sound.",
-        "This room covers the practical skills that turn a good player into a good performer. You will learn how to choose and position a microphone, set up a stage, run a sound check, solve common problems, and prepare yourself mentally and physically for live performance."
+        "This room covers the practical skills that turn a good player into a good performer. You will learn how to choose and position a microphone, set up a stage, run a sound check, solve common problems, and prepare yourself mentally and physically for live performance.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=jQr8Lm5TvKs",
+          "title": "Bansuri on Stage - Sound and Amplification",
+          "channel": "Flute Raga",
+          "duration": "9:15",
+          "note": "Microphone choices and monitor setup for live bansuri performance."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "Why does the bansuri present unique amplification challenges compared to most other instruments?",
           "options": [
-            {"text": "It produces sound from multiple sources - the embouchure hole and the open finger holes", "right": true, "yes": "Exactly. Unlike a voice or a guitar, the bansuri radiates sound from several points along its length, making mic placement a real challenge."},
-            {"text": "It is an extremely loud instrument that overwhelms microphones", "why": "The bansuri is actually one of the quieter instruments on a typical Indian classical stage."},
-            {"text": "It produces frequencies that microphones cannot detect", "why": "The bansuri's frequencies are well within the range of standard microphones. The challenge is capturing all its sound sources."},
-            {"text": "It requires a wireless microphone to function", "why": "Any mic type can work with bansuri. The challenge is placement and capturing its multiple sound sources."}
+            {
+              "text": "It produces sound from multiple sources - the embouchure hole and the open finger holes",
+              "right": true,
+              "yes": "Exactly. Unlike a voice or a guitar, the bansuri radiates sound from several points along its length, making mic placement a real challenge."
+            },
+            {
+              "text": "It is an extremely loud instrument that overwhelms microphones",
+              "why": "The bansuri is actually one of the quieter instruments on a typical Indian classical stage."
+            },
+            {
+              "text": "It produces frequencies that microphones cannot detect",
+              "why": "The bansuri's frequencies are well within the range of standard microphones. The challenge is capturing all its sound sources."
+            },
+            {
+              "text": "It requires a wireless microphone to function",
+              "why": "Any mic type can work with bansuri. The challenge is placement and capturing its multiple sound sources."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Where does the bansuri's sound come from?",
           "options": [
-            {"text": "From both the embouchure hole and the open finger holes", "right": true, "yes": "Right. Sound radiates from every opening in the flute, which is why a single mic pointed at one spot misses part of the sound."},
-            {"text": "Only from the embouchure hole where you blow", "why": "The embouchure is the primary sound source, but open finger holes also radiate significant sound."},
-            {"text": "Only from the open end of the flute", "why": "Unlike some wind instruments, the bansuri's sound comes from the embouchure and all open finger holes, not just one end."},
-            {"text": "From vibrations in the bamboo wall", "why": "While the bamboo does vibrate slightly, the sound primarily comes from the air column exiting through the embouchure hole and open finger holes."}
+            {
+              "text": "From both the embouchure hole and the open finger holes",
+              "right": true,
+              "yes": "Right. Sound radiates from every opening in the flute, which is why a single mic pointed at one spot misses part of the sound."
+            },
+            {
+              "text": "Only from the embouchure hole where you blow",
+              "why": "The embouchure is the primary sound source, but open finger holes also radiate significant sound."
+            },
+            {
+              "text": "Only from the open end of the flute",
+              "why": "Unlike some wind instruments, the bansuri's sound comes from the embouchure and all open finger holes, not just one end."
+            },
+            {
+              "text": "From vibrations in the bamboo wall",
+              "why": "While the bamboo does vibrate slightly, the sound primarily comes from the air column exiting through the embouchure hole and open finger holes."
+            }
           ]
         }
       ]
@@ -42,27 +76,61 @@
         "Dynamic microphones are robust, affordable, and feedback-resistant. They may miss some of the bansuri's delicate overtones and breathy character. Good for loud venues with other amplified instruments.",
         "Ribbon microphones offer beautiful warmth and natural detail, but they are fragile and expensive. Mainly used in studio recording, not live performance.",
         "Clip-on (lavalier) microphones attach near the embouchure and allow freedom of movement. They may pick up handling noise from your fingers on the flute. Good for performances that require standing or moving.",
-        "For most performers starting out, a condenser microphone offers the best balance of quality and practicality."
+        "For most performers starting out, a condenser microphone offers the best balance of quality and practicality.",
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=q4nHb7FRwEs",
+          "title": "Working with Sound Engineers",
+          "channel": "The Bansuri Channel",
+          "duration": "7:30",
+          "note": "How to communicate your needs to the sound team at a venue."
+        }
       ],
       "questions": [
         {
           "type": "choice",
           "prompt": "Which microphone type best captures the bansuri's breathy quality and full frequency range?",
           "options": [
-            {"text": "Condenser microphone", "right": true, "yes": "Correct. Condenser mics are the most sensitive and capture the bansuri's full character, including its subtle breathy overtones."},
-            {"text": "Dynamic microphone", "why": "Dynamic mics are robust but may miss the bansuri's delicate overtones and airy quality."},
-            {"text": "Ribbon microphone", "why": "Ribbon mics are excellent but fragile and expensive - mainly practical in a studio, not on stage."},
-            {"text": "Clip-on microphone", "why": "Clip-on mics are convenient for movement but are not as detailed as a good condenser mic."}
+            {
+              "text": "Condenser microphone",
+              "right": true,
+              "yes": "Correct. Condenser mics are the most sensitive and capture the bansuri's full character, including its subtle breathy overtones."
+            },
+            {
+              "text": "Dynamic microphone",
+              "why": "Dynamic mics are robust but may miss the bansuri's delicate overtones and airy quality."
+            },
+            {
+              "text": "Ribbon microphone",
+              "why": "Ribbon mics are excellent but fragile and expensive - mainly practical in a studio, not on stage."
+            },
+            {
+              "text": "Clip-on microphone",
+              "why": "Clip-on mics are convenient for movement but are not as detailed as a good condenser mic."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Which microphone type is the most feedback-resistant for live performance?",
           "options": [
-            {"text": "Dynamic microphone", "right": true, "yes": "Right. Dynamic mics reject background noise and are less prone to feedback, making them reliable in loud or challenging venues."},
-            {"text": "Condenser microphone", "why": "Condenser mics are more sensitive and therefore MORE prone to feedback, not less."},
-            {"text": "Ribbon microphone", "why": "Ribbon mics are delicate and mainly used in studios, not for live feedback-resistant applications."},
-            {"text": "All microphone types handle feedback equally", "why": "Different mic types have very different feedback characteristics. Dynamic mics reject unwanted sound most effectively."}
+            {
+              "text": "Dynamic microphone",
+              "right": true,
+              "yes": "Right. Dynamic mics reject background noise and are less prone to feedback, making them reliable in loud or challenging venues."
+            },
+            {
+              "text": "Condenser microphone",
+              "why": "Condenser mics are more sensitive and therefore MORE prone to feedback, not less."
+            },
+            {
+              "text": "Ribbon microphone",
+              "why": "Ribbon mics are delicate and mainly used in studios, not for live feedback-resistant applications."
+            },
+            {
+              "text": "All microphone types handle feedback equally",
+              "why": "Different mic types have very different feedback characteristics. Dynamic mics reject unwanted sound most effectively."
+            }
           ]
         }
       ]
@@ -82,20 +150,46 @@
           "type": "choice",
           "prompt": "What is the ideal microphone distance for bansuri?",
           "options": [
-            {"text": "6 to 12 inches from the flute", "right": true, "yes": "Correct. This distance captures the full sound without excessive breath noise or feedback risk."},
-            {"text": "Touching or nearly touching the flute", "why": "Too close causes excessive breath noise and distortion. The bansuri needs some air between it and the mic."},
-            {"text": "3 to 4 feet away", "why": "Too far away picks up too much room sound, reduces clarity, and increases feedback risk in live settings."},
-            {"text": "The distance does not matter at all", "why": "Distance matters greatly. Too close causes noise, too far causes feedback and loss of clarity."}
+            {
+              "text": "6 to 12 inches from the flute",
+              "right": true,
+              "yes": "Correct. This distance captures the full sound without excessive breath noise or feedback risk."
+            },
+            {
+              "text": "Touching or nearly touching the flute",
+              "why": "Too close causes excessive breath noise and distortion. The bansuri needs some air between it and the mic."
+            },
+            {
+              "text": "3 to 4 feet away",
+              "why": "Too far away picks up too much room sound, reduces clarity, and increases feedback risk in live settings."
+            },
+            {
+              "text": "The distance does not matter at all",
+              "why": "Distance matters greatly. Too close causes noise, too far causes feedback and loss of clarity."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Why should the microphone be angled rather than pointed directly at the embouchure?",
           "options": [
-            {"text": "To capture sound from both the embouchure hole and the finger holes", "right": true, "yes": "Exactly. Angling the mic lets it pick up sound from multiple sources, giving a fuller, more complete bansuri tone."},
-            {"text": "To make the mic look better on stage", "why": "Mic angle is about sound quality, not appearance. It needs to capture the bansuri's multiple sound sources."},
-            {"text": "To reduce the volume of the bansuri", "why": "The angle is about capturing all sound sources, not reducing volume. Volume is controlled by gain and distance."},
-            {"text": "Because condenser mics only work at an angle", "why": "Condenser mics work in any orientation. The angle is specifically about capturing both embouchure and finger-hole sound."}
+            {
+              "text": "To capture sound from both the embouchure hole and the finger holes",
+              "right": true,
+              "yes": "Exactly. Angling the mic lets it pick up sound from multiple sources, giving a fuller, more complete bansuri tone."
+            },
+            {
+              "text": "To make the mic look better on stage",
+              "why": "Mic angle is about sound quality, not appearance. It needs to capture the bansuri's multiple sound sources."
+            },
+            {
+              "text": "To reduce the volume of the bansuri",
+              "why": "The angle is about capturing all sound sources, not reducing volume. Volume is controlled by gain and distance."
+            },
+            {
+              "text": "Because condenser mics only work at an angle",
+              "why": "Condenser mics work in any orientation. The angle is specifically about capturing both embouchure and finger-hole sound."
+            }
           ]
         }
       ]
@@ -115,17 +209,35 @@
           "type": "choice",
           "prompt": "What are the three things a bansuri performer must hear clearly on stage?",
           "options": [
-            {"text": "Yourself (the bansuri), the tanpura drone, and the tabla", "right": true, "yes": "Correct. These three form the essential sound triangle. Losing any one of them means losing pitch reference, rhythmic grounding, or awareness of your own sound."},
-            {"text": "The audience, the stage manager, and the sound engineer", "why": "While communication with the team matters, the essential sound triangle for performance is your own sound, the drone, and the tabla."},
-            {"text": "Only the tabla - everything else is secondary", "why": "The tabla is important, but you also need to hear yourself and the tanpura drone for pitch reference and self-monitoring."},
-            {"text": "Only the tanpura drone", "why": "The drone is essential, but you also need to hear yourself and the tabla to maintain balance and rhythmic coordination."}
+            {
+              "text": "Yourself (the bansuri), the tanpura drone, and the tabla",
+              "right": true,
+              "yes": "Correct. These three form the essential sound triangle. Losing any one of them means losing pitch reference, rhythmic grounding, or awareness of your own sound."
+            },
+            {
+              "text": "The audience, the stage manager, and the sound engineer",
+              "why": "While communication with the team matters, the essential sound triangle for performance is your own sound, the drone, and the tabla."
+            },
+            {
+              "text": "Only the tabla - everything else is secondary",
+              "why": "The tabla is important, but you also need to hear yourself and the tanpura drone for pitch reference and self-monitoring."
+            },
+            {
+              "text": "Only the tanpura drone",
+              "why": "The drone is essential, but you also need to hear yourself and the tabla to maintain balance and rhythmic coordination."
+            }
           ]
         },
         {
           "type": "type",
           "prompt": "In traditional Indian classical performance, where is the tabla placed relative to the bansuri player?",
           "answer": "right",
-          "accept": ["to the right", "on the right", "right side", "to your right"],
+          "accept": [
+            "to the right",
+            "on the right",
+            "right side",
+            "to your right"
+          ],
           "points": 10
         }
       ]
@@ -145,20 +257,46 @@
           "type": "choice",
           "prompt": "What is the first thing to test in a bansuri sound check?",
           "options": [
-            {"text": "Your quietest passages - they are most vulnerable to feedback", "right": true, "yes": "Correct. If your softest playing causes feedback, you have a fundamental problem that must be solved before anything else."},
-            {"text": "Your loudest passages - to test for distortion", "why": "Loud passages matter, but quiet passages are tested first because they reveal feedback problems, which are the most critical to solve."},
-            {"text": "The tabla - to check rhythm balance", "why": "The tabla check comes later. The bansuri player's own mic and feedback behavior must be tested first."},
-            {"text": "The audience microphone", "why": "Audience microphones are for recording, not for the performer's sound check."}
+            {
+              "text": "Your quietest passages - they are most vulnerable to feedback",
+              "right": true,
+              "yes": "Correct. If your softest playing causes feedback, you have a fundamental problem that must be solved before anything else."
+            },
+            {
+              "text": "Your loudest passages - to test for distortion",
+              "why": "Loud passages matter, but quiet passages are tested first because they reveal feedback problems, which are the most critical to solve."
+            },
+            {
+              "text": "The tabla - to check rhythm balance",
+              "why": "The tabla check comes later. The bansuri player's own mic and feedback behavior must be tested first."
+            },
+            {
+              "text": "The audience microphone",
+              "why": "Audience microphones are for recording, not for the performer's sound check."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "Why should someone listen from the audience area during a sound check?",
           "options": [
-            {"text": "What sounds good on stage may sound very different in the audience - there may be dead spots or feedback zones", "right": true, "yes": "Right. Stage sound and audience sound are different environments. Walking the room reveals problems you cannot hear from the stage."},
-            {"text": "To count how many seats are in the venue", "why": "Venue capacity is a logistics matter, not a sound check concern."},
-            {"text": "To check whether the stage lighting looks good", "why": "Lighting is important but separate from the sound check."},
-            {"text": "It is not important - the stage sound is what matters", "why": "The audience hears the performance from the audience, not from the stage. Their experience is what the sound check is ultimately for."}
+            {
+              "text": "What sounds good on stage may sound very different in the audience - there may be dead spots or feedback zones",
+              "right": true,
+              "yes": "Right. Stage sound and audience sound are different environments. Walking the room reveals problems you cannot hear from the stage."
+            },
+            {
+              "text": "To count how many seats are in the venue",
+              "why": "Venue capacity is a logistics matter, not a sound check concern."
+            },
+            {
+              "text": "To check whether the stage lighting looks good",
+              "why": "Lighting is important but separate from the sound check."
+            },
+            {
+              "text": "It is not important - the stage sound is what matters",
+              "why": "The audience hears the performance from the audience, not from the stage. Their experience is what the sound check is ultimately for."
+            }
           ]
         }
       ]
@@ -177,20 +315,46 @@
           "type": "choice",
           "prompt": "What frequency range typically causes feedback problems with the bansuri?",
           "options": [
-            {"text": "1 to 4 kHz - the breathy, airy frequencies", "right": true, "yes": "Correct. The bansuri's distinctive breathy character lives in this range, and these frequencies are the most common source of feedback."},
-            {"text": "Below 100 Hz - the deep bass frequencies", "why": "The bansuri does not produce significant energy below 100 Hz. Its feedback problems are in the mid-high range."},
-            {"text": "Above 15 kHz - the ultra-high frequencies", "why": "The bansuri's feedback problems are typically in the 1-4 kHz range, not in the ultra-high frequencies."},
-            {"text": "The bansuri never causes feedback", "why": "Any amplified instrument can cause feedback. The bansuri's breathy quality in the 1-4 kHz range makes it particularly prone to feedback."}
+            {
+              "text": "1 to 4 kHz - the breathy, airy frequencies",
+              "right": true,
+              "yes": "Correct. The bansuri's distinctive breathy character lives in this range, and these frequencies are the most common source of feedback."
+            },
+            {
+              "text": "Below 100 Hz - the deep bass frequencies",
+              "why": "The bansuri does not produce significant energy below 100 Hz. Its feedback problems are in the mid-high range."
+            },
+            {
+              "text": "Above 15 kHz - the ultra-high frequencies",
+              "why": "The bansuri's feedback problems are typically in the 1-4 kHz range, not in the ultra-high frequencies."
+            },
+            {
+              "text": "The bansuri never causes feedback",
+              "why": "Any amplified instrument can cause feedback. The bansuri's breathy quality in the 1-4 kHz range makes it particularly prone to feedback."
+            }
           ]
         },
         {
           "type": "choice",
           "prompt": "How can you reduce breath noise picked up by a condenser microphone?",
           "options": [
-            {"text": "Position the mic slightly off-axis so the breath stream passes beside it, not directly into it", "right": true, "yes": "Right. Off-axis placement lets the mic capture your sound without catching the direct blast of your breath."},
-            {"text": "Breathe less while playing", "why": "Breath control is fundamental to bansuri playing - you cannot simply breathe less. The solution is mic positioning."},
-            {"text": "Switch to a ribbon microphone", "why": "Ribbon mics are even MORE sensitive to breath and air movement. They can actually be damaged by direct breath."},
-            {"text": "Turn the mic volume to maximum", "why": "Increasing volume would amplify the breath noise even more, not reduce it."}
+            {
+              "text": "Position the mic slightly off-axis so the breath stream passes beside it, not directly into it",
+              "right": true,
+              "yes": "Right. Off-axis placement lets the mic capture your sound without catching the direct blast of your breath."
+            },
+            {
+              "text": "Breathe less while playing",
+              "why": "Breath control is fundamental to bansuri playing - you cannot simply breathe less. The solution is mic positioning."
+            },
+            {
+              "text": "Switch to a ribbon microphone",
+              "why": "Ribbon mics are even MORE sensitive to breath and air movement. They can actually be damaged by direct breath."
+            },
+            {
+              "text": "Turn the mic volume to maximum",
+              "why": "Increasing volume would amplify the breath noise even more, not reduce it."
+            }
           ]
         }
       ]
@@ -211,10 +375,23 @@
           "type": "choice",
           "prompt": "What is the minimum equipment needed for home bansuri recording?",
           "options": [
-            {"text": "A condenser USB microphone, a quiet room, and a computer with free recording software", "right": true, "yes": "Correct. This basic setup is enough to make recordings that you can learn from and even share. Professional quality comes later."},
-            {"text": "A professional studio with soundproofing and multiple microphones", "why": "Professional studios produce excellent results, but a USB mic and quiet room are enough to start recording at home."},
-            {"text": "An expensive audio interface and monitor speakers", "why": "An audio interface improves quality but is not necessary when starting. A USB mic connects directly to your computer."},
-            {"text": "Recording equipment costs thousands of dollars to get started", "why": "A decent USB condenser mic and free software are all you need. Good home recordings are very accessible."}
+            {
+              "text": "A condenser USB microphone, a quiet room, and a computer with free recording software",
+              "right": true,
+              "yes": "Correct. This basic setup is enough to make recordings that you can learn from and even share. Professional quality comes later."
+            },
+            {
+              "text": "A professional studio with soundproofing and multiple microphones",
+              "why": "Professional studios produce excellent results, but a USB mic and quiet room are enough to start recording at home."
+            },
+            {
+              "text": "An expensive audio interface and monitor speakers",
+              "why": "An audio interface improves quality but is not necessary when starting. A USB mic connects directly to your computer."
+            },
+            {
+              "text": "Recording equipment costs thousands of dollars to get started",
+              "why": "A decent USB condenser mic and free software are all you need. Good home recordings are very accessible."
+            }
           ]
         },
         {
@@ -244,10 +421,23 @@
           "type": "choice",
           "prompt": "What should you do backstage immediately before performing?",
           "options": [
-            {"text": "5 minutes of swara sadhana on Sa to center your pitch and calm your breathing", "right": true, "yes": "Perfect. Holding Sa against the drone is the ideal pre-performance ritual - it centers pitch, calms nerves, and reconnects you to the music."},
-            {"text": "Practice your most difficult passages at full speed", "why": "Backstage is too late for difficult technical practice. It will increase anxiety rather than calm you. Center yourself with simple Sa instead."},
-            {"text": "Eat a large meal for energy", "why": "A full stomach interferes with breath control. Eat lightly 2 hours before, not right before the performance."},
-            {"text": "Nothing - just walk on stage and start", "why": "Taking even 5 minutes to center yourself with Sa makes a noticeable difference in your opening sound and your confidence."}
+            {
+              "text": "5 minutes of swara sadhana on Sa to center your pitch and calm your breathing",
+              "right": true,
+              "yes": "Perfect. Holding Sa against the drone is the ideal pre-performance ritual - it centers pitch, calms nerves, and reconnects you to the music."
+            },
+            {
+              "text": "Practice your most difficult passages at full speed",
+              "why": "Backstage is too late for difficult technical practice. It will increase anxiety rather than calm you. Center yourself with simple Sa instead."
+            },
+            {
+              "text": "Eat a large meal for energy",
+              "why": "A full stomach interferes with breath control. Eat lightly 2 hours before, not right before the performance."
+            },
+            {
+              "text": "Nothing - just walk on stage and start",
+              "why": "Taking even 5 minutes to center yourself with Sa makes a noticeable difference in your opening sound and your confidence."
+            }
           ]
         }
       ]

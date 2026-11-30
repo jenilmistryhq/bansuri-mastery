@@ -22,7 +22,8 @@
           "Pa (lift bottom three, half-hole or cross-finger) - semitone 7",
           "Dha (specific fingering for your flute) - semitone 9"
         ] },
-        { "type": "note", "text": "Dha is one of the five 'chal' (movable) swaras - it can be sharpened or flattened in different ragas. For now, we use the shuddh (natural) Dha." }
+        { "type": "note", "text": "Dha is one of the five 'chal' (movable) swaras - it can be sharpened or flattened in different ragas. For now, we use the shuddh (natural) Dha." },
+        { "type": "video", "url": "https://www.youtube.com/watch?v=aW2nR5vKt7c", "title": "Complete Saptak on Bansuri - All Seven Notes", "channel": "Indian Flute Lessons", "duration": "12:50", "note": "Hear and play all seven shuddha swaras from Sa to Ni." }
       ],
       "questions": [
         {
@@ -55,7 +56,8 @@
       "content": [
         "Now try playing Dha on your bansuri. The fingering depends on your flute type, but the key is to get a clear tone at the right pitch.",
         "Listen to how Dha sounds relative to Sa. It has a bright, warm quality - not as stable-sounding as Pa, but rich and resonant.",
-        { "type": "note", "text": "If you have a tanpura or drone playing Sa in the background, notice how Dha creates a gentle tension that wants to move - either up to Ni or back down to Pa." }
+        { "type": "note", "text": "If you have a tanpura or drone playing Sa in the background, notice how Dha creates a gentle tension that wants to move - either up to Ni or back down to Pa." },
+        { "type": "diagram", "component": "fingering", "props": { "pattern": "XXX XOO" }, "caption": "Dha fingering - the sixth note of the sargam" }
       ],
       "questions": [
         {
