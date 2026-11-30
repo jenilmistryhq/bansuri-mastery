@@ -1,5 +1,5 @@
 {
- "version": "231132792da2",
+ "version": "b0af25169168",
  "assets": [
   "app/app.css",
   "app/audio/bansuri-e-bass-sample.m4a",
@@ -181,6 +181,7 @@
   "app/js/placement.js",
   "app/js/playable.js",
   "app/js/posture.js",
+  "app/js/raga-utils.js",
   "app/js/ragagrammar.js",
   "app/js/recorder.js",
   "app/js/reminder.js",

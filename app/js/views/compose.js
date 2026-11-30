@@ -8,7 +8,7 @@ import { codeOf, pcOf } from "../core/theory.js";
 import { parseNotation, buildEvents, playEvents } from "../core/notation.js";
 import { mountBench } from "../bench/bench.js";
 import { fetchDoc } from "../content.js";
-import { ragaInfo } from "./reader.js";
+import { ragaInfo } from "../raga-utils.js";
 import { challengeLink } from "./play.js";
 import { noteLabel } from "../core/fingers.js";
 

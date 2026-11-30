@@ -11,7 +11,7 @@ import { tanpura } from "../core/audio.js";
 import { echoGame } from "../core/live.js";
 import { flutePlayer } from "../demo.js";
 import { lessonReached } from "./songs.js";
-import { ragaInfo } from "./reader.js";
+import { ragaInfo } from "../raga-utils.js";
 import { backHead } from "../backhead.js";
 import { GAME_FROM } from "./skills.js";
 

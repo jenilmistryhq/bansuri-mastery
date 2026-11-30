@@ -15,7 +15,7 @@ import { boat, glideRoad, lanterns, bullseye, threeFloors, wrongNote, bingo, hig
 import { phraseCheck } from "../core/live.js";
 import { codeOf } from "../core/theory.js";
 import { parseSongs } from "./songs.js";
-import { ragaPhrases, ragaInfo } from "./reader.js";
+import { ragaPhrases, ragaInfo } from "../raga-utils.js";
 import { ragaGrammar } from "../ragagrammar.js";
 import { encodePayload } from "./progress.js";
 import { SKILLS, MUSIC_GAMES, NO_MIC, gameBest } from "../skillmap.js";
